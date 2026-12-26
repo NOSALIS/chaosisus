@@ -1,0 +1,155 @@
+name: The Now
+slug: the-now
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Freehold / Philadelphia
+region: New Jersey / Pennsylvania
+geo: null
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Now (2001)'
+periods: null
+description: The Now was a hardcore band based in Freehold, New Jersey, and Philadelphia. They shared several members with Neil Perry.
+description_source:
+  label: Robotic Empire
+  url: https://roboticempire.bandcamp.com/album/the-now-self-titled-ep
+photo:
+  url: https://i.discogs.com/-RgoZqJlfGEd24vVFamRKtMJ2A16T0uNNi4zDUzW-oI/rs:fit/g:sm/q:90/h:505/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIyMzEz/ODQtMTcxOTcwNjQ2/MC01NDAyLmpwZWc.jpeg
+  width: 600
+  height: 505
+  page: https://www.discogs.com/artist/2231384-The-Now-6
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2231384
+releases:
+- title: The Now
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/0e462576-9068-420c-b6e1-2731040b1e29/27689250038-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=AIicMWkbRVw
+    platform: youtube
+    embed:
+      type: youtube
+      video: AIicMWkbRVw
+    tracks:
+    - title: We Don't Call Him "Columbine" Because He Wears a Trench Coat, We Call Him "Columbine" Because He Kills People
+      start: 0
+    - title: Come On, All the Girls I Know Throw Up
+      start: 101
+    - title: Thrill Fuckers (You Broke My Heart But I Kinda Got Off to It)
+      start: 196
+    - title: Is That Me, No It's the Other Guy With Twenty Arms
+      start: 310
+    - title: Who Is This "Jawns" I Keep Hearing About
+      start: 367
+    - title: She's Heroin
+      start: 489
+    - title: Unreleased Practice Demo I
+      start: 574
+    - title: Unreleased Practice Demo II
+      start: 632
+  source: https://musicbrainz.org/release-group/6b0db064-3bcd-375a-9127-598b20f1c490
+  with_links: []
+live: []
+members:
+- name: Justin Graves
+  id: discogs:998495
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: A Life Once Lost
+    slug: null
+  - name: VEXES
+    slug: null
+- name: Josh Jakubowski
+  id: discogs:1204182
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: Hot Cross
+    slug: hot-cross
+  - name: Superstitions Of The Sky
+    slug: null
+- name: Dave Turtzo
+  id: discogs:681944
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Tornado Of Knives
+    slug: null
+  - name: Get Fucked
+    slug: null
+- name: Kevin Hardy
+  id: discogs:826774
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+- name: Chris Smith
+  id: discogs:1409770
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Neil Perry
+    slug: neil-perry
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+connected:
+- name: Neil Perry
+  slug: neil-perry
+  via:
+  - Josh Jakubowski
+  - Justin Graves
+  - Chris Smith
+- name: Joshua Fit For Battle
+  slug: joshua-fit-for-battle
+  via:
+  - Josh Jakubowski
+  - Kevin Hardy
+- name: Welcome the Plague Year
+  slug: welcome-the-plague-year
+  via:
+  - Kevin Hardy
+  - Chris Smith
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Josh Jakubowski
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/3eccb45d-143c-445f-9e9a-bd02365380e9
+- label: Discogs
+  url: https://www.discogs.com/artist/2231384-The-Now-6

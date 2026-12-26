@@ -1,0 +1,172 @@
+name: Finger Print
+slug: finger-print
+aka:
+- Fingerprint
+genres:
+- screamo
+tags:
+- emo-hardcore
+country: France
+country_code: FR
+city: Paris
+region: null
+geo: null
+formed: 1993
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: We May Be Brothers (1994)'
+periods: null
+description: Finger Print were a hardcore band from Paris, France, active in the 1990s DIY scene. They shared members with Jasemine, Undone, Kiss The Bottle and Ananda.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/07/finger-print-discography-1991-1996.html
+photo:
+  url: https://i.discogs.com/7SGLykkgXTvBwSNwdE7XgLrRBNqvttrmycme3NMEjLA/rs:fit/g:sm/q:90/h:600/w:378/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMxMzE5/OS0xNDY2MDc0MzQx/LTM1MjYuanBlZw.jpeg
+  width: 378
+  height: 600
+  page: https://www.discogs.com/artist/313199-Finger-Print
+  credit: Discogs
+  reviewed: true
+links: []
+releases:
+- title: Finger Print
+  type: ep
+  year: 1993
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/CeQBLCiDicE/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=CeQBLCiDicE
+    platform: youtube
+    embed:
+      type: youtube
+      video: CeQBLCiDicE
+    tracks:
+    - title: Surrender
+      start: 0
+      side: A
+    - title: Unlimited
+      start: 265
+      side: A
+    - title: Receiver
+      start: 522
+      side: B
+    - title: Cleaned For Them
+      start: 763
+      side: B
+  source: https://www.youtube.com/watch?v=CeQBLCiDicE
+- title: We May Be Brothers
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/fSbkxuWCvko/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=fSbkxuWCvko
+    platform: youtube
+    embed:
+      type: youtube
+      video: fSbkxuWCvko
+    tracks:
+    - title: We May Be Brothers
+      start: 0
+    - title: My Innocent Lips
+      start: 65
+    - title: Utopia
+      start: 237
+    - title: In Words
+      start: 430
+    - title: Status
+      start: 622
+  source: https://www.youtube.com/watch?v=fSbkxuWCvko
+live: []
+members:
+- name: Christophe Mora
+  id: discogs:1086558
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Year Of No Light
+    slug: null
+  - name: Inertie
+    slug: null
+  - name: Undone
+    slug: undone
+  - name: Daymare
+    slug: null
+  - name: Jasemine
+    slug: jasemine
+  - name: Kiss The Bottle
+    slug: null
+  - name: G-77
+    slug: null
+  - name: Ire
+    slug: null
+  - name: Demain Les Chiens
+    slug: null
+  - name: Naciste Con Voz
+    slug: null
+- name: Thomas Guillanton
+  id: discogs:1222620
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Knut
+    slug: null
+  - name: Ananda
+    slug: null
+  - name: Jasemine
+    slug: jasemine
+  - name: Chère Catastrophe
+    slug: null
+  - name: L'Invention de Morel
+    slug: l-invention-de-morel
+- name: Jérome Bessout
+  id: discogs:1222622
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Ananda
+    slug: null
+  - name: Jasemine
+    slug: jasemine
+  - name: Chère Catastrophe
+    slug: null
+- name: Nicolas Fisseau
+  id: discogs:1222623
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Jasemine
+  slug: jasemine
+  via:
+  - Christophe Mora
+  - Thomas Guillanton
+  - Jérome Bessout
+- name: L'Invention de Morel
+  slug: l-invention-de-morel
+  via:
+  - Thomas Guillanton
+- name: Undone
+  slug: undone
+  via:
+  - Christophe Mora
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/313199-Finger-Print

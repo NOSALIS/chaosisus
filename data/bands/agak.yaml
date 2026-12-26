@@ -1,0 +1,181 @@
+name: Agak
+slug: agak
+aka:
+- AGAK
+- agak
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+status_note: null
+periods: null
+description: Band from Tokyo, Japan.
+description_source:
+  label: Bandcamp
+  url: https://agak.bandcamp.com/music
+photo: null
+links:
+- label: bandcamp
+  url: https://agak.bandcamp.com
+releases:
+- title: suicide note
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4021365540_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://agak.bandcamp.com/album/suicide-note-e-p
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2810869023
+      track: 4057198797
+  source: https://agak.bandcamp.com/album/suicide-note-e-p
+  with_links: []
+- title: '"Desolate Hands Move The Hour "4-way split'
+  type: split
+  year: 2018
+  with:
+  - CADY
+  - Majorel
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a3973846324_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=0ikYbPOiK7g
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0ikYbPOiK7g
+    tracks:
+    - title: CADY - Diamond Dust
+      start: 0
+    - title: CADY - Beyond Being Seen
+      start: 131
+    - title: Majorel - Negation
+      start: 298
+    - title: Majorel - Surrounded By Heartbeats
+      start: 434
+    - title: Majorel - Behind Glass
+      start: 565
+    - title: Agak - 焦燥
+      start: 697
+    - title: Agak - 衝動
+      start: 808
+    - title: Agak - 選択
+      start: 895
+    - title: Coma Regalia - Avalon
+      start: 1093
+    - title: Coma Regalia - Edara
+      start: 1157
+    - title: Coma Regalia - Pangea
+      start: 1326
+  source: https://agak.bandcamp.com/album/desolate-hands-move-the-hour-4-way-split
+  with_links:
+  - name: CADY
+    slug: cady
+  - name: Majorel
+    slug: majorel
+  - name: Coma Regalia
+    slug: coma-regalia
+- title: 僅カナ灯火
+  type: split
+  year: 2020
+  with:
+  - poetry of torch
+  cover:
+    url: https://f4.bcbits.com/img/a1701056025_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://agak.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2996105729
+      track: 2222090778
+  source: https://agak.bandcamp.com/album/-
+  with_links:
+  - name: poetry of torch
+    slug: poetry-of-torch
+live: []
+members:
+- name: Ryutaro Fujiishi
+  id: discogs:6077561
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Blue Friend
+    slug: blue-friend
+- name: Shota Utsunomiya
+  id: discogs:6227540
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Shingo Takatori
+  id: discogs:9605983
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Xonto
+    slug: xonto
+  - name: tetola93
+    slug: tetola93
+- name: Tomoaki Takahashi
+  id: discogs:2758138
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Soichiro Kodama
+  id: discogs:6227539
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Xonto
+  slug: xonto
+  via:
+  - Shingo Takatori
+- name: Blue Friend
+  slug: blue-friend
+  via:
+  - Ryutaro Fujiishi
+- name: tetola93
+  slug: tetola93
+  via:
+  - Shingo Takatori
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Agak
+- label: Discogs
+  url: https://www.discogs.com/artist/6227538-Agak
+- label: Bandcamp
+  url: https://agak.bandcamp.com

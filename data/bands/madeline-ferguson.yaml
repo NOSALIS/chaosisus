@@ -1,0 +1,138 @@
+name: Madeline Ferguson
+slug: madeline-ferguson
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Albany
+region: New York
+geo: null
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: A Long Walk With No Return (2002)'
+periods: null
+description: Madeline Ferguson was a post-hardcore/screamo band from Albany, New York who were active for a few years in the early 2000s. Members of the band are also in Struction, End Of A Year and Eight Miles High and one member runs Slave Union Records.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/12/madeline-ferguson-discography-2001-2005.html
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/529033fd4e3f4ad297ab339e40feb015.jpg
+  width: 400
+  height: 399
+  page: https://www.last.fm/music/madeline+ferguson
+  credit: Last.fm
+links: []
+releases:
+- title: Songs In The Key Of Seizure
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/7wj_gAYuV24/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=7wj_gAYuV24
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7wj_gAYuV24
+    tracks:
+    - title: Deprogramming Ray Cappo
+      start: 0
+    - title: Drop Dead, Gorgeous
+      start: 158
+    - title: Lessons In Accident Prevention
+      start: 414
+    - title: The Day After Confessional
+      start: 598
+  source: https://www.youtube.com/watch?v=7wj_gAYuV24
+- title: A Long Walk With No Return
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/QbRbZ71e8t8/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=QbRbZ71e8t8
+    platform: youtube
+    embed:
+      type: youtube
+      video: QbRbZ71e8t8
+    tracks:
+    - title: Bastard Complex
+      start: 0
+    - title: It's Not Me, It's You
+      start: 202
+    - title: Lessons In Accident Prevention
+      start: 378
+    - title: Tuesday In Israel
+      start: 538
+    - title: And Came The Death Knell
+      start: 763
+    - title: When Employees Attack
+      start: 932
+    - title: The Day After Confessional
+      start: 1169
+    - title: Deprogramming Ray Cappo
+      start: 1370
+    - title: Drop Dead, Gorgeous
+      start: 1528
+  source: https://www.youtube.com/watch?v=QbRbZ71e8t8
+live: []
+members:
+- name: Mike Brandenburg
+  id: discogs:2779793
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: End Of A Year
+    slug: null
+- name: Justin Bourgeois
+  id: discogs:14823802
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Eric Busta
+  id: discogs:1469785
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: End Of A Year
+    slug: null
+  - name: Self Defense Family
+    slug: null
+  - name: Comforter
+    slug: null
+- name: Dick Rhee
+  id: discogs:6164698
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Assailant
+    slug: null
+  - name: At War With Shadows
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/madeline+ferguson
+- label: Discogs
+  url: https://www.discogs.com/artist/711348-Madeline-Ferguson

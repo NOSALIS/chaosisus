@@ -1,0 +1,283 @@
+name: Waifle
+slug: waifle
+aka: []
+genres:
+- screamo
+- emo
+tags:
+- emo-hardcore
+country: United States
+country_code: US
+city: Woodbridge
+region: Virginia
+geo: null
+formed: 1997
+formed_basis: source
+ended: 2001
+status: inactive
+status_basis: source
+periods:
+- - 1997
+  - 2001
+description: Waifle was a hardcore and screamo band from Woodbridge, Virginia, active from 1997 to 2001.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/734815-Waifle
+photo:
+  url: https://f4.bcbits.com/img/0032410001_10.jpg
+  width: 1200
+  height: 796
+  page: https://waifle.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://waifle.bandcamp.com
+releases:
+- title: (Breakfast Violence)
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/gkwdFm8qT4g/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=gkwdFm8qT4g
+    platform: youtube
+    embed:
+      type: youtube
+      video: gkwdFm8qT4g
+    tracks:
+    - title: Calling You Ten Nights In A Row (Long Distance)
+      start: 0
+    - title: The Boy With the Golden Sombrero
+      start: 178
+    - title: You Can't Fight The Revolution On An Empty Stomach
+      start: 341
+  source: https://www.youtube.com/watch?v=gkwdFm8qT4g
+- title: The Music Stops, The Man Dies
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/990QkHP3N0E/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=990QkHP3N0E
+    platform: youtube
+    embed:
+      type: youtube
+      video: 990QkHP3N0E
+    tracks:
+    - title: Antrorigin
+      start: 0
+    - title: Almost as Easy as Riding a Bicycle Into the Erie Canal
+      start: 150
+    - title: Made Good Time
+      start: 279
+    - title: Christopher William Wallace
+      start: 458
+    - title: Voted Most Likely to Start World War Three
+      start: 549
+    - title: Boy With the Golden Sombrero
+      start: 580
+    - title: Brian Joseph
+      start: 754
+    - title: Chugga Chugga Burnin Love
+      start: 904
+    - title: Calling You Ten Nights in a Row
+      start: 1040
+    - title: Brent Christopher
+      start: 1233
+    - title: Shut Up Bob We're Home
+      start: 1372
+    - title: Mark Alan
+      start: 1561
+  source: https://www.youtube.com/watch?v=990QkHP3N0E
+- title: This Is A Party As Much As It Is A Funeral
+  type: split
+  year: 1999
+  with:
+  - The Anasazi
+  cover:
+    url: https://i.ytimg.com/vi/azc13V-B6YI/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=azc13V-B6YI
+    platform: youtube
+    embed:
+      type: youtube
+      video: azc13V-B6YI
+    tracks:
+    - title: Waifle - Croaker Norge
+      start: 0
+    - title: The Anasazi - The Red Mercury Lesion Project
+      start: 112
+  source: https://www.youtube.com/watch?v=azc13V-B6YI
+  with_links:
+  - name: The Anasazi
+    slug: the-anasazi
+- title: And The Blood Will Come Down Like A Curtain
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3061848561_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://waifle.bandcamp.com/album/and-the-blood-will-come-down-like-a-curtain
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3148633344
+  source: https://waifle.bandcamp.com/album/and-the-blood-will-come-down-like-a-curtain
+- title: Do You Need A Place To Stay?
+  type: split
+  year: 2001
+  with:
+  - Pg.99
+  cover:
+    url: https://i.ytimg.com/vi/shkbfIg6D3g/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://pageninetynine.bandcamp.com/album/document-10-do-you-need-a-play-to-stay
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3855567580
+      track: 2358469738
+  source: https://www.youtube.com/watch?v=shkbfIg6D3g
+  with_links:
+  - name: Pg.99
+    slug: pg-99
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Death Is Your Language
+  cover:
+    url: https://i.ytimg.com/vi/tFqLep0CVs8/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=tFqLep0CVs8
+    platform: youtube
+    embed:
+      type: youtube
+      video: tFqLep0CVs8
+    tracks:
+    - title: Waifle - Get The Kid With The Sideburns
+      start: 0
+    - title: Waifle - Hearts Divide
+      start: 44
+  source: https://www.youtube.com/watch?v=tFqLep0CVs8
+  with_links:
+  - name: Death Is Your Language
+    slug: null
+- title: Split
+  type: split
+  year: 2001
+  with:
+  - Crestfallen
+  cover:
+    url: https://f4.bcbits.com/img/a0780629634_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://waifle.bandcamp.com/album/waifle-crestfallen-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3418009681
+  source: https://waifle.bandcamp.com/album/waifle-crestfallen-split
+  with_links:
+  - name: Crestfallen
+    slug: null
+live:
+- title: WAIFLE live at Go! Studios 10.13.00 Carrboro, NC
+  url: https://www.youtube.com/watch?v=xW8sy83I04s
+  channel: Magic Bullet Records
+  kind: full_set
+  year: 2000
+  seconds: 1165
+  views: 958
+  embed:
+    type: youtube
+    video: xW8sy83I04s
+members:
+- name: Brent Eyestone
+  id: discogs:683469
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Corn On Macabre
+    slug: null
+  - name: Big China & Little Trouble
+    slug: null
+  - name: Forensics
+    slug: null
+  - name: Meditative Sect
+    slug: null
+  - name: Highness
+    slug: null
+  - name: Bleach Everything
+    slug: null
+  - name: Harmonic Cross
+    slug: null
+  - name: Coffindrop
+    slug: null
+- name: Eric Twiddy
+  id: discogs:1527139
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mark Eyestone
+  id: discogs:1527140
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Michael Presta
+  id: discogs:1596008
+  status: current
+  roles:
+  - drums
+  - programming
+  years: null
+  also:
+  - name: The Strap-Ons
+    slug: null
+  - name: The Golden Revelry
+    slug: null
+- name: Brian Morse
+  id: discogs:7006583
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chris Bell
+  id: discogs:7006587
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Waifle
+- label: Discogs
+  url: https://www.discogs.com/artist/734815-Waifle
+- label: Bandcamp
+  url: https://waifle.bandcamp.com

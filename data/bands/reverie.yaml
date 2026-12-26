@@ -1,0 +1,150 @@
+name: Reverie
+slug: reverie
+aka:
+- REVERIE
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Italy
+country_code: IT
+city: null
+region: Emilia-Romagna
+geo: null
+formed: 2021
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Reverie is a screamo and post-hardcore band from Italy.
+description_source: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/reverie-085891d5789c5092.jpg
+  width: 1024
+  height: 768
+  credit: ALLternative
+  license: null
+  page: https://www.allternative.it/everything-repeats-itself-forever-by-reverie/
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://reverie2019.bandcamp.com
+releases:
+- title: Everything Repeats Itself Forever
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0847126130_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://freshoutbreak.bandcamp.com/album/everything-repeats-itself-forever
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1284310697
+      track: 523613319
+  source: https://freshoutbreak.bandcamp.com/album/everything-repeats-itself-forever
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - PUT PÙRANA
+  cover:
+    url: https://f4.bcbits.com/img/a1009245708_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reverie2019.bandcamp.com/album/reverie-put-p-rana-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3887002702
+      track: 726433584
+  source: https://reverie2019.bandcamp.com/album/reverie-put-p-rana-split
+  with_links:
+  - name: PUT PÙRANA
+    slug: put-purana
+- title: Dai tuoi occhi guardo il mondo finire
+  year: 2026
+  type: lp
+  with: []
+  with_links: []
+  source: https://reverie2019.bandcamp.com/album/dai-tuoi-occhi-guardo-il-mondo-finire
+  cover:
+    url: https://f4.bcbits.com/img/a3799685453_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://reverie2019.bandcamp.com/album/dai-tuoi-occhi-guardo-il-mondo-finire
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 472875775
+live: []
+members:
+- name: Pesca Mercuriali
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Chevalier
+    slug: chevalier
+- name: Matteo Lisanti
+  id: person:matteo-lisanti
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Noyé
+    slug: noye
+- name: Michele Ambroni
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matteo Collina
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Ivan Nicolini
+  id: person:ivan-nicolini
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Noyé
+    slug: noye
+connected:
+- name: ANTLR
+  slug: antlr
+  via:
+  - Jack Waechter
+- name: well fallen
+  slug: well-fallen
+  via:
+  - Jack Waechter
+- name: Chevalier
+  slug: chevalier
+  via:
+  - Pesca Mercuriali
+- name: Noyé
+  slug: noye
+  via:
+  - Matteo Lisanti
+  - Ivan Nicolini
+sources:
+- label: Bandcamp
+  url: https://reverie2019.bandcamp.com

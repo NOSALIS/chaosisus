@@ -1,0 +1,78 @@
+name: Kill Mannequin
+slug: kill-mannequin
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Canada
+country_code: CA
+city: Toronto
+region: null
+geo:
+  lat: 43.7064
+  lon: -79.3986
+formed: 2002
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2004
+description: Kill Mannequin was a seven-piece band from Toronto, Canada, that played with other Canadian emo and screamo bands in the early 2000s.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/10740694-Kill-Mannequin
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/020490f238e929d1d19ead1e66ae7980.jpg
+  width: 485
+  height: 300
+  page: https://www.last.fm/music/Kill+Mannequin
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/10740694-Kill-Mannequin
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Plant The Bomb
+  cover:
+    url: https://i.discogs.com/E43_ST4RG4TeZH0OWJS-3r2YAFYWlHt4RNtLNIB0wlU/rs:fit/g:sm/q:90/h:461/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMDM4/ODQ0LTE3Nzk1NDI1/MjgtNTc4MC5wbmc.jpeg
+    width: 600
+    height: 461
+  listen:
+    url: https://www.youtube.com/watch?v=-9HGG5Yv_yA
+    platform: youtube
+    embed:
+      type: youtube
+      video: -9HGG5Yv_yA
+    tracks:
+    - title: Kill Mannequin - Pushin' Shovin' Cocaine Lovin'
+      start: 0
+    - title: Kill Mannequin - Defend the Offenders
+      start: 160
+    - title: Kill Mannequin - I'll Try to Keep That in Mind
+      start: 294
+    - title: Kill Mannequin - The Catwalk's Burning But the Girl Keeps Turning Five
+      start: 431
+    - title: Plant the Bomb - Brickhouse Woman / I Want to Make Out With Your Girlfriend
+      start: 651
+    - title: Plant the Bomb - Throw the Bomb Flower
+      start: 854
+    - title: Plant the Bomb - New Style American Girlfriend / Caramel Boy
+      start: 992
+  source: https://www.discogs.com/release/22038844-Kill-Mannequin-Plant-The-Bomb-Split
+  with_links:
+  - name: Plant The Bomb
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kill+Mannequin
+- label: Discogs
+  url: https://www.discogs.com/artist/10740694-Kill-Mannequin

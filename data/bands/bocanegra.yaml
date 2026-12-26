@@ -1,0 +1,86 @@
+name: Bocanegra
+slug: bocanegra
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Mexico
+country_code: MX
+city: Guadalajara
+region: null
+geo:
+  lat: 20.6774
+  lon: -103.3475
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: st (2013)'
+periods: null
+description: Bocanegra came from Guadalajara, Mexico, and included former members of Human Plague.
+description_source:
+  label: Bandcamp
+  url: https://bocanegrapunx.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0000608070_10.jpg
+  width: 936
+  height: 620
+  page: https://bocanegrapunx.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://bocanegrapunx.bandcamp.com
+releases:
+- title: st
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4137006835_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bocanegrapunx.bandcamp.com/album/st
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 483638128
+      track: 3425471100
+  source: https://bocanegrapunx.bandcamp.com/album/st
+  with_links: []
+live: []
+members:
+- name: Johan Navarro
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chabe Martínez
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Erick Betancourt
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Alonso Mangosta Esquinca
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://bocanegrapunx.bandcamp.com

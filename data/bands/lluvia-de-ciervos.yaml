@@ -1,0 +1,89 @@
+name: Lluvia de Ciervos
+slug: lluvia-de-ciervos
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Spain
+country_code: ES
+city: Pontevedra
+region: null
+geo: null
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Lluvia de Ciervos (2016)'
+periods: null
+description: Lluvia de Ciervos, an emo and screamo band from Pontevedra, Spain.
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0006861021_10.jpg
+  width: 1200
+  height: 800
+  page: https://lluviadeciervos.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lluviadeciervos.bandcamp.com
+releases:
+- title: Lluvia de Ciervos
+  type: ep
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2667224825_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lluviadeciervos.bandcamp.com/album/lluvia-de-ciervos
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2294700587
+  source: https://lluviadeciervos.bandcamp.com/album/lluvia-de-ciervos
+live: []
+members:
+- name: David Fan
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Álvaro
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Felipe
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Miguel
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gonzalo
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lluvia+de+ciervos
+- label: Bandcamp
+  url: https://lluviadeciervos.bandcamp.com

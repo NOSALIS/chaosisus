@@ -1,0 +1,194 @@
+name: Fuck, Wolves!
+slug: fuck-wolves
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Berlin
+region: null
+geo:
+  lat: 52.5244
+  lon: 13.4105
+formed: 2008
+formed_basis: source
+ended: 2017
+status: inactive
+status_basis: source
+periods:
+- - 2008
+  - 2017
+description: Fuck, Wolves! were a four-piece band from southwestern Germany that drew on 1990s emoviolence.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Fuck,+Wolves!/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003439103_10.jpg
+  width: 1200
+  height: 919
+  page: https://fuckwolves.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://fuckwolves.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0968302936_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fuckwolves.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1497116736
+  source: https://fuckwolves.bandcamp.com/album/demo
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Chaos Is...
+  cover:
+    url: https://f4.bcbits.com/img/a2554617400_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chaosishxc.bandcamp.com/album/split-lp-w-fuck-wolves-2008
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 600310421
+      track: 2927860342
+  source: https://chaosishxc.bandcamp.com/album/split-lp-w-fuck-wolves-2008
+  with_links:
+  - name: Chaos Is...
+    slug: chaos-is
+- title: Es ist alles in Ordnung... nur in einer anderen
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3046244523_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fuckwolves.bandcamp.com/album/es-ist-alles-in-ordnung-nur-in-einer-anderen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4240326213
+      track: 3217184233
+  source: https://fuckwolves.bandcamp.com/album/es-ist-alles-in-ordnung-nur-in-einer-anderen
+  with_links: []
+- title: '... und zwischen all unseren Trümmern und Traumgebilden'
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0898318991_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fuckwolves.bandcamp.com/album/und-zwischen-all-unseren-tr-mmern-und-traumgebilden
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 530912563
+      track: 3102061532
+  source: https://fuckwolves.bandcamp.com/album/und-zwischen-all-unseren-tr-mmern-und-traumgebilden
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - AfterLife Kids
+  cover:
+    url: https://f4.bcbits.com/img/a2750509937_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://afterlifekidsmosh.bandcamp.com/album/afterlife-kids-fuck-wolves-live-split-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2052360127
+  source: https://www.discogs.com/release/4144472-Afterlife-Kids-Fuck-Wolves-Afterlife-Kids-Vs-Fuck-Wolves
+  with_links:
+  - name: AfterLife Kids
+    slug: afterlife-kids
+- title: Jetzt ist nicht jetzt, jetzt ist immer.
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4237666925_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fuckwolves.bandcamp.com/album/jetzt-ist-nicht-jetzt-jetzt-ist-immer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3928422546
+      track: 3240829966
+  source: https://fuckwolves.bandcamp.com/album/jetzt-ist-nicht-jetzt-jetzt-ist-immer
+  with_links: []
+live: []
+members:
+- name: Christian Bost
+  id: discogs:684814
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Seven Bowls Of Wrath
+    slug: null
+  - name: Impressions
+    slug: null
+  - name: Katyn
+    slug: null
+- name: Sven Werner
+  id: discogs:2301486
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Tobias Leubner
+  id: discogs:5026165
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Luis Gerken
+  id: discogs:5026180
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Aaron O'Neill
+  id: discogs:5026181
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Timo Dimmig
+  id: discogs:5026183
+  status: former
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fuck,+Wolves!
+- label: Bandcamp
+  url: https://fuckwolves.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/2532617-Fuck-Wolves!

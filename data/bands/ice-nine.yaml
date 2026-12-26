@@ -1,0 +1,189 @@
+name: Ice Nine
+slug: ice-nine
+aka: []
+genres:
+- emoviolence
+tags:
+- powerviolence
+country: United States
+country_code: US
+city: Indianapolis
+region: Indiana
+geo: null
+formed: 1993
+formed_basis: source
+ended: 1996
+status: inactive
+status_basis: source
+periods:
+- - 1993
+  - 1996
+description: Ice Nine were a powerviolence and hardcore band from Indianapolis, Indiana, active in the 1990s.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Ice+Nine/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0003950720_10.jpg
+  width: 499
+  height: 480
+  page: https://icenine2.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://icenine2.bandcamp.com
+releases:
+- title: Endive / 45 Times A Night
+  type: split
+  year: 1996
+  with:
+  - Endive
+  cover:
+    url: https://i.ytimg.com/vi/VgpN-9_vamM/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=VgpN-9_vamM
+    platform: youtube
+    embed:
+      type: youtube
+      video: VgpN-9_vamM
+    tracks:
+    - title: Endive - Voice without a face
+      start: 0
+    - title: Ice Nine - 45 times a night
+      start: 324
+  source: https://www.youtube.com/watch?v=VgpN-9_vamM
+  with_links:
+  - name: Endive
+    slug: null
+- title: Psychology And Extreme Violence
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/smia40xBYgE/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=smia40xBYgE
+    platform: youtube
+    embed:
+      type: youtube
+      video: smia40xBYgE
+    tracks:
+    - title: Surreal
+      start: 0
+    - title: City Son
+      start: 109
+    - title: Aspirin vs. Me
+      start: 199
+    - title: One Dollar Man
+      start: 329
+    - title: Walk Me Crutch
+      start: 433
+    - title: Forthcoming
+      start: 564
+  source: https://www.youtube.com/watch?v=smia40xBYgE
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Charles Bronson
+  cover:
+    url: https://i.ytimg.com/vi/AQ-j4_7qlVE/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=AQ-j4_7qlVE
+    platform: youtube
+    embed:
+      type: youtube
+      video: AQ-j4_7qlVE
+    tracks:
+    - title: Ice Nine - Tumbleweed
+      start: 0
+    - title: Ice Nine - One Would Think
+      start: 121
+    - title: Ice Nine - Decreed
+      start: 255
+    - title: Charles Bronson - History In The Making
+      start: 342
+    - title: Charles Bronson - Tony Victory Rocks
+      start: 405
+    - title: Charles Bronson - Down For The Count
+      start: 432
+    - title: Charles Bronson - 4 Hour Personality
+      start: 467
+    - title: Charles Bronson - No Point To This Song
+      start: 496
+    - title: Charles Bronson - Kill The Drunk Punks
+      start: 509
+    - title: Charles Bronson - O.L.C. Goes On Slim Fast
+      start: 518
+    - title: Charles Bronson - High School Politics
+      start: 540
+  source: https://www.youtube.com/watch?v=AQ-j4_7qlVE
+  with_links:
+  - name: Charles Bronson
+    slug: null
+- title: Discography 1993-96 (2004 HCNL Records)
+  type: comp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3110364660_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icenine2.bandcamp.com/album/discography-1993-96-2004-hcnl-records
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1372734086
+  source: https://icenine2.bandcamp.com/album/discography-1993-96-2004-hcnl-records
+  with_links: []
+live: []
+members:
+- name: Jon-Michael Gioe
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Todd Gullion
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dave Lawson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Scoth Dodson
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: John Zeps
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ice+Nine
+- label: Bandcamp
+  url: https://icenine2.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/599209-Ice-Nine-2

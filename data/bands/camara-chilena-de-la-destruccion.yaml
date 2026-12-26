@@ -1,0 +1,90 @@
+name: Cámara Chilena de la Destrucción
+slug: camara-chilena-de-la-destruccion
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Chile
+country_code: CL
+city: Temuco
+region: Araucanía
+geo:
+  lat: -38.7363
+  lon: -72.5974
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: El Hambre y Las Ganas de Comer (2026)'
+periods: null
+description: Cámara Chilena de la Destrucción is an emo and post-hardcore project formed in Temuco, Chile, in 2024. The members started it to explore sounds they had not used in their earlier projects.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/C%C3%A1mara+Chilena+de+la+Destrucci%C3%B3n/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/462b5d9dfd23ac5e1db4c4bd95023573.jpg
+  width: 828
+  height: 1104
+  page: https://www.last.fm/music/C%C3%A1mara+Chilena+de+la+Destrucci%C3%B3n
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/15853727-Cámara-Chilena-de-la-Destrucción
+releases:
+- title: El Hambre y Las Ganas de Comer
+  type: split
+  year: 2026
+  with:
+  - La Estrategia del Caracol
+  cover:
+    url: https://f4.bcbits.com/img/a0339749864_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://unisonorecords.bandcamp.com/album/el-hambre-y-las-ganas-de-comer
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2966585438
+  source: https://unisonorecords.bandcamp.com/album/el-hambre-y-las-ganas-de-comer
+  with_links:
+  - name: La Estrategia del Caracol
+    slug: null
+live: []
+members:
+- name: Antonio Rebolledo
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: David Pérez
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Diego Chacón
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Pablo Villouta
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/C%C3%A1mara+Chilena+de+la+Destrucci%C3%B3n
+- label: Discogs
+  url: https://www.discogs.com/artist/15853727-Cámara-Chilena-de-la-Destrucción

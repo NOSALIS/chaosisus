@@ -1,0 +1,295 @@
+name: Ephemera
+slug: ephemera
+aka: []
+genres:
+- screamo
+tags: []
+country: Sweden
+country_code: SE
+city: null
+region: null
+geo: null
+formed: 2015
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Gabriel of Heart On My Sleeve started Ephemera as a remote project. He wrote guitar parts and sent them to musicians from other bands to record separately.
+description_source:
+  label: Bandcamp
+  url: https://throughloverec.bandcamp.com/album/ephemera
+photo:
+  url: https://f4.bcbits.com/img/0035700729_10.jpg
+  width: 1194
+  height: 1200
+  page: https://ephemeraproject.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ephemeraproject.bandcamp.com
+releases:
+- title: Ephemera
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3749278663_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/ephemera
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 253573946
+      track: 2721320570
+  source: https://throughloverec.bandcamp.com/album/ephemera
+  with_links: []
+- title: Lost in Translation
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2157106875_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://throughloverec.bandcamp.com/album/lost-in-translation
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 177964259
+  source: https://throughloverec.bandcamp.com/album/lost-in-translation
+  with_links: []
+- title: Part II
+  type: split
+  year: 2024
+  with:
+  - Voice Of The Unheard
+  cover:
+    url: https://f4.bcbits.com/img/a0680119771_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://boslevanrecords.bandcamp.com/album/br49-part-ii-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2652845722
+      track: 2747436089
+  source: https://boslevanrecords.bandcamp.com/album/br49-part-ii-12
+  with_links:
+  - name: Voice Of The Unheard
+    slug: null
+live: []
+members:
+- name: Gabriel Bergman Lahovary
+  id: discogs:4747675
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Heart On My Sleeve
+    slug: heart-on-my-sleeve
+  - name: Followed By 37 Seconds of Happiness
+    slug: followed-by-37-seconds-of-happiness
+- name: Johan Dyrssen
+  id: discogs:2801136
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Trembling Hands
+    slug: trembling-hands
+- name: Shawn Michael Decker
+  id: discogs:3073793
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Body Of Wasps
+    slug: body-of-wasps
+  - name: Coma Regalia
+    slug: coma-regalia
+  - name: Déraciné
+    slug: deracine
+  - name: Grave of Errors
+    slug: grave-of-errors
+  - name: Hex Lariat
+    slug: hex-lariat
+  - name: It Kills Me
+    slug: it-kills-me
+  - name: kaki.o.badi
+    slug: kaki-o-badi
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: Plague Walker
+    slug: plague-walker
+  - name: The Longer We Stray From The Light
+    slug: the-longer-we-stray-from-the-light
+  - name: All These Fucking Eyes
+    slug: all-these-fucking-eyes
+  - name: Static Intervals
+    slug: static-intervals
+- name: Sebastian Engström
+  id: discogs:3963521
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Jazzbrunch
+    slug: jazzbrunch
+- name: Henrik Dahlqvist
+  id: discogs:3963522
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Arvid Ringborg
+  id: discogs:4085501
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Jazzbrunch
+    slug: jazzbrunch
+  - name: Vi som älskade varandra så mycket
+    slug: vi-som-alskade-varandra-sa-mycket
+- name: Emil Lundblad
+  id: discogs:4156966
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Daniel Thorisson
+  id: discogs:4747673
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Karl Nilsson
+  id: discogs:4747674
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Via Fondo
+    slug: via-fondo
+- name: Mattias Musikka
+  id: discogs:4747676
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Vivien
+  id: discogs:4747677
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tomas Persson
+  id: discogs:4747678
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Jazzbrunch
+  slug: jazzbrunch
+  via:
+  - Sebastian Engström
+  - Arvid Ringborg
+- name: Followed By 37 Seconds of Happiness
+  slug: followed-by-37-seconds-of-happiness
+  via:
+  - Gabriel Bergman Lahovary
+- name: Trembling Hands
+  slug: trembling-hands
+  via:
+  - Johan Dyrssen
+- name: Vi som älskade varandra så mycket
+  slug: vi-som-alskade-varandra-sa-mycket
+  via:
+  - Arvid Ringborg
+- name: Heart On My Sleeve
+  slug: heart-on-my-sleeve
+  via:
+  - Gabriel Bergman Lahovary
+- name: All These Fucking Eyes
+  slug: all-these-fucking-eyes
+  via:
+  - Shawn Michael Decker
+- name: Body Of Wasps
+  slug: body-of-wasps
+  via:
+  - Shawn Michael Decker
+- name: Coma Regalia
+  slug: coma-regalia
+  via:
+  - Shawn Michael Decker
+- name: Déraciné
+  slug: deracine
+  via:
+  - Shawn Michael Decker
+- name: Grave of Errors
+  slug: grave-of-errors
+  via:
+  - Shawn Michael Decker
+- name: Hex Lariat
+  slug: hex-lariat
+  via:
+  - Shawn Michael Decker
+- name: It Kills Me
+  slug: it-kills-me
+  via:
+  - Shawn Michael Decker
+- name: kaki.o.badi
+  slug: kaki-o-badi
+  via:
+  - Shawn Michael Decker
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Shawn Michael Decker
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Shawn Michael Decker
+- name: Plague Walker
+  slug: plague-walker
+  via:
+  - Shawn Michael Decker
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Shawn Michael Decker
+- name: The Longer We Stray From The Light
+  slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Michael Decker
+- name: Via Fondo
+  slug: via-fondo
+  via:
+  - Karl Nilsson
+sources:
+- label: Bandcamp
+  url: https://ephemeraproject.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/4596510-Ephemera-4

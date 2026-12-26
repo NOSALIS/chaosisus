@@ -1,0 +1,295 @@
+name: Lakmé
+slug: lakme
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Czechia
+country_code: CZ
+city: Prague
+region: null
+geo:
+  lat: 50.088
+  lon: 14.4208
+formed: 2006
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Lakmé was a DIY emo/hardcore/punk band from Prague, Czech republic existing between 2006 and 2009.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Lakm%C3%A9/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f33a9e2ad5184e2892108973571a1b30.jpg
+  width: 600
+  height: 401
+  page: https://www.last.fm/music/Lakm%C3%A9
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1357542-Lakmé
+releases:
+- title: Lakmé
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/op7_EQ0Dx04hmatBhJt2LtXh2TH2YAWdDTujt4joGi0/rs:fit/g:sm/q:90/h:138/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzcw/NzgtMTM0OTgxNDg5/MC00MjcyLmpwZWc.jpeg
+    width: 150
+    height: 138
+  listen:
+    url: https://archive.org/details/lakme-lakme-2006
+    platform: archive
+    embed:
+      type: archive
+      item: lakme-lakme-2006
+      files:
+      - 01 - Lakmé - Bludičky.mp3
+      - 02 - Lakmé - Nemůžu Být Tvůj Splněný Sen.mp3
+      - 03 - Lakmé - A Tolik Bych Si Přál, Aby To Pochopili.mp3
+      - 04 - Lakmé - Bez Směru.mp3
+    tracks:
+    - title: Bludičky
+      seconds: 164.453
+    - title: Nemůžu Být Tvůj Splněný Sen
+      seconds: 137.173
+    - title: A Tolik Bych Si Přál, Aby To Pochopili
+      seconds: 154.813
+    - title: Bez Směru
+      seconds: 209.28
+    source: editor
+  source: https://www.discogs.com/release/3937078-Lakmé-Lakmé
+  with_links: []
+- title: Lakmé
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/6mgZm_LtZp1x1UR_Rgpx8WNGfWUF7fU1pEN4iMZ-Yzs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDYx/ODUtMTY1MDM3MDEy/Ny00MjI0LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=9p3ii_wZDPg
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9p3ii_wZDPg
+    tracks:
+    - title: 'Život: Prodáno'
+      start: 0
+      side: A
+    - title: Potkávám Tě U Dveří
+      start: 210
+      side: A
+    - title: Krajina Živoucí Smrti
+      start: 434
+      side: A
+    - title: Stálo To Za To?
+      start: 702
+      side: B
+    - title: F.xx
+      start: 955
+      side: B
+    - title: 100 000 Stránek
+      start: 1096
+      side: B
+    - title: Solidarity (Saidiwas)
+      start: 1373
+      side: B
+  source: https://www.discogs.com/release/2806185-Lakmé-Lakmé
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Bökanövsky
+  cover:
+    url: https://f4.bcbits.com/img/a1577845215_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bokanovsky.bandcamp.com/album/split-with-lakm
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 569936989
+      track: 2432819708
+  source: https://bokanovsky.bandcamp.com/album/split-with-lakm
+  with_links:
+  - name: Bökanövsky
+    slug: bokanovsky
+- title: Discography 2006-2009
+  type: comp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4124418616_10.jpg
+    width: 438
+    height: 500
+  listen:
+    url: https://sadexratrecords.bandcamp.com/album/discography-2006-2009
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 407711082
+      track: 2081949255
+    tracks:
+    - title: Labutí Píseň
+      seconds: 133.16
+    - title: První Píseň O Naději
+      seconds: 354.547
+    - title: Krajina Živoucí Smrti II
+      seconds: 253.24
+    - title: 'Život: Prodáno'
+      seconds: 214.84
+    - title: Potkávám Tě U Dveří (Každý Den)
+      seconds: 225.414
+    - title: Krajina Živoucí Smrti
+      seconds: 269.44
+    - title: Stálo To Za To?
+      seconds: 255.96
+    - title: F.XX
+      seconds: 145.2
+    - title: 100000 Stránek
+      seconds: 279.0
+    - title: Solidarity (Saidiwas)
+      seconds: 138.374
+    - title: Naučil Jsem Se Tě Nevidět Celou
+      seconds: 357.0
+    - title: I Love Hardcore Boys (Limp Wrist)
+      seconds: 60.534
+    - title: Bestie
+      seconds: 211.787
+    - title: Bludičky
+      seconds: 150.134
+    - title: Nechci Dovolenou, Chci Volnost
+      seconds: 193.347
+    - title: Bez Směru
+      seconds: 186.707
+    - title: Nejsem Tvůj Splněný Sen
+      seconds: 147.6
+    - title: '... A Tolik Bych Si Přál Aby To Pochopili'
+      seconds: 143.0
+    - title: Je Na Nás Postavit Nové Cesty
+      seconds: 248.934
+    - title: Bludičky (Demo)
+      seconds: 164.454
+    - title: Nemůžu Být Tvůj Splněný Sen (Demo)
+      seconds: 137.174
+    - title: '... A Tolik Bych Si Přál Aby To Pochopili (Demo)'
+      seconds: 154.814
+    - title: Bez Směru (Demo)
+      seconds: 209.28
+  source: https://sadexratrecords.bandcamp.com/album/discography-2006-2009
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Bökanövsky
+  cover:
+    url: https://i.discogs.com/1_lBH9QhZxOUPkmUddNiSCDUnwCzTvmVOxHEKfeGv1Q/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTA4/ODctMTI3NDgwMDU1/MC5qcGVn.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=jJNEiPMn0NU
+    platform: youtube
+    embed:
+      type: youtube
+      video: jJNEiPMn0NU
+    tracks:
+    - title: Bökanövsky - De Couloirs En Chambres Froides
+      start: 0
+      side: A
+    - title: Bökanövsky - Slow Down
+      start: 198
+      side: A
+    - title: Lakmé - Naučil Jsem Se Nevidět Tě Celou
+      start: 315
+  source: https://www.discogs.com/release/2290887-Bökanövsky-Lakmé-Bökanövsky-Lakmé
+  with_links:
+  - name: Bökanövsky
+    slug: bokanovsky
+live: []
+members:
+- name: Martin
+  id: discogs:1357540
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ondra
+  id: discogs:1516687
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Dakhma
+    slug: null
+- name: Honza
+  id: discogs:3680133
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Remek
+    slug: remek
+  - name: Bugmen
+    slug: null
+  - name: Gattaca
+    slug: null
+  - name: Marnost
+    slug: null
+  - name: Nervy
+    slug: null
+  - name: Osawatomie
+    slug: null
+  - name: V0NT
+    slug: null
+  - name: Dakhma
+    slug: null
+  - name: Protijed
+    slug: null
+- name: Marek Zeman
+  id: discogs:4380376
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Remek
+    slug: remek
+  - name: '!úl..'
+    slug: null
+  - name: Marnost
+    slug: null
+  - name: Osawatomie
+    slug: null
+  - name: V0NT
+    slug: null
+  - name: Dakhma
+    slug: null
+  - name: Bahratal
+    slug: null
+  - name: Lament
+    slug: null
+  - name: Blau Blut
+    slug: null
+  - name: CEP
+    slug: null
+connected:
+- name: Remek
+  slug: remek
+  via:
+  - Honza
+  - Marek Zeman
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Lakm%C3%A9
+- label: Discogs
+  url: https://www.discogs.com/artist/1357542-Lakmé

@@ -1,0 +1,80 @@
+name: Aiko
+slug: aiko
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Beaumont
+region: California
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Aiko is a screamo band from Beaumont, United States.
+description_source: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/aiko-fae2b6b2c4b7f4d8.jpg
+  width: 640
+  height: 480
+  page: https://www.instagram.com/westcoast_pov/
+  credit: '@westcoast_pov'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://a1k0.bandcamp.com
+releases:
+- title: '@scream.aiko'
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1790682790_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://a1k0.bandcamp.com/album/scream-aiko
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1255933232
+  source: https://a1k0.bandcamp.com/album/scream-aiko
+live: []
+members:
+- name: Ricky Wells
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Alex Valdivia
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mason Gaskin
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ashton Amezqua
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://a1k0.bandcamp.com

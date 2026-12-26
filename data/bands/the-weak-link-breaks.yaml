@@ -1,0 +1,108 @@
+name: The Weak Link Breaks
+slug: the-weak-link-breaks
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Roanoke
+region: Virginia
+geo: null
+formed: 1997
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1997)'
+periods: null
+description: A former member of The Weak Link Breaks went on to play in Engine Down.
+description_source:
+  label: Lovitt Records
+  url: https://lovittrecords.com/artists/engine-down
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/the-weak-link-breaks-f0b3cee2038bfc93.jpg
+  width: 246
+  height: 226
+  page: https://www.last.fm/music/The+Weak+Link+Breaks/+images/8b6fc2145d0442edbd321f678b1fe476
+  credit: null
+  license: null
+  reviewed: true
+links: []
+releases:
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Jonah
+  cover:
+    url: https://i.ytimg.com/vi/FO1dyXmMDpA/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=hKX3QteQqqQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: hKX3QteQqqQ
+    tracks:
+    - title: The Weak Link Breaks - Mobile Home
+      start: 0
+    - title: The Weak Link Breaks - This is the impossible
+      start: 187
+    - title: Jonah - Souvenirs De La Maison Des Morts
+      start: 340
+  source: https://www.youtube.com/watch?v=FO1dyXmMDpA
+  with_links:
+  - name: Jonah
+    slug: jonah
+live: []
+members:
+- name: Tim Gordon
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jay McMillan
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Troy Herstine
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Frederick Ziomek
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: James Ingrassia
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jason Wood
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Weak+Link+Breaks

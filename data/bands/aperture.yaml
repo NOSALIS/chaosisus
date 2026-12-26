@@ -1,0 +1,171 @@
+name: Aperture
+slug: aperture
+aka:
+- aperture.
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Lewes
+region: Delaware
+geo:
+  lat: 38.7746
+  lon: -75.1393
+formed: 2009
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2009
+  - 2010
+description: Aperture was a five-piece screamo band from Lewes, Delaware, previously known as Summons to Yomi.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/aperture./+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/530fdd60ebab4de68b5ef0bc72bbcf52.jpg
+  width: 4000
+  height: 3000
+  page: https://www.last.fm/music/aperture.
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://aperturesummonstoyomi.bandcamp.com
+releases:
+- title: Enough Is Enough
+  type: split
+  year: 2010
+  with:
+  - Summons To Yomi
+  cover: null
+  listen:
+    url: https://aperturesummonstoyomi.bandcamp.com/album/enough-is-enough
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1570680278
+  source: https://aperturesummonstoyomi.bandcamp.com/album/enough-is-enough
+  with_links:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
+- title: Epilogue.
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0883830632_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://aperturesummonstoyomi.bandcamp.com/album/epilogue
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3610273924
+      track: 3412386029
+  source: https://aperturesummonstoyomi.bandcamp.com/album/epilogue
+  with_links: []
+- title: Hydra
+  type: split
+  year: 2014
+  with:
+  - Il Mare di Ross
+  - Riten
+  cover:
+    url: https://f4.bcbits.com/img/a3698158489_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=CkSvyQK7biA,zJUuTtL6Kus
+    platform: youtube
+    embed:
+      type: youtube
+      video: CkSvyQK7biA
+      videos:
+      - CkSvyQK7biA
+      - zJUuTtL6Kus
+    tracks:
+    - title: Aperture - Black Waves
+      seconds: 211
+    - title: Il Mare di Ross - L'ultima melodia di Chopin (sogni e realtà non coincidono mai)
+      seconds: 308
+  source: https://www.discogs.com/release/6531234-Aperture-5-Il-Mare-di-Ross-Riten-Hydra
+  with_links:
+  - name: Il Mare di Ross
+    slug: il-mare-di-ross
+  - name: Riten
+    slug: null
+live: []
+members:
+- name: Dylan
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
+  - name: Ghia
+    slug: ghia
+- name: Slater
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
+- name: Dan
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
+- name: Jarrett
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Summons To Yomi
+    slug: summons-to-yomi
+- name: Galen
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Sam
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Summons To Yomi
+  slug: summons-to-yomi
+  via:
+  - Slater
+  - Jarrett
+  - Dan
+  - Dylan
+- name: Ghia
+  slug: ghia
+  via:
+  - Dylan
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/aperture.
+- label: Bandcamp
+  url: https://aperturesummonstoyomi.bandcamp.com

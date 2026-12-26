@@ -1,0 +1,146 @@
+name: Lantern
+slug: lantern
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Rimini
+region: null
+geo:
+  lat: 44.0575
+  lon: 12.5653
+formed: 2012
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Lantern plays screamo and emoviolence in Rimini, Italy.
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0036070939_10.jpg
+  width: 1200
+  height: 795
+  page: https://noilantern.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://noilantern.bandcamp.com
+releases:
+- title: Noicomete
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0755999989_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://noilantern.bandcamp.com/album/noicomete
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2203431603
+      track: 164944268
+  source: https://noilantern.bandcamp.com/album/noicomete
+  with_links: []
+- title: Diavoleria
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1536370762_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://noilantern.bandcamp.com/album/diavoleria
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 702391907
+      track: 2467853543
+  source: https://noilantern.bandcamp.com/album/diavoleria
+  with_links: []
+- title: Ancora
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0307179079_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://controcantiproduzioni.bandcamp.com/album/ancora
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1165123355
+      track: 3384270483
+  source: https://controcantiproduzioni.bandcamp.com/album/ancora
+  with_links: []
+live: []
+members:
+- name: Sergio Savini
+  id: discogs:3733366
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Michael Barletta
+  id: discogs:3733368
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Storm{O}
+    slug: storm-o
+- name: Luca Sorbini
+  id: discogs:3733369
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Daniele Castellano
+  id: discogs:3733370
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Marco Ricciotti
+  id: discogs:3733371
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Luca Zamagna
+  id: discogs:5155592
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tommaso Gavioli
+  id: discogs:5155594
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Storm{O}
+  slug: storm-o
+  via:
+  - Michael Barletta
+sources:
+- label: Bandcamp
+  url: https://noilantern.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/3733367-Lantern-5

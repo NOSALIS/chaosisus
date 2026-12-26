@@ -1,0 +1,97 @@
+name: amamoselcolapso
+slug: amamoselcolapso
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Chile
+country_code: CL
+city: null
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: amamoselcolapso is an emoviolence band from Chile.
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://amamoselcolapso.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Oscuro
+  cover:
+    url: https://f4.bcbits.com/img/a4164821640_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amamoselcolapso.bandcamp.com/album/amamos-el-colapso-oscuro-split-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1372608494
+      track: 808395365
+  source: https://amamoselcolapso.bandcamp.com/album/amamos-el-colapso-oscuro-split-2025
+  with_links:
+  - name: Oscuro
+    slug: null
+- title: 4way split
+  year: 2026
+  type: split
+  with:
+  - Memorial para uma inexistência
+  - Atravessando o horizonte de eventos
+  - lavidaessueño...
+  source: https://luanegrarec.bandcamp.com/album/4way-split-2
+  cover:
+    url: https://f4.bcbits.com/img/a3208457140_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://luanegrarec.bandcamp.com/album/4way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1049671176
+  with_links:
+  - name: Memorial para uma inexistência
+    slug: memorial-para-uma-inexistencia
+  - name: Atravessando o horizonte de eventos
+    slug: null
+  - name: lavidaessueño...
+    slug: null
+- title: AEC/LBDK Split
+  type: split
+  year: 2026
+  with:
+  - La Belleza Del Kaos
+  cover:
+    url: https://f4.bcbits.com/img/a0713160292_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://amamoselcolapso.bandcamp.com/album/aec-lbdk-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2622064289
+      track: 3337137100
+  source: https://amamoselcolapso.bandcamp.com/album/aec-lbdk-split
+  with_links:
+  - name: La Belleza Del Kaos
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/amamoselcolapso
+- label: Bandcamp
+  url: https://amamoselcolapso.bandcamp.com

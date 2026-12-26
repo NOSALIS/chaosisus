@@ -1,0 +1,69 @@
+name: Amok
+slug: amok
+aka: []
+genres:
+- screamo
+tags: []
+country: Japan
+country_code: JP
+city: Kyoto
+region: null
+geo: null
+formed: 2004
+formed_basis: first_release
+ended: 2005
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Emersion Downfall Acoustic (2004)'
+periods: null
+description: Japanese screamo trio featuring Ryota Terada, later of The Rainrains, The Anchors and KMKMS.
+description_source:
+  label: Nikucube
+  url: https://nikucube.com/p/second-wave-japanese-screamo-2002
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/6502390-Amok-35
+releases:
+- title: Emersion Downfall Acoustic
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/wGEv1t9uuBI/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=wGEv1t9uuBI
+    platform: youtube
+    embed:
+      type: youtube
+      video: wGEv1t9uuBI
+    tracks:
+    - title: Urgh
+      start: 0
+    - title: Machine Man
+      start: 90
+    - title: Cuttoo
+      start: 347
+    - title: Tsuirakuno Sentensei
+      start: 626
+    - title: Death 13
+      start: 811
+    - title: Own
+      start: 1027
+    - title: Kaminari Rain
+      start: 1251
+    - title: Doubtful Tambourine
+      start: 1528
+    - title: Kisimu Highway
+      start: 1730
+    - title: Avalon
+      start: 1820
+  source: https://www.youtube.com/watch?v=wGEv1t9uuBI
+live: []
+members: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/6502390-Amok-35

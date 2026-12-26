@@ -1,0 +1,73 @@
+name: De Vagues Souvenirs
+slug: de-vagues-souvenirs
+aka: []
+genres:
+- screamo
+tags: []
+country: France
+country_code: FR
+city: Brest
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo (2025)'
+periods: null
+description: De Vagues Souvenirs plays emotive screamo.
+description_source:
+  label: Bandcamp
+  url: https://devaguessouvenirs.bandcamp.com
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/de-vagues-souvenirs-c4ef382c46d2e100.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=WOZGFeIZcSs&t=548s
+  credit: Bruno Guézennec
+  license: Not stated
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://devaguessouvenirs.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3305529218_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://devaguessouvenirs.bandcamp.com/album/demo-2025
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 910729206
+  source: https://devaguessouvenirs.bandcamp.com/album/demo-2025
+- title: Narco Sous-Marin
+  year: 2026
+  type: lp
+  source: https://devaguessouvenirs.bandcamp.com/album/narco-sous-marin
+  cover:
+    url: https://f4.bcbits.com/img/a3035195359_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://devaguessouvenirs.bandcamp.com/album/narco-sous-marin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3797671036
+  with_links: []
+  with: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/De+Vagues+Souvenirs
+- label: Bandcamp
+  url: https://devaguessouvenirs.bandcamp.com

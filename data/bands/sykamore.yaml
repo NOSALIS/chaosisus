@@ -1,0 +1,166 @@
+name: Sykamore
+slug: sykamore
+aka:
+- sykamore
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Columbus
+region: Ohio
+geo:
+  lat: 39.9612
+  lon: -82.9988
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Sykamore is a screamo band from Columbus, United States.
+description_source: null
+photo:
+  url: https://i.ytimg.com/vi/w3r-zlQMbTc/maxresdefault.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=w3r-zlQMbTc
+  credit: YouTube
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://sykamore.bandcamp.com
+releases:
+- title: Demo '25
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2828196243_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tciithrecords.bandcamp.com/album/demo-25
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2196516037
+  source: https://tciithrecords.bandcamp.com/album/demo-25
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Mindfull
+  - Edward Abbey
+  - septumswordfight
+  cover:
+    url: https://f4.bcbits.com/img/a4122578842_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sykamore.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 304001879
+      track: 1112036227
+  source: https://sykamore.bandcamp.com/album/four-way-split
+  with_links:
+  - name: Mindfull
+    slug: mindfull
+  - name: Edward Abbey
+    slug: edward-abbey
+  - name: septumswordfight
+    slug: null
+- title: this forest hates you.
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0078573074_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sykamore.bandcamp.com/album/this-forest-hates-you
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2302486398
+      track: 2847120636
+  source: https://sykamore.bandcamp.com/album/this-forest-hates-you
+  with_links: []
+- title: winter promo
+  type: ep
+  year: 2026
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a1453363195_10.jpg
+    width: 1200
+    height: 1200
+  source: https://sykamore.bandcamp.com/album/winter-promo
+  listen:
+    url: https://sykamore.bandcamp.com/album/winter-promo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2128860838
+live:
+- title: Sykamore live at Punk Porch Columbus, Ohio 7/16/26 (Full Set)
+  url: https://www.youtube.com/watch?v=2ukVbeGWh60
+  channel: accident prone productions
+  kind: full_set
+  year: 2026
+  seconds: 1040
+  views: 140
+  embed:
+    type: youtube
+    video: 2ukVbeGWh60
+- title: Sykamore live at Dirty Dungarees Columbus, Ohio 5/24/26 (Full Set)
+  url: https://www.youtube.com/watch?v=w3r-zlQMbTc
+  channel: accident prone productions
+  kind: full_set
+  year: 2026
+  seconds: 1335
+  views: 28
+  embed:
+    type: youtube
+    video: w3r-zlQMbTc
+members:
+- name: Holden
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Kenny
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Aiden
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Nolan Evan’s
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/17738316-Sykamore-2
+- label: Bandcamp
+  url: https://sykamore.bandcamp.com

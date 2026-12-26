@@ -1,0 +1,107 @@
+name: Deers!
+slug: deers
+aka:
+- DEERS!
+- deers
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Sacramento
+region: California
+geo: null
+formed: 2008
+formed_basis: first_release
+ended: null
+status: null
+status_basis: null
+periods: null
+description: Screamo band from Sacramento, California. Chris played drums, Jeff played guitar and Ryan played bass; all three shared vocals.
+description_source:
+  label: What Are Blood Wings?
+  url: https://whatarebloodwings.blogspot.com/2010/02/deers.html
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f4a9371cef74449ea9f52de442afe77a.jpg
+  width: 500
+  height: 334
+  page: https://www.last.fm/music/Deers!/+images/f4a9371cef74449ea9f52de442afe77a
+  credit: Last.fm
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Matsuri
+  cover:
+    url: https://i.discogs.com/gRbubpZ6gbqFnAHbRdnHqewfj3p3-CD5OyviQxpjfio/rs:fit/g:sm/q:90/h:600/w:551/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzYz/OTQ3LTE2ODE1MjEx/NTktMjMwMC5qcGVn.jpeg
+    width: 551
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=9D31Yr5aWJw
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9D31Yr5aWJw
+    tracks:
+    - title: Matsuri - Ghost Towns And Graveyards
+      start: 0
+    - title: Matsuri - Kurt Russel
+      start: 98
+    - title: Matsuri - Fist Of Chocolove
+      start: 186
+    - title: Deers! - I Eat Happy Memories
+      start: 465
+    - title: Deers! - Failed Missions To The Moon, I’m Getting Really Sick Of Sand
+      start: 654
+    - title: Deers! - I’m Sorry Things Are Just A Little Hard Right Now
+      start: 817
+  source: https://www.discogs.com/master/3057551-Matsuri-Deers-Matsuri-Deers
+  with_links:
+  - name: Matsuri
+    slug: matsuri
+live:
+- title: (PARTIAL SET) DEERS LIVE at DIRTY DUNGAREES (3/30/25)
+  url: https://www.youtube.com/watch?v=t1x4wI6-BeY
+  channel: Whitetail Records
+  kind: full_set
+  year: 2025
+  seconds: 1086
+  views: 181
+  embed:
+    type: youtube
+    video: t1x4wI6-BeY
+members:
+- name: Jeff
+  id: discogs:3274514
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Mary Ryan
+  id: discogs:3398357
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Chris
+  id: discogs:4311573
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2132204-Deers!
+- label: Bandcamp
+  url: https://deerscreamo.bandcamp.com
+status_note: null

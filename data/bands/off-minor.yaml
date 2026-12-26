@@ -1,0 +1,373 @@
+name: Off Minor
+slug: off-minor
+aka:
+- OFF MINOR
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: New York City
+region: null
+geo:
+  lat: 40.7143
+  lon: -74.006
+formed: 1999
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2008
+description: Off Minor were an American post-hardcore band from New York City, United States. They formed in 1999 with Jamie Behar, Matt Smith, and Steven Roche, all former Saetia members.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Off_Minor_%28band%29
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Off_Minor_%281%29.jpg
+  width: 1024
+  height: 683
+  page: https://commons.wikimedia.org/wiki/File:Off_Minor_(1).jpg
+  credit: Marc Fuyà from Girona, España
+  license: CC BY-SA 2.0
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1107540
+releases:
+- title: Off Minor
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/2fe01848-fd13-4840-ada5-4ad4bb0c44b7/38059844041-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=tegP98oUuGY
+    platform: youtube
+    embed:
+      type: youtube
+      video: tegP98oUuGY
+    tracks:
+    - title: Problematic Courtship
+      start: 0
+    - title: My Recovery
+      start: 120
+    - title: Farewell Ne'er Do Well
+      start: 280
+    - title: Willow Weep For Me
+      start: 453
+    - title: Remainder
+      start: 566
+    - title: Perfect Strangers
+      start: 693
+  source: https://musicbrainz.org/release-group/762a6947-965a-3e09-86a8-e6b4567115aa
+  with_links: []
+- title: The Heat Death of the Universe
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/11b8e884-b2de-4f7f-bf5e-0e8db76c9221/11585171452-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=FBhy3k0CJbI
+    platform: youtube
+    embed:
+      type: youtube
+      video: FBhy3k0CJbI
+    tracks:
+    - title: The Heat Death Of The Universe
+      start: 0
+    - title: This Is A Hostage Situation
+      start: 169
+    - title: It's A Beauty
+      start: 369
+    - title: Punch For Punch
+      start: 437
+    - title: The Transient
+      start: 725
+    - title: Staring Down The Barrel Of Limited Options
+      start: 826
+    - title: Spartan
+      start: 996
+    - title: Monday Morning Quarterbacks
+      start: 1105
+    - title: Off Minor
+      start: 1281
+  source: https://musicbrainz.org/release-group/899407ad-c08c-3fa7-a8f5-8200185395ca
+  with_links: []
+- title: Tour
+  type: split
+  year: 2003
+  with:
+  - Life Detecting Coffins
+  cover:
+    url: https://i.discogs.com/6__1lWXGLRxe2vOT7ru2kCcOVd8iLJRESM2NW7-242s/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2OTg2/MDYtMTY3MzgwNjcy/MS0zNzgzLmpwZWc.jpeg
+    width: 600
+    height: 589
+  listen:
+    url: https://www.youtube.com/watch?v=ClprMhHJv54
+    platform: youtube
+    embed:
+      type: youtube
+      video: ClprMhHJv54
+    tracks:
+    - title: Off Minor - In S.L
+      start: 0
+    - title: Off Minor - Staring Down The Barrel Of Limited Options
+      start: 115
+    - title: Life Detecting Coffins - The Island Song
+      start: 286
+  source: https://www.discogs.com/release/2698606-Off-Minor-And-Life-Detecting-Coffins-Tour-7
+  with_links:
+  - name: Life Detecting Coffins
+    slug: null
+- title: Innominate
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3185181120_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/innominate
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 198098882
+      track: 3402210143
+  source: https://zegemabeachrecords.bandcamp.com/album/innominate
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - St. Albans Kids
+  cover:
+    url: https://f4.bcbits.com/img/a4133489128_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hometapingkilledmusic.bandcamp.com/album/st-albans-kids-off-minor-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1161322401
+      track: 1702344757
+  source: https://musicbrainz.org/release-group/f4e33e60-3dd8-4999-af08-674f5f5eeb78
+  with_links:
+  - name: St. Albans Kids
+    slug: st-albans-kids
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - My Disco
+  cover:
+    url: https://coverartarchive.org/release/aff9a97e-0ed2-41d7-9e8e-b18ea895a835/40500756623-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=wNkzCoImg4E
+    platform: youtube
+    embed:
+      type: youtube
+      video: wNkzCoImg4E
+    tracks:
+    - title: Off Minor - Some Clown
+      start: 0
+    - title: My Disco - Troubled Receiver
+      start: 179
+  source: https://www.discogs.com/master/1122814-Off-Minor-My-Disco-Some-Clown-Troubled-Receiver
+  with_links:
+  - name: My Disco
+    slug: null
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - killie
+  cover:
+    url: https://coverartarchive.org/release/0462ea1a-93f6-4c83-9dec-508289e9be90/44383898098-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=s9XvOmq6I78
+    platform: youtube
+    embed:
+      type: youtube
+      video: s9XvOmq6I78
+    tracks:
+    - title: Off Minor - Some Clown
+      start: 0
+    - title: Off Minor - Abbatoir
+      start: 176
+    - title: Off Minor - Everything Explicit
+      start: 260
+    - title: killie - 体脂肪と戦う
+      start: 624
+    - title: killie - 脳死が俺の側に
+      start: 944
+  source: https://musicbrainz.org/release-group/acdc60fd-9213-4c5c-9531-941aaeea8def
+  with_links:
+  - name: killie
+    slug: killie
+- title: Some Blood
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/8a029c66-7cc2-4188-85df-af300a147440/44363228084-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=BOyUQ9TZKNI,-ePci2HAaZc,Fxkfvskqc3Q,3HnRjExHZfE,KsO48xIyUGw
+    platform: youtube
+    embed:
+      type: youtube
+      video: BOyUQ9TZKNI
+      videos:
+      - BOyUQ9TZKNI
+      - -ePci2HAaZc
+      - Fxkfvskqc3Q
+      - 3HnRjExHZfE
+      - KsO48xIyUGw
+    tracks:
+    - title: Neologist
+      seconds: 157
+    - title: Some Blood
+      seconds: 132
+    - title: Everything Explicit
+      seconds: 355
+    - title: To an Ex
+      seconds: 129
+    - title: Practice Absence
+      seconds: 528
+  source: https://musicbrainz.org/release-group/1f34af63-9cb8-3913-bcb8-d16b1f91066e
+  with_links: []
+live:
+- title: Off Minor @ 924 Gilman Street 12/27/2002
+  url: https://www.youtube.com/watch?v=U-a67sZTLXU
+  channel: To Live A Lie Records
+  kind: full_set
+  year: 2002
+  seconds: 1636
+  views: 6679
+  embed:
+    type: youtube
+    video: U-a67sZTLXU
+members:
+- name: Jamie Behar
+  id: discogs:1107524
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: 1999–2008
+  also:
+  - name: Saetia
+    slug: saetia
+  - name: Lytic
+    slug: lytic
+  - name: Coercion
+    slug: null
+  - name: Olde Ghost
+    slug: null
+  - name: Tapeworm
+    slug: null
+  - name: Guns Don't Run
+    slug: null
+  - name: Pembroke
+    slug: null
+- name: Kevin Roche
+  id: discogs:1485701
+  status: current
+  roles:
+  - bass
+  years: 2001–2008
+  also:
+  - name: Yo Man Go!
+    slug: null
+  - name: Life Detecting Coffins
+    slug: null
+  - name: Bore War
+    slug: null
+- name: Steven Roche
+  id: discogs:417888
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: 1999–2008
+  also:
+  - name: Saetia
+    slug: saetia
+  - name: Yaphet Kotto
+    slug: yaphet-kotto
+  - name: Books Lie
+    slug: null
+  - name: Yo Man Go!
+    slug: null
+  - name: Amateur Party
+    slug: null
+  - name: Pink Coffins
+    slug: null
+  - name: Bore War
+    slug: null
+  - name: War Emblem
+    slug: null
+  - name: Ordinary Lives
+    slug: null
+  - name: Crossed Keys
+    slug: null
+  - name: None But Equals
+    slug: null
+  - name: Xanax
+    slug: null
+- name: Matt Smith
+  id: discogs:1107520
+  status: former
+  roles:
+  - bass
+  years: 1999–2001
+  also:
+  - name: Saetia
+    slug: saetia
+  - name: Hot Cross
+    slug: hot-cross
+  - name: Total Fucking Destruction
+    slug: null
+connected:
+- name: Saetia
+  slug: saetia
+  via:
+  - Steven Roche
+  - Jamie Behar
+  - Matt Smith
+- name: Lytic
+  slug: lytic
+  via:
+  - Jamie Behar
+- name: Yaphet Kotto
+  slug: yaphet-kotto
+  via:
+  - Steven Roche
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Matt Smith
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/9fdb0aba-13a6-42bc-8953-d4035b1f3cfc
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Off_Minor_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Off+Minor
+- label: Discogs
+  url: https://www.discogs.com/artist/1107540-Off-Minor

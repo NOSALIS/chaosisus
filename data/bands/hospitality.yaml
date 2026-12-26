@@ -1,0 +1,119 @@
+name: /hospitality/
+slug: hospitality
+aka:
+- Hospitality
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Kennesaw
+region: Georgia
+geo:
+  lat: 34.0234
+  lon: -84.6155
+formed: 2023
+formed_basis: source
+ended: 2025
+status: inactive
+status_basis: source
+status_note: null
+periods:
+- - 2023
+  - 2025
+description: /hospitality/ was a five-piece screamo band from Kennesaw, Georgia, active from 2023 to 2025.
+description_source:
+  label: Bandcamp
+  url: https://slashhospitalityslash.bandcamp.com/
+photo:
+  url: https://f4.bcbits.com/img/0036392693_0.jpg
+  width: 1200
+  height: 1200
+  page: https://slashhospitalityslash.bandcamp.com/
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://slashhospitalityslash.bandcamp.com/
+releases:
+- title: Live at SBC
+  type: ep
+  year: 2023
+  with: []
+  with_links: []
+  cover:
+    url: https://f4.bcbits.com/img/a0580050659_0.jpg
+    width: 1200
+    height: 1200
+  source: https://slashhospitalityslash.bandcamp.com/album/live-at-sbc
+  listen:
+    url: https://slashhospitalityslash.bandcamp.com/album/live-at-sbc
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3940511255
+- title: And When I Close My Eyes, I'm Still Spinning
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3530637079_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://oliverglennrecords.bandcamp.com/album/and-when-i-close-my-eyes-im-still-spinning
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2859285967
+      track: 4047581985
+  source: https://oliverglennrecords.bandcamp.com/album/and-when-i-close-my-eyes-im-still-spinning
+  with_links: []
+live: []
+members:
+- name: Jack Morris
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Justin McPhillips
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jaden Stubbs
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Alex Valverde
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Dan Csenar
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://slashhospitalityslash.bandcamp.com/
+- label: Discogs
+  url: https://www.discogs.com/artist/12867350-hospitality

@@ -1,0 +1,199 @@
+name: Noisy Sins of the Insect
+slug: noisy-sins-of-the-insect
+aka:
+- Noisy Sins Of The Insect
+- Noisy Sins of The Insect
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Turkey
+country_code: TR
+city: Istanbul
+region: null
+geo:
+  lat: 41.0138
+  lon: 28.9497
+formed: 2005
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2007
+description: Noisy Sins of the Insect were a screamo band from Istanbul, Türkiye, active from 2005 to 2007. They worked with Emuzah Records.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Noisy+Sins+of+the+Insect/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/6019494b60a84746a12ff76ca81d05c5.jpg
+  width: 600
+  height: 450
+  page: https://www.last.fm/music/Noisy+Sins+of+the+Insect/+images/6019494b60a84746a12ff76ca81d05c5
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://noisysinsoftheinsect.bandcamp.com
+releases:
+- title: NSOTI
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/HIyb0DBxqQPBdnWQU0zavOFeeN1Dw6DG5gEsTWVsQGA/rs:fit/g:sm/q:90/h:320/w:320/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjIy/NzA1LTE3MjA5ODYw/OTctMzg3My5qcGVn.jpeg
+    width: 320
+    height: 320
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=bOxauTPsEGM,4C_17vajFNQ,DSp6cR-Nzqg,jqx49geTDTY,T5OUNHM8Ejg,gnTq5tsT4_8,uAXDeRo9KU4,F5ETrdIg1Kc,XSZIR4LFq5o,l6vBwrm6mjA
+    platform: youtube
+    embed:
+      type: youtube
+      video: bOxauTPsEGM
+      videos:
+      - bOxauTPsEGM
+      - 4C_17vajFNQ
+      - DSp6cR-Nzqg
+      - jqx49geTDTY
+      - T5OUNHM8Ejg
+      - gnTq5tsT4_8
+      - uAXDeRo9KU4
+      - F5ETrdIg1Kc
+      - XSZIR4LFq5o
+      - l6vBwrm6mjA
+    tracks:
+    - title: Experiment 00
+      seconds: 76
+    - title: Experiment 1
+      seconds: 166
+    - title: Experiment 02
+      seconds: 210
+    - title: Cursed Day
+      seconds: 106
+    - title: Dear God, I Don't Feel Alive
+      seconds: 144
+    - title: The Place in the Hope
+      seconds: 138
+    - title: There Won't be a 'My Life'
+      seconds: 149
+    - title: Lora
+      seconds: 123
+    - title: An Exit, But it Was Useless.
+      seconds: 96
+    - title: Open Arm's Revenge
+      seconds: 217
+  source: https://www.discogs.com/release/31222705-Noisy-Sins-Of-The-Insect-NSOTI
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Daighila
+  cover:
+    url: https://i.discogs.com/sO8z_bbdkZqOiyq3wknTEo7jEOkGyRig1oZOYh0og_8/rs:fit/g:sm/q:90/h:600/w:383/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MjEy/MDUtMTY4MzQ2MDE5/My01MTk5LmpwZWc.jpeg
+    width: 383
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=ZHYv5UpQVSM
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZHYv5UpQVSM
+    tracks:
+    - title: Noisy Sins Of The Insects - An exit but it was useless
+      start: 0
+    - title: Noisy Sins Of The Insects - There won't be a my life
+      start: 95
+    - title: Noisy Sins Of The Insects - Lora
+      start: 248
+    - title: Noisy Sins Of The Insects - Dear god, I don't feel alive
+      start: 360
+    - title: Noisy Sins Of The Insects - Dennis, I've got new shoes
+      start: 510
+    - title: Daighila - Singing an unsung song
+      start: 785
+    - title: Daighila - Orient
+      start: 990
+    - title: Daighila - Above grey clouds
+      start: 1180
+    - title: Daighila - You fuckers wear make ups
+      start: 1277
+    - title: Daighila - There is no red in my blue
+      start: 1445
+  source: https://www.discogs.com/release/3521205-Noisy-Sins-Of-The-Insect-Daighila-Noisy-Sins-Of-The-Insect-Daighila
+  with_links:
+  - name: Daighila
+    slug: daighila
+live: []
+members:
+- name: Ugur Yildirim
+  id: discogs:5384550
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Residuum
+    slug: null
+  - name: Sakatat
+    slug: null
+  - name: Decaying Purity
+    slug: null
+  - name: Ultimate Blowup
+    slug: null
+  - name: Taphos
+    slug: null
+  - name: Lecture
+    slug: null
+  - name: Stevan Flipovic
+    slug: stevan-flipovic
+  - name: Truth We Defend
+    slug: null
+  - name: Neglected
+    slug: null
+  - name: Never Reach Home
+    slug: null
+  - name: Circuits Made Flesh
+    slug: null
+  - name: Bliss
+    slug: null
+- name: Alper Erkut
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Onur Güzel
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Oğuz Erman
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Ercan Akkaya
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Stevan Flipovic
+  slug: stevan-flipovic
+  via:
+  - Ugur Yildirim
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Noisy+Sins+of+the+Insect
+- label: Discogs
+  url: https://www.discogs.com/artist/2697070-Noisy-Sins-Of-The-Insect
+- label: Bandcamp
+  url: https://noisysinsoftheinsect.bandcamp.com

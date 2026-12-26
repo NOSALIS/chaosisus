@@ -1,0 +1,76 @@
+name: santuario de mariposas
+slug: santuario-de-mariposas
+aka: []
+genres:
+- emoviolence
+tags: []
+country: Argentina
+country_code: AR
+city: Buenos Aires
+region: null
+geo:
+  lat: -34.6131
+  lon: -58.3772
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Santuario de Mariposas describes its music as queer skramz that mixes grindcore, noise and emoviolence.
+description_source:
+  label: Bandcamp
+  url: https://santuariodemariposas.bandcamp.com
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/santuario-de-mariposas-31530b8452e189ad.jpg
+  width: 640
+  height: 480
+  page: https://www.instagram.com/espectro____/
+  credit: '@espectro____'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://santuariodemariposas.bandcamp.com
+releases:
+- title: ensayos de fin de año
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3925567211_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://santuariodemariposas.bandcamp.com/album/ensayos-de-fin-de-a-o
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 838022523
+      track: 3131256951
+  source: https://santuariodemariposas.bandcamp.com/album/ensayos-de-fin-de-a-o
+  with_links: []
+live: []
+members:
+- name: Kastillo ☠︎︎
+  id: null
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: null
+  also: []
+- name: Okami ☣
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/santuario+de+mariposas
+- label: Bandcamp
+  url: https://santuariodemariposas.bandcamp.com

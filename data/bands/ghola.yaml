@@ -1,0 +1,157 @@
+name: GHOLA
+slug: ghola
+aka:
+- G H O L A
+- Ghola
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: GHOLA is a band from Chicago, United States, that plays screamo and emoviolence.
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0048161675_10.jpg
+  width: 1000
+  height: 667
+  page: https://gholaviolencechicago.bandcamp.com/music
+  credit: Bandcamp
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://gholaviolencechicago.bandcamp.com
+releases:
+- title: Aeon
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4292456184_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/aeon
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1050962243
+      track: 2061666284
+  source: https://zegemabeachrecords.bandcamp.com/album/aeon
+  with_links: []
+live: []
+members:
+- name: Trilly James
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Crowning
+    slug: crowning
+- name: Erik Anderson
+  id: discogs:8229940
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Lord Snow
+    slug: lord-snow
+  - name: inosuke
+    slug: inosuke
+  - name: Stormlight
+    slug: stormlight
+  - name: Suffix
+    slug: suffix
+  - name: Lautrec
+    slug: lautrec
+- name: Issey Suzuki
+  id: person:issey-suzuki
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Oaktails
+    slug: oaktails
+- name: Nic Kuczynski
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Frail Body
+    slug: frail-body
+- name: Zach Peterson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Justin Orr
+  id: null
+  status: current
+  roles:
+  - synthesizer
+  years: null
+  also:
+  - name: Crowning
+    slug: crowning
+  - name: iwan
+    slug: iwan
+connected:
+- name: Crowning
+  slug: crowning
+  via:
+  - Justin Orr
+  - Trilly James
+- name: Frail Body
+  slug: frail-body
+  via:
+  - Nic Kuczynski
+- name: inosuke
+  slug: inosuke
+  via:
+  - Erik Anderson
+- name: iwan
+  slug: iwan
+  via:
+  - Justin Orr
+- name: Lord Snow
+  slug: lord-snow
+  via:
+  - Erik Anderson
+- name: Oaktails
+  slug: oaktails
+  via:
+  - Issey Suzuki
+- name: Stormlight
+  slug: stormlight
+  via:
+  - Erik Anderson
+- name: Suffix
+  slug: suffix
+  via:
+  - Erik Anderson
+- name: Lautrec
+  slug: lautrec
+  via:
+  - Erik Anderson
+sources:
+- label: Bandcamp
+  url: https://gholaviolencechicago.bandcamp.com

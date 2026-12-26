@@ -1,0 +1,67 @@
+name: '...askyouask'
+slug: askyouask
+aka: []
+genres:
+- screamo
+tags: []
+country: Indonesia
+country_code: ID
+city: Purwokerto
+region: null
+geo:
+  lat: -7.4214
+  lon: 109.2344
+formed: 2024
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2024
+  - null
+description: askyouask is a screamo and emotional hardcore project from Purwokerto, Indonesia, formed in 2024.
+description_source:
+  label: Bandcamp
+  url: https://askyouask.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0044776684_10.jpg
+  width: 1200
+  height: 1200
+  page: https://askyouask.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://askyouask.bandcamp.com
+releases:
+- title: between quiet collapses
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1501072663_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://askyouask.bandcamp.com/album/between-quiet-collapses
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3773031562
+      track: 3182446377
+  source: https://askyouask.bandcamp.com/album/between-quiet-collapses
+  with_links: []
+live: []
+members:
+- name: Ndan
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/...askyouask
+- label: Bandcamp
+  url: https://askyouask.bandcamp.com

@@ -1,0 +1,112 @@
+name: nhomme
+slug: nhomme
+aka:
+- NHOMME
+- Nhomme
+genres:
+- screamo
+- emoviolence
+tags:
+- mathy
+- blackened
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo: null
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+status_note: 2026 Taiwan tour and band interview
+periods: null
+description: nhomme is a screamo band from Tokyo that draws on math rock.
+description_source:
+  label: Deaf Touch
+  url: https://deaftouch.kktix.cc/events/nhommetw26?locale=zh-TW
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fab10ec8d862dad7567185c7dc1e32fc.jpg
+  width: 960
+  height: 638
+  page: https://www.last.fm/music/nhomme
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://nhomme.bandcamp.com
+releases:
+- title: 一種の過音
+  type: ep
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2894382556_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://zegemabeachrecords.bandcamp.com/album/--6
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1100243158
+  source: https://zegemabeachrecords.bandcamp.com/album/--6
+- title: Two
+  type: split
+  year: 2019
+  with:
+  - pale
+  - 冬蟲夏草
+  - 明日の叙景
+  cover:
+    url: https://coverartarchive.org/release/aace67f6-4af8-40d9-b3f7-463dbbed9d59/31273844065-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://nhomme.bandcamp.com/album/two
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1473617493
+  source: https://musicbrainz.org/release-group/9697d40c-89c8-4305-8aa0-a5a1c0b1559c
+  with_links:
+  - name: pale
+    slug: null
+  - name: 冬蟲夏草
+    slug: null
+  - name: 明日の叙景
+    slug: null
+live: []
+members:
+- name: Yuto Yoneya
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: rejoined 2024
+  also: []
+- name: Yuma Abe
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kikuchi
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/73dae7bd-8b04-4439-b530-db497f4db227
+- label: Last.fm
+  url: https://www.last.fm/music/nhomme
+- label: Discogs
+  url: https://www.discogs.com/artist/7487263-Nhomme
+- label: Bandcamp
+  url: https://nhomme.bandcamp.com

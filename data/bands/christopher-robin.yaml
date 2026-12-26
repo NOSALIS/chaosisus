@@ -1,0 +1,87 @@
+name: Christopher Robin
+slug: christopher-robin
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Seattle
+region: Washington
+geo: null
+formed: 1994
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Christopher Robin (1994)'
+periods: null
+description: Christopher Robin was a chaotic hardcore band from Seattle, Washington.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2022/05/christopher-robin-christopher-robin-7.html
+photo:
+  url: https://blogger.googleusercontent.com/img/a/AVvXsEgUPzHgu44sBlfXtrmye3hEwTHx4cdshazXR9y5iJ6jStfHpPbetvUVr4uOtUYymRexPfonFvrOqiY68hiTK709DflpDtKYqnT1BQmJIIVH1XG_84gFmWIUYVKOESYXid6Cr0f_3ZB9tbq-o90TOO6sM9s7RH4fUCdhf_cNZMKCps-9t_iaDDZBWExy
+  width: 351
+  height: 500
+  page: https://canadianwastelandarchives.blogspot.com/2022/05/christopher-robin-christopher-robin-7.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
+releases:
+- title: Christopher Robin
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/tUUBwLyuKGA/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=tUUBwLyuKGA
+    platform: youtube
+    embed:
+      type: youtube
+      video: tUUBwLyuKGA
+    tracks:
+    - title: Dethel Ether
+      start: 0
+    - title: Brother
+      start: 78
+    - title: Songsonrise
+      start: 296
+    - title: One Million And One Watts
+      start: 436
+  source: https://www.youtube.com/watch?v=tUUBwLyuKGA
+live: []
+members:
+- name: Avalon Kalin
+  id: discogs:2369025
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Andy Sells
+  id: discogs:461314
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tony Palmasani
+  id: discogs:3346382
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rob Booher
+  id: discogs:3346381
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources: []

@@ -1,0 +1,100 @@
+name: The Five Year Plan!
+slug: the-five-year-plan
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: St. John’s
+region: Newfoundland and Labrador
+geo: null
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2004)'
+periods: null
+description: The Five Year Plan! were a screamo band from St. John's, Newfoundland, active from October 2003 to August 2004.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2022/05/the-five-year-plan-discography.html
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/f75c15cb70724a97a19d5ae1028bcd58.jpg
+  width: 448
+  height: 592
+  page: https://www.last.fm/music/The+Five+Year+Plan!
+  credit: Last.fm
+links: []
+releases:
+- title: Demo
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/IuJowemmA9E/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=IuJowemmA9E
+    platform: youtube
+    embed:
+      type: youtube
+      video: IuJowemmA9E
+    tracks:
+    - title: Excuse Me But Why Does Your Revolution Smell Like Vermouth?
+      start: 0
+    - title: Measuring Up
+      start: 39
+    - title: Tony's Song
+      start: 99
+    - title: One Leg Is No Way To Grow Up
+      start: 103
+    - title: A Guide To Prosperity In Two Thousand Pages Or Less
+      start: 174
+    - title: Forty Days In Autumn
+      start: 253
+    - title: Project Cell Death
+      start: 273
+    - title: Freedom Favours The Brave
+      start: 551
+    - title: Community Kitchens = An End To Kitchen Slavery
+      start: 612
+    - title: Following In The Footsteps Of A Great Lie
+      start: 640
+    - title: Rumour In The Marketplace
+      start: 689
+    - title: A Grace Like Winter
+      start: 889
+    - title: Handshakes Have A New Meaning
+      start: 939
+  source: https://www.youtube.com/watch?v=IuJowemmA9E
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Greta Garbo
+  cover:
+    url: https://i.ytimg.com/vi/WFNfPTLHCmc/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://jamesmarch.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3224997277
+  source: https://jamesmarch.bandcamp.com/album/split
+  with_links:
+  - name: Greta Garbo
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Five+Year+Plan!
+- label: Discogs
+  url: https://www.discogs.com/artist/11183594-The-Five-Year-Plan!

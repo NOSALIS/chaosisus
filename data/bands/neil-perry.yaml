@@ -1,0 +1,424 @@
+name: Neil Perry
+slug: neil-perry
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Freehold Township
+region: New Jersey
+geo:
+  lat: 40.2601
+  lon: -74.2738
+formed: 1998
+formed_basis: source
+ended: 2002
+status: inactive
+status_basis: source
+periods:
+- - 1998
+  - 2002
+description: Neil Perry was an American screamo band from New Jersey. Jon Marinari played bass and vocals in You and I. After they split, he and ex-members of Red All Over started Neil Perry. The band worked mainly with Level Plane Records and broke up in 2002.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Neil_Perry_%28band%29
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Neil_Perry.jpg
+  width: 1200
+  height: 813
+  page: https://commons.wikimedia.org/wiki/File:Neil_Perry.jpg
+  credit: Scocrista
+  license: CC BY-SA 3.0
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/679880-Neil-Perry-2
+releases:
+- title: Neil Perry
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/AD9md04cWRoiPAXSHiPBW6uXgaeyQDozJGCaVSM99dA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDgz/NjItMTU5OTY2NDg3/OC05MTcxLmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=b3ZCyts_Qss
+    platform: youtube
+    embed:
+      type: youtube
+      video: b3ZCyts_Qss
+    tracks:
+    - title: The Last Sip Is 90% Spit
+      start: 0
+    - title: Short-haired Metal
+      start: 92
+    - title: Oh Shit
+      start: 129
+    - title: Catalyst
+      start: 155
+    - title: Moira
+      start: 214
+    - title: Elvis [Wears Nike]
+      start: 231
+    - title: Fuck You
+      start: 279
+    - title: There Was Definitely A Point When The Victim Passed Out... Then The Killer Kicked Him
+      start: 384
+    - title: I'm Sad For You
+      start: 465
+  source: https://www.discogs.com/release/2008362-Neil-Perry-2-Neil-Perry
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - A Satellite Crash
+  cover:
+    url: https://i.discogs.com/asa0vervcvC9ppS8KHcK2di-tuMFOzk-dEDUPd0R2c8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzA3/ODQtMTcyOTcwNjMz/NC0yMzg2LmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=yF4ORdPScOo
+    platform: youtube
+    embed:
+      type: youtube
+      video: yF4ORdPScOo
+    tracks:
+    - title: Neil Perry - There Will Come Soft Rains
+      start: 0
+      side: A
+    - title: Neil Perry - You Can't Fight Jose Cuervo And Win
+      start: 82
+      side: A
+    - title: Neil Perry - Don't Even Try To Start A Honda Accord While It's In Drive
+      start: 124
+      side: A
+    - title: Neil Perry - Bluebook Bedtime Story
+      start: 158
+      side: A
+    - title: Neil Perry - Trips To Baltimore
+      start: 215
+      side: A
+    - title: Neil Perry - Friends That Fuck
+      start: 244
+      side: A
+    - title: Neil Perry - Luc Fucked The Prom Queen
+      start: 272
+      side: A
+    - title: Neil Perry - When My Favorite Sports Team Loses, It Makes Me Want To Hit My Girlfriend
+      start: 315
+      side: A
+    - title: Neil Perry - If This Is A Show About God I'm Gonna Kill You Mauro
+      start: 358
+      side: A
+    - title: A Satellite Crash - El Chupacabras
+      start: 429
+      side: B
+    - title: A Satellite Crash - I Renounce My Citizenship
+      start: 568
+      side: B
+    - title: A Satellite Crash - Spectre Of Monroe
+      start: 636
+      side: B
+    - title: A Satellite Crash - Love Song For J Alfred Prufrock
+      start: 827
+      side: B
+    - title: A Satellite Crash - Native Son
+      start: 1006
+      side: B
+    - title: A Satellite Crash - New Domino Theory
+      start: 1099
+      side: B
+  source: https://www.discogs.com/master/1243865-Neil-Perry-2-A-Satellite-Crash-Split-LP
+  with_links:
+  - name: A Satellite Crash
+    slug: a-satellite-crash
+- title: The Chilling Tale Of Usurp Synapse As Told By Neil Perry
+  type: split
+  year: 2000
+  with:
+  - Usurp Synapse
+  cover:
+    url: https://i.discogs.com/VzV1WoyMm6dOonlTW3zg9YjnG4Lh1S-8mAznQI9p7c4/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjYx/NTMtMTY0NjIzODEy/OC02MDc4LmpwZWc.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=rGYpLIBOkeU
+    platform: youtube
+    embed:
+      type: youtube
+      video: rGYpLIBOkeU
+    tracks:
+    - title: Usurp Synapse - Come and get it mole
+      start: 0
+    - title: Usurp Synapse - Doin' the backwards
+      start: 74
+    - title: Usurp Synapse - We shoot from the hip
+      start: 116
+    - title: Usurp Synapse - Live it! live it!
+      start: 172
+    - title: Usurp Synapse - Here's 100$ Seniorita
+      start: 192
+    - title: Usurp Synapse - Keith Sweat
+      start: 232
+    - title: Neil Perry - September 15th, City Lights, And The Clouds That Suck Them Dry
+      start: 281
+    - title: Neil Perry - I Bought This Southern Rap Compilation And All I Got Is This Lousy High Hat
+      start: 380
+    - title: Neil Perry - Josh's Dream Party; Beer, Girls, And A Computer
+      start: 440
+  source: https://www.discogs.com/master/202203-Usurp-Synapse-Neil-Perry-2-The-Chilling-Tale-Of-Usurp-Synapse-As-Told-By-Neil-Perry
+  with_links:
+  - name: Usurp Synapse
+    slug: usurp-synapse
+- title: Brothers From Different Mothers
+  type: split
+  year: 2001
+  with:
+  - Joshua Fit For Battle
+  cover:
+    url: https://i.discogs.com/6JxU9OAuV3THn-rdvBQls1_MvPkrMx3M1cA1RaE80zw/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTg2/MjYtMTY0NjQ3MDAy/NC0xMTM0LmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=6G1ui0EBXQU
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6G1ui0EBXQU
+    tracks:
+    - title: Neil Perry - Millions Lost At The Penny Arcade
+      start: 0
+    - title: Neil Perry - I Wanna Talk To Samson
+      start: 143
+    - title: Neil Perry - Yes Officer, My Name Is Mr. Hermitiowitch And I Did Sell Those Boys A Gazebo
+      start: 175
+    - title: Neil Perry - Improv Jam; Take One
+      start: 215
+    - title: Neil Perry - Shit Blows Up... It's So Good
+      start: 482
+    - title: Joshua Fit For Battle - To Bring To Our Own End
+      start: 693
+    - title: Joshua Fit For Battle - Soldiers In Psychological Warfare
+      start: 912
+    - title: Joshua Fit For Battle - Dedication (12 Clicks)
+      start: 1102
+    - title: Joshua Fit For Battle - All Hail King Majority
+      start: 1129
+    - title: Joshua Fit For Battle - Destroying From the Inside Out, Kind of Like Cancer
+      start: 1331
+    - title: Joshua Fit For Battle - Ode To Jack Kevorkian
+      start: 1462
+  source: https://www.discogs.com/master/195977-Neil-Perry-2-Joshua-Fit-For-Battle-Brothers-From-Different-Mothers
+  with_links:
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Kaospilot
+  cover:
+    url: https://i.discogs.com/rOPR7y8VyOCKelCK235LhQ6yiadBRbIcyW83dV04tR4/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjYx/MzctMTY5NDM0NTcw/MC0yNjg5LmpwZWc.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=KXYqpHFSJNc
+    platform: youtube
+    embed:
+      type: youtube
+      video: KXYqpHFSJNc
+    tracks:
+    - title: Neil Perry - Breathing With One Bad Lung
+      start: 0
+      side: A
+    - title: Neil Perry - There's A Fine Line Between Thrift Store And White Trash
+      start: 80
+      side: A
+    - title: Neil Perry - A Friend Is A Lesson To Be Learned
+      start: 139
+      side: A
+    - title: Kaospilot - 16.6.2000
+      start: 240
+      side: B
+    - title: Kaospilot - The Noise From The Bell Killed Me
+      start: 325
+      side: B
+  source: https://www.discogs.com/master/346725-Neil-Perry-2-Kaospilot-Neil-Perry-Kaospilot
+  with_links:
+  - name: Kaospilot
+    slug: kaospilot
+- title: Specimen
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/7VE7vvR7mntEc81C6edLz2oGwv-_MKcKCUabNvT0QlQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0OTk1/OS0xMTY1NjQ2OTI1/LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=zoViBl-0qQI
+    platform: youtube
+    embed:
+      type: youtube
+      video: zoViBl-0qQI
+    tracks:
+    - title: Becoming What You Hate
+      start: 0
+      side: A
+    - title: Another Trip To Baltimore
+      start: 47
+      side: A
+    - title: Igor, My Girlfriend Dumped Me, Let's Write Sad Songs
+      start: 78
+      side: A
+    - title: Tom Cruise Turns To Me And Says
+      start: 96
+      side: A
+    - title: Improv Jam 2 Take 1
+      start: 266
+      side: B
+  source: https://www.discogs.com/master/195614-Neil-Perry-2-Specimen
+  with_links: []
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - A Days Refrain
+  cover:
+    url: https://i.discogs.com/DpULrBOLpiU7IKNFv9ATOspYiSFQe7ODgBynsxA0pYw/rs:fit/g:sm/q:90/h:510/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTEz/MTItMTQ5MTMyMjU4/My04NDI4LmpwZWc.jpeg
+    width: 600
+    height: 510
+  listen:
+    url: https://roboticempire.bandcamp.com/album/a-days-refrain-neil-perry-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2439459469
+  source: https://roboticempire.bandcamp.com/album/a-days-refrain-neil-perry-split
+  with_links:
+  - name: A Days Refrain
+    slug: a-days-refrain
+live:
+- title: Neil Perry - Unknown Location - Unknown Date live
+  url: https://www.youtube.com/watch?v=P2pPir0rHAM
+  channel: Badorties
+  kind: full_set
+  year: 2020
+  seconds: 833
+  views: 17018
+  embed:
+    type: youtube
+    video: P2pPir0rHAM
+- title: Neil Perry - Somerset, NJ - March, 2000
+  url: https://www.youtube.com/watch?v=ma0GCPRPfeA
+  channel: Badorties
+  kind: full_set
+  year: 2000
+  seconds: 936
+  views: 391
+  embed:
+    type: youtube
+    video: ma0GCPRPfeA
+- title: Neil Perry final performance (full)
+  url: https://www.youtube.com/watch?v=ZC2GbqFfwt0
+  channel: Naoki Ando
+  kind: full_set
+  year: 2003
+  seconds: 1119
+  views: 2431
+  embed:
+    type: youtube
+    video: ZC2GbqFfwt0
+members:
+- name: Josh Jakubowski
+  id: discogs:1204182
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: Joshua Fit For Battle
+    slug: joshua-fit-for-battle
+  - name: The Now
+    slug: the-now
+  - name: Hot Cross
+    slug: hot-cross
+  - name: Superstitions Of The Sky
+    slug: null
+- name: Chris Smith
+  id: discogs:1409770
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+  - name: Get Fucked
+    slug: null
+  - name: The Now
+    slug: the-now
+- name: Jon Marinari
+  id: discogs:1409771
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Welcome the Plague Year
+    slug: welcome-the-plague-year
+  - name: You and I
+    slug: you-and-i
+  - name: Instil
+    slug: null
+- name: Justin Graves
+  id: discogs:998495
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: The Now
+    slug: the-now
+  - name: A Life Once Lost
+    slug: null
+  - name: VEXES
+    slug: null
+connected:
+- name: The Now
+  slug: the-now
+  via:
+  - Josh Jakubowski
+  - Justin Graves
+  - Chris Smith
+- name: Welcome the Plague Year
+  slug: welcome-the-plague-year
+  via:
+  - Chris Smith
+  - Jon Marinari
+- name: Joshua Fit For Battle
+  slug: joshua-fit-for-battle
+  via:
+  - Josh Jakubowski
+- name: You and I
+  slug: you-and-i
+  via:
+  - Jon Marinari
+- name: Hot Cross
+  slug: hot-cross
+  via:
+  - Josh Jakubowski
+sources:
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Neil_Perry_%28band%29
+- label: Last.fm
+  url: https://www.last.fm/music/Neil+Perry
+- label: Discogs
+  url: https://www.discogs.com/artist/679880-Neil-Perry-2

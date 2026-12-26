@@ -1,0 +1,148 @@
+name: Moonraker
+slug: moonraker
+aka: []
+genres:
+- screamo
+tags:
+- emo-hardcore
+country: United States
+country_code: US
+city: Tallahassee
+region: Florida
+geo: null
+formed: 1995
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1997)'
+periods: null
+description: Moonraker was an emo/hardcore band from Tallahassee, Florida.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2025/05/moonraker-discography-1994-1995.html
+photo:
+  url: https://blogger.googleusercontent.com/img/a/AVvXsEinHnsewVy6o7DBXGnreZRU2fTDn0D_uVa5GAmHYBSFqrWcWFO3xdL9gWiMqOowytLPKR7puuk-kVocB7i6vOS8_45u70h2u7QzCvmPkF3_rYslaJudEySvfJT3_V2YE6aYUZ1PNhZcgpJVlH3UiUKgvCofCXLTavYUSMY6CdtZR4QN0mK7Z6_kQrHk5Fg
+  width: 350
+  height: 237
+  page: https://canadianwastelandarchives.blogspot.com/2025/05/moonraker-discography-1994-1995.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
+releases:
+- title: Summer Ninety Six
+  type: split
+  year: 1995
+  with:
+  - Hope Springs Eternal
+  - Don Martin Three
+  cover:
+    url: https://i.ytimg.com/vi/WpuAmJHnKZk/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=WpuAmJHnKZk
+    platform: youtube
+    embed:
+      type: youtube
+      video: WpuAmJHnKZk
+    tracks:
+    - title: Moonraker - White Christmas
+      start: 0
+    - title: Hope Springs Eternal - Drone
+      start: 233
+    - title: Don Martin Three - Transistor
+      start: 454
+  source: https://www.youtube.com/watch?v=WpuAmJHnKZk
+  with_links:
+  - name: Hope Springs Eternal
+    slug: null
+  - name: Don Martin Three
+    slug: don-martin-three
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Waltz
+  cover:
+    url: https://i.ytimg.com/vi/1zXJM1SoPBg/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=1zXJM1SoPBg
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1zXJM1SoPBg
+    tracks:
+    - title: Waltz - Gorden Rule
+      start: 0
+    - title: Moonraker - 1,000 Yard Stare
+      start: 214
+  source: https://www.youtube.com/watch?v=1zXJM1SoPBg
+  with_links:
+  - name: Waltz
+    slug: null
+- title: The Age Of Light
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/bk8epB-J-As/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=bk8epB-J-As
+    platform: youtube
+    embed:
+      type: youtube
+      video: bk8epB-J-As
+    tracks:
+    - title: Accident Prone
+      start: 0
+    - title: You Sank My Battleship, Baby
+      start: 169
+    - title: Minutes With Michael Kerney
+      start: 340
+  source: https://www.youtube.com/watch?v=bk8epB-J-As
+live: []
+members:
+- name: Travis Fristoe
+  id: discogs:2580632
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: True Feedback Story
+    slug: null
+  - name: Reactionary 3
+    slug: null
+  - name: Die Hoffnung
+    slug: null
+- name: Dan Higgins
+  id: discogs:3348722
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Joel Waring
+  id: discogs:3348724
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Scott Zabriskie
+  id: discogs:3348725
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/363471-Moonraker-5

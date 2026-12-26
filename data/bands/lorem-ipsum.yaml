@@ -1,0 +1,118 @@
+name: LOREM IPSUM
+slug: lorem-ipsum
+aka:
+- Lorem Ipsum
+genres:
+- screamo
+tags:
+- post-rock
+country: France
+country_code: FR
+city: Lille
+region: null
+geo:
+  lat: 50.6339
+  lon: 3.0551
+formed: 2017
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: LOREM IPSUM is a band from Lille, France, that mixes screamo and post-rock.
+description_source: null
+photo:
+  url: https://f4.bcbits.com/img/0038113942_10.jpg
+  width: 1200
+  height: 791
+  page: https://loremipsumtrio.bandcamp.com
+  credit: Bandcamp
+links:
+- label: official site
+  url: https://loremipsumtrio.weebly.com/
+- label: bandcamp
+  url: https://loremipsumtrio.bandcamp.com
+releases:
+- title: Que restera t-il ?
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2676967207_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loremipsumtrio.bandcamp.com/album/que-restera-t-il
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1402997149
+      track: 208552904
+  source: https://loremipsumtrio.bandcamp.com/album/que-restera-t-il
+  with_links: []
+- title: Vivre Encore
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2441527615_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://voiceoftheunheard.bandcamp.com/album/votu049-vivre-encore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2495383738
+      track: 985922364
+  source: https://voiceoftheunheard.bandcamp.com/album/votu049-vivre-encore
+  with_links: []
+- title: Même quand ta main quittera la mienne
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3434130040_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://loremipsumtrio.bandcamp.com/album/m-me-quand-ta-main-quittera-la-mienne
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3083904930
+      track: 1834328948
+  source: https://loremipsumtrio.bandcamp.com/album/m-me-quand-ta-main-quittera-la-mienne
+  with_links: []
+live: []
+members:
+- name: Maxime Dufossé
+  id: discogs:7023469
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Alexandre Foulon
+  id: discogs:7023470
+  status: current
+  roles:
+  - violin
+  years: null
+  also: []
+- name: Maxime Foulon
+  id: mb:079763d0-ee32-48da-bc7f-37ff18245ec1
+  status: current
+  roles:
+  - piano
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/56accbcb-f0e2-4485-a75d-a398cfdffec6
+- label: Discogs
+  url: https://www.discogs.com/artist/7023471-Lorem-Ipsum-2
+- label: Bandcamp
+  url: https://loremipsumtrio.bandcamp.com

@@ -1,0 +1,252 @@
+name: Kite Flying Society
+slug: kite-flying-society
+aka:
+- KITE FLYING SOCIETY
+genres:
+- emo
+- screamo
+tags:
+- blackened
+country: United States
+country_code: US
+city: Orlando
+region: Florida
+geo:
+  lat: 28.5383
+  lon: -81.3792
+formed: 1999
+formed_basis: source
+ended: 2004
+status: inactive
+status_basis: source
+periods:
+- - 1999
+  - 2004
+description: Kite Flying Society were a screamo band formed in Orlando, Florida, in 1999. They worked with Init Records.
+description_source:
+  label: Init Records
+  url: https://initrecords.bandcamp.com/album/a-discography
+photo:
+  url: https://i.discogs.com/UfqN4MThL_ogVcei0anOQEUlvcuTGl4S0UajxCzHZus/rs:fit/g:sm/q:90/h:447/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTI4NDY4/MzAtMTc1ODQ1NDc0/My0yODY0LnBuZw.jpeg
+  width: 600
+  height: 447
+  page: https://www.discogs.com/artist/2846830-Kite-Flying-Society-2
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2846830-Kite-Flying-Society-2
+releases:
+- title: Kite Flying Society
+  type: ep
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/oB4ErIZoeUydN5Fe73sSAHf3DJgjaskpgETtAh5JjjA/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MTgz/NjctMTQ3MDU3MjEx/Ny01NzYwLnBuZw.jpeg
+    width: 600
+    height: 585
+  listen:
+    url: https://www.youtube.com/watch?v=HCT5vH9J3XE
+    platform: youtube
+    embed:
+      type: youtube
+      video: HCT5vH9J3XE
+    tracks:
+    - title: Nothing
+      start: 0
+    - title: The Art of Conversation
+      start: 125
+    - title: Breathe
+      start: 290
+    - title: Binded
+      start: 376
+    - title: Past Life Regression
+      start: 499
+    - title: On Stars Our Dreams Are Born
+      start: 635
+    - title: A Twisted Path
+      start: 788
+  source: https://www.discogs.com/release/6518367-Kite-Flying-Society-2-Kite-Flying-Society
+  with_links: []
+- title: Jochem
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/lQ9PO7OSi40A8UplSgxF_fY9wp1hZvRufsHeX6yaRuU/rs:fit/g:sm/q:90/h:500/w:496/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDgz/NzMtMTQ2MzAyNTQ4/NS02NTM3LmpwZWc.jpeg
+    width: 496
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=1Y7JiEbW4d8
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1Y7JiEbW4d8
+    tracks:
+    - title: 1,000 Hands
+      start: 0
+    - title: This Picture Was My Heart
+      start: 124
+    - title: Untitled
+      start: 258
+    - title: We Dance At Night
+      start: 340
+    - title: Summer Solstice
+      start: 479
+    - title: A Twisted Path
+      start: 637
+  source: https://www.discogs.com/release/8508373-Kite-Flying-Society-2-Jochem
+  with_links: []
+live: []
+members:
+- name: Alex Suarez
+  id: discogs:810612
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - bass
+  - drums
+  years: null
+  also:
+  - name: Cobra Starship
+    slug: null
+  - name: Saving Twilight
+    slug: null
+  - name: This Is Ivy League
+    slug: null
+- name: Jasen Weitekamp
+  id: discogs:1498994
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Reversal of Man
+    slug: reversal-of-man
+  - name: Greening
+    slug: null
+  - name: Chapter 13
+    slug: null
+  - name: Disquietude
+    slug: null
+  - name: Petofiles
+    slug: null
+  - name: Dristan
+    slug: null
+  - name: Robots Make Mistakes
+    slug: null
+- name: Mike Yardley
+  id: discogs:1882479
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tyler Petito
+  id: discogs:2223231
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Monikers
+    slug: null
+  - name: Skycraft
+    slug: null
+- name: Rick Barnocky
+  id: discogs:4195132
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jon Kraft
+  id: discogs:1031362
+  status: former
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Metatone
+    slug: null
+  - name: Lorna Kay's One Night Stand
+    slug: null
+- name: Jason Shuster
+  id: discogs:1271733
+  status: former
+  roles:
+  - drums
+  - synthesizer
+  years: null
+  also:
+  - name: Averkiou
+    slug: null
+  - name: Post Teens
+    slug: null
+  - name: Perfect Strangers
+    slug: null
+- name: Geannie Friedman
+  id: discogs:4195133
+  status: former
+  roles:
+  - bass
+  - keyboards
+  - vocals
+  years: null
+  also:
+  - name: Saving Twilight
+    slug: null
+  - name: Semihelix
+    slug: null
+- name: James Callaghan
+  id: discogs:10955318
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: J.B. Guericague
+  id: discogs:10955330
+  status: former
+  roles:
+  - guitar
+  - violin
+  years: null
+  also: []
+- name: Cris Lankenau
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tic Bowen
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brian Ellis
+  id: null
+  status: former
+  roles:
+  - synthesizer
+  years: null
+  also: []
+- name: Mike Bumpouse
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: Reversal of Man
+  slug: reversal-of-man
+  via:
+  - Jasen Weitekamp
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2846830-Kite-Flying-Society-2

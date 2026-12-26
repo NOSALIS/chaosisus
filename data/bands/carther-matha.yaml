@@ -1,0 +1,244 @@
+name: Carther Matha
+slug: carther-matha
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- emo-hardcore
+country: France
+country_code: FR
+city: null
+region: null
+geo: null
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1997)'
+periods: null
+description: Carther Matha were a french screamo / emo violence band.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Carther+Matha/+wiki
+photo: null
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1444877-Carther-Matha
+releases:
+- title: Split
+  type: split
+  year: 1996
+  with:
+  - Hebb
+  cover:
+    url: https://i.discogs.com/pD4EIA6U8391bPqLOvnGCAfURit6OmISklzPDBkK3HI/rs:fit/g:sm/q:90/h:490/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NDQz/ODktMTQ3MTk2NTYw/MS04OTIyLmpwZWc.jpeg
+    width: 380
+    height: 490
+  listen:
+    url: https://www.youtube.com/watch?v=8jpYoQc6a9U
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8jpYoQc6a9U
+    tracks:
+    - title: Hebb - Numero 1
+      start: 0
+    - title: Hebb - Numero 2
+      start: 187
+    - title: Hebb - Numero 3
+      start: 285
+    - title: Hebb - Numero 4
+      start: 487
+    - title: Hebb - Numero 5
+      start: 701
+    - title: Hebb - Numero 6
+      start: 835
+    - title: Hebb - Numero 7
+      start: 992
+    - title: Hebb - Numero 8
+      start: 1134
+    - title: Hebb - Numero 9
+      start: 1235
+    - title: Hebb - Numero 10
+      start: 1426
+    - title: Hebb - Hebbmatha
+      start: 1580
+    - title: Carther Matha - A Portée de Main
+      start: 1763
+    - title: Carther Matha - Ils m'ont oubliés...
+      start: 1900
+    - title: Carther Matha - Mais je rêve!
+      start: 1984
+    - title: Carther Matha - Horace verset le cent
+      start: 2173
+    - title: Carther Matha - Respect
+      start: 2327
+    - title: Carther Matha - Fatalisme
+      start: 2555
+    - title: Carther Matha - Leur Révolution
+      start: 2730
+    - title: Carther Matha - Catalgine
+      start: 2915
+    - title: Carther Matha - Hebb chanté par Carther Matha
+      start: 3041
+  source: https://www.discogs.com/release/8944389-Carther-Matha-Hebb-Split
+  with_links:
+  - name: Hebb
+    slug: null
+- title: Split
+  type: split
+  year: 1997
+  with:
+  - Peu Être
+  - Rachel
+  cover:
+    url: https://i.discogs.com/DRZ_vl83HX3UpiDD9ByVZ3100ACl-r5R1TxVdP3OQxY/rs:fit/g:sm/q:90/h:498/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTc3/MzQtMTI0MTQyMDU2/Mi5qcGVn.jpeg
+    width: 500
+    height: 498
+  listen:
+    url: https://www.youtube.com/watch?v=yn0z6EFIE4A
+    platform: youtube
+    embed:
+      type: youtube
+      video: yn0z6EFIE4A
+    tracks:
+    - title: Peu Être - Tchen
+      start: 0
+    - title: Peu Être - Le Partage Des Conséquences
+      start: 160
+    - title: Peu Être - Le Sous-Bois
+      start: 318
+    - title: Peu Être - Choisir
+      start: 498
+    - title: Peu Être - Ma Soeur Est Armée
+      start: 650
+    - title: Peu Être - En Avant
+      start: 865
+    - title: Peu Être - L'ivresse Des Sens
+      start: 1016
+    - title: Peu Être - Se Battre
+      start: 1212
+    - title: Carther Matha - A Portée De Main
+      start: 1378
+    - title: Carther Matha - Ils M'ont Oublié
+      start: 1513
+    - title: Carther Matha - Mais Je Rêve
+      start: 1596
+    - title: Carther Matha - Horace, Verset Le Cent
+      start: 1763
+    - title: Carther Matha - Respect
+      start: 1907
+    - title: Carther Matha - Fatalisme
+      start: 2061
+    - title: Carther Matha - Leur Révolution
+      start: 2221
+    - title: Carther Matha - Catalgine
+      start: 2375
+    - title: Carther Matha - Grand Ir
+      start: 2495
+    - title: Carther Matha - Le Jouet
+      start: 2659
+    - title: Carther Matha - Choix
+      start: 2826
+    - title: Rachel - Indifférence
+      start: 2984
+    - title: Rachel - Les Partage Des Torts
+      start: 3205
+    - title: Rachel - Ma Nature
+      start: 3404
+    - title: Rachel - L'oiseau
+      start: 3564
+    - title: Rachel - Dépendance
+      start: 3739
+    - title: Rachel - Mépris Avorté
+      start: 4008
+    - title: Rachel - Le Mal De Soi
+      start: 4180
+  source: https://www.discogs.com/master/1127046-Peu-Être-Carther-Matha-Rachel-32-Peu-Être-Carther-Matha-Rachel
+  with_links:
+  - name: Peu Être
+    slug: peu-etre
+  - name: Rachel
+    slug: rachel
+live: []
+members:
+- name: Gérome Desmaison
+  id: discogs:1202018
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Amanda Woodward
+    slug: amanda-woodward
+  - name: Peu Être
+    slug: peu-etre
+  - name: '2138'
+    slug: '2138'
+  - name: Aguirre
+    slug: null
+  - name: Alcatraz
+    slug: null
+  - name: Kiss The Bottle
+    slug: null
+  - name: Rouille
+    slug: null
+- name: Eric Surmont
+  id: discogs:1578031
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rachel
+    slug: rachel
+- name: Sébastien Janouin
+  id: discogs:1699768
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Peu Être
+    slug: peu-etre
+  - name: Öpstand
+    slug: null
+  - name: The Pneumonias
+    slug: null
+  - name: 21 Enemy
+    slug: null
+  - name: Teenage Hearts
+    slug: null
+- name: Antoine De Lassée
+  id: discogs:1699769
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Rachel
+    slug: rachel
+  - name: Albany Academy
+    slug: null
+connected:
+- name: Peu Être
+  slug: peu-etre
+  via:
+  - Gérome Desmaison
+  - Sébastien Janouin
+- name: Amanda Woodward
+  slug: amanda-woodward
+  via:
+  - Gérome Desmaison
+- name: Rachel
+  slug: rachel
+  via:
+  - Eric Surmont
+  - Antoine De Lassée
+- name: '2138'
+  slug: '2138'
+  via:
+  - Gérome Desmaison
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Carther+Matha
+- label: Discogs
+  url: https://www.discogs.com/artist/1444877-Carther-Matha

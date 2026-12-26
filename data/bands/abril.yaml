@@ -1,0 +1,49 @@
+name: Abril
+slug: abril
+aka: []
+genres:
+- screamo
+tags: []
+country: Spain
+country_code: ES
+city: Pollença
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Abril plays screamo in Pollença, Spain.
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://abrilabrilabril.bandcamp.com
+releases:
+- title: Abril
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2171898087_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://abrilabrilabril.bandcamp.com/album/abril
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2656307237
+  source: https://abrilabrilabril.bandcamp.com/album/abril
+live: []
+members: []
+connected:
+- name: Asamblea Internacional del Fuego
+  slug: asamblea-internacional-del-fuego
+  via:
+  - Gabriel Oporto
+sources:
+- label: Bandcamp
+  url: https://abrilabrilabril.bandcamp.com

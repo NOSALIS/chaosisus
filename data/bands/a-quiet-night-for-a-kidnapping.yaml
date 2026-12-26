@@ -1,0 +1,107 @@
+name: A Quiet Night... for a kidnapping
+slug: a-quiet-night-for-a-kidnapping
+aka:
+- A Quiet Night... For A Kidnapping
+- a quiet night... for a kidnapping
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: Montreal
+region: Quebec
+geo: null
+formed: 2005
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Demo (2005)'
+periods: null
+description: Emoviolence and screamo out of Montreal, Canada.
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a80fc92aacde65714d1627c95536764b.jpg
+  width: 600
+  height: 449
+  page: https://www.last.fm/music/a+quiet+night...+for+a+kidnapping
+  credit: Last.fm
+links: []
+releases:
+- title: Demo
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2915476751_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=P-EeUa6qxUw
+    platform: youtube
+    embed:
+      type: youtube
+      video: P-EeUa6qxUw
+    tracks:
+    - title: Imagine If Rain Came From A Deers Eye
+      start: 0
+      side: A
+    - title: Training Our Skeletons To Perform The Acts We Wish
+      start: 92
+      side: A
+    - title: These Railroads Lead To Being Found In The Bushes
+      start: 160
+      side: A
+    - title: Branding The Fire Danceable
+      start: 193
+      side: A
+    - title: Moans And Cries At The Gate Indicate What?
+      start: 256
+      side: A
+    - title: Searching Is For Vampires, Not Me
+      start: 352
+      side: A
+    - title: Behind A Wall Of Teeth; So Dark And Moist
+      start: 415
+      side: A
+    - title: Cats And Cannibalism
+      start: 518
+      side: A
+  source: https://thecatlinelm.bandcamp.com/album/a-quiet-night-for-a-kidnapping-demo
+  with_links: []
+live: []
+members:
+- name: Arch
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Brian
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Greg
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Adam
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/a+quiet+night...+for+a+kidnapping

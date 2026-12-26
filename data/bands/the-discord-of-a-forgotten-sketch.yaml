@@ -1,0 +1,247 @@
+name: The Discord Of A Forgotten Sketch
+slug: the-discord-of-a-forgotten-sketch
+aka:
+- TDOAFS
+- Tdoafs
+- The Discord of A Forgotten Sketch
+- tdoafs
+genres:
+- screamo
+tags:
+- mathy
+country: Canada
+country_code: CA
+city: Montréal
+region: Québec
+geo:
+  lat: 45.5088
+  lon: -73.5878
+formed: 2001
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2020)'
+periods: null
+description: The Discord Of A Forgotten Sketch was a screamo and emoviolence trio formed in Montreal, Quebec, in 2001.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Discord+of+A+Forgotten+Sketch/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/43952951dca148968e4a89b78559820c.jpg
+  width: 600
+  height: 403
+  page: https://www.last.fm/music/The+Discord+of+A+Forgotten+Sketch
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://thediscordofaforgottensketch.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Beau Navire
+  - Carrion Spring
+  - Te Lloraría Un Puto Río
+  cover:
+    url: https://i.discogs.com/KCN7szqw9qbRBS4U1SaEuuS2wMps3lNo10M7HdAcxgk/rs:fit/g:sm/q:90/h:442/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0OTg1/NzItMTM5NDkzMTMw/OC0xMjY0LmpwZWc.jpeg
+    width: 600
+    height: 442
+  listen:
+    url: https://www.youtube.com/watch?v=005hy3FXTAY
+    platform: youtube
+    embed:
+      type: youtube
+      video: 005hy3FXTAY
+    tracks:
+    - title: Te Lloraria Un Puto Río - Cancion de Amor sin Titulo
+      start: 0
+    - title: Te Lloraria Un Puto Río - Perros Y Abejas
+      start: 193
+    - title: Carrion Spring - Red Beard Rides Again
+      start: 327
+    - title: The Discord of a Forgotten Sketch - La Deux part Un
+      start: 607
+    - title: The Discord of a Forgotten Sketch - La Deux part Deux
+      start: 677
+    - title: Beau Navire - These Waves
+      start: 843
+    - title: Beau Navire - Ship to Shore
+      start: 976
+    - title: Beau Navire - Instrumental
+      start: 1056
+  source: https://www.discogs.com/master/665347-Beau-Navire-Carrion-Spring-Te-Lloraria-Un-Puto-Rio-The-Discord-Of-A-Forgotten-Sketch-Beau-Navire-Car
+  with_links:
+  - name: Beau Navire
+    slug: beau-navire
+  - name: Carrion Spring
+    slug: carrion-spring
+  - name: Te Lloraría Un Puto Río
+    slug: te-lloraria-un-puto-rio
+- title: don't pay more than 5$
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3618793456_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediscordofaforgottensketch.bandcamp.com/album/dont-pay-more-than-5
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 424743938
+      track: 2764780732
+  source: https://thediscordofaforgottensketch.bandcamp.com/album/dont-pay-more-than-5
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Brain Fever
+  cover:
+    url: https://f4.bcbits.com/img/a2852904843_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediscordofaforgottensketch.bandcamp.com/album/split-with-brain-fever
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4255796122
+      track: 2821526032
+  source: https://thediscordofaforgottensketch.bandcamp.com/album/split-with-brain-fever
+  with_links:
+  - name: Brain Fever
+    slug: brain-fever
+- title: one side
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1711560222_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediscordofaforgottensketch.bandcamp.com/album/one-side-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2939330174
+      track: 3903287291
+  source: https://thediscordofaforgottensketch.bandcamp.com/album/one-side-12
+  with_links: []
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - black love
+  cover:
+    url: https://f4.bcbits.com/img/a4016649189_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediscordofaforgottensketch.bandcamp.com/album/tdoafs-black-love-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4180493477
+      track: 4127525560
+  source: https://thediscordofaforgottensketch.bandcamp.com/album/tdoafs-black-love-split-7
+  with_links:
+  - name: black love
+    slug: null
+- title: self titled
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3704978668_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediscordofaforgottensketch.bandcamp.com/album/self-titled-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2003676539
+      track: 2200262855
+  source: https://thediscordofaforgottensketch.bandcamp.com/album/self-titled-7
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Albatros
+  cover:
+    url: https://f4.bcbits.com/img/a3725172037_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediscordofaforgottensketch.bandcamp.com/album/split-10-tdoafs-albatros-2016
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 887106503
+      track: 4201361078
+  source: https://thediscordofaforgottensketch.bandcamp.com/album/split-10-tdoafs-albatros-2016
+  with_links:
+  - name: Albatros
+    slug: null
+- title: Split
+  type: split
+  year: 2020
+  with:
+  - Kafka
+  - Junior Leagues
+  - Virginia On Duty
+  cover:
+    url: https://f4.bcbits.com/img/a3593626159_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thediscordofaforgottensketch.bandcamp.com/album/split-w-junior-leagues-kafka-virginia-on-duty
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1406320050
+      track: 1847260033
+  source: https://thediscordofaforgottensketch.bandcamp.com/album/split-w-junior-leagues-kafka-virginia-on-duty
+  with_links:
+  - name: Kafka
+    slug: null
+  - name: Junior Leagues
+    slug: junior-leagues
+  - name: Virginia On Duty
+    slug: virginia-on-duty
+live: []
+members:
+- name: Julien Paradis
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Max
+  roles: []
+  status: former
+  id: null
+  years: null
+  also: []
+- name: Fa
+  roles: []
+  status: former
+  id: null
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Discord+of+A+Forgotten+Sketch
+- label: Bandcamp
+  url: https://thediscordofaforgottensketch.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/1917274-The-Discord-Of-A-Forgotten-Sketch

@@ -1,0 +1,90 @@
+name: Diving Into The Wall
+slug: diving-into-the-wall
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- blackened
+country: Russia
+country_code: RU
+city: Rostov On Don
+region: null
+geo:
+  lat: 47.22
+  lon: 39.7077
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Diving Into the Wall is a screamo band from Rostov-on-Don, Russia.
+description_source:
+  label: Bandcamp
+  url: https://divingintothewall.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4165f5c051067849f83f4a73c4d91051.jpg
+  width: 1280
+  height: 854
+  page: https://www.last.fm/music/Diving+Into+The+Wall
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://divingintothewall.bandcamp.com
+releases:
+- title: Долгий Сезон Дождей
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3491181189_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://divingintothewall.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1851888282
+      track: 985324291
+  source: https://divingintothewall.bandcamp.com/album/-
+  with_links: []
+live: []
+members:
+- name: Михаил Сердюков
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Руслан Гончаренко
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Михаил Карякин
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Дмитрий Глухов
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Diving+Into+The+Wall
+- label: Bandcamp
+  url: https://divingintothewall.bandcamp.com

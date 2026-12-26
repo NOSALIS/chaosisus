@@ -1,0 +1,218 @@
+name: The Infinity Dive
+slug: the-infinity-dive
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Minneapolis
+region: Minnesota
+geo: null
+formed: 1998
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Moment Of Impact (1998)'
+periods: null
+description: American emo-hardcore band from Minneapolis, Minnesota.
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/452ddad6b9fa99ce3b62ed6703937127.jpg
+  width: 600
+  height: 420
+  page: https://www.last.fm/music/The+Infinity+Dive/+images/452ddad6b9fa99ce3b62ed6703937127
+  credit: Last.fm
+  uploaded_at: '2023-02-17'
+links: []
+releases:
+- title: Moment Of Impact
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/6drbaRZNR5k/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=6drbaRZNR5k
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6drbaRZNR5k
+    tracks:
+    - title: On the pulse
+      start: 0
+    - title: Dogs With Bees In Their Mouths So When They Bark They Shoot Bees At You
+      start: 101
+    - title: Senior Royalty
+      start: 157
+    - title: Scientology
+      start: 249
+    - title: Save me from the wee turtles!
+      start: 404
+  source: https://www.youtube.com/watch?v=6drbaRZNR5k
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Ereshkigal
+  cover:
+    url: https://i.ytimg.com/vi/7BtZtOGDxaM/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=7BtZtOGDxaM
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7BtZtOGDxaM
+    tracks:
+    - title: Infinity Dive - In silence
+      start: 0
+    - title: Infinity Dive - Callous
+      start: 136
+    - title: Infinity Dive - Emerson
+      start: 254
+    - title: Infinity Dive - Trails
+      start: 317
+    - title: Infinity Dive - Settle the deal
+      start: 435
+    - title: Infinity Dive - Reception
+      start: 537
+    - title: Ereshkigal - Mutilate
+      start: 633
+    - title: Ereshkigal - Fuck everyone
+      start: 794
+    - title: Ereshkigal - Years
+      start: 905
+    - title: Ereshkigal - Your guts everywhere
+      start: 981
+    - title: Ereshkigal - Remain static
+      start: 1116
+    - title: Ereshkigal - Pay in blood
+      start: 1246
+  source: https://www.youtube.com/watch?v=7BtZtOGDxaM
+  with_links:
+  - name: Ereshkigal
+    slug: ereshkigal
+- title: The Drama Of Broken Teeth
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/VLDg2DWIf1Q/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=VLDg2DWIf1Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: VLDg2DWIf1Q
+    tracks:
+    - title: The Best Friends Club
+      start: 0
+    - title: The Separation...
+      start: 130
+    - title: A Background Check
+      start: 210
+    - title: Spreading Infection
+      start: 303
+    - title: The Value of a Dollar
+      start: 382
+    - title: One in Three
+      start: 472
+  source: https://www.youtube.com/watch?v=VLDg2DWIf1Q
+live: []
+members:
+- name: Mark Jorgensen
+  id: discogs:1176343
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Song Of Zarathustra
+    slug: song-of-zarathustra
+  - name: The Khayembii Communiqué
+    slug: the-khayembii-communique
+  - name: Bravo Team
+    slug: null
+  - name: The Book Of Right On
+    slug: null
+  - name: (Nineteen) Nineteen
+    slug: nineteen-nineteen
+- name: Andy Richardson
+  id: discogs:1584145
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: The Book Of Dead Names
+    slug: book-of-dead-names
+  - name: The Crush
+    slug: null
+  - name: Start.Destruct
+    slug: null
+- name: Josh
+  id: discogs:2275518
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Ian Casey
+  id: discogs:4337587
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: (Nineteen) Nineteen
+    slug: nineteen-nineteen
+  - name: mil mascaras
+    slug: null
+- name: Seth Johnson
+  id: discogs:4337588
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: (Nineteen) Nineteen
+    slug: nineteen-nineteen
+  - name: Samus Aran
+    slug: null
+  - name: Book of Dead Names
+    slug: book-of-dead-names
+connected:
+- name: (Nineteen) Nineteen
+  slug: nineteen-nineteen
+  via:
+  - Mark Jorgensen
+  - Ian Casey
+  - Seth Johnson
+- name: Book of Dead Names
+  slug: book-of-dead-names
+  via:
+  - Andy Richardson
+  - Seth Johnson
+- name: Song of Zarathustra
+  slug: song-of-zarathustra
+  via:
+  - Mark Jorgensen
+- name: The Khayembii Communiqué
+  slug: the-khayembii-communique
+  via:
+  - Mark Jorgensen
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Infinity+Dive
+- label: Discogs
+  url: https://www.discogs.com/artist/995897-The-Infinity-Dive

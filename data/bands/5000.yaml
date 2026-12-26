@@ -1,0 +1,154 @@
+name: '5000'
+slug: '5000'
+aka: []
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Japan
+country_code: JP
+city: Tokyo
+region: null
+geo:
+  lat: 35.6895
+  lon: 139.6917
+formed: 2015
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+status_note: null
+periods: null
+description: 5000 are from Tokyo, Japan.
+description_source:
+  label: Bandcamp
+  url: https://5000tokyo.bandcamp.com/album/-
+photo:
+  url: https://i.discogs.com/a9YdUToyC8Y5f_MDMza5evCRyaHJ3JCO0DoT-f4X6DU/rs:fit/g:sm/q:90/h:412/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ2Mzk4/MDEtMTUwMDE5Mzcx/Ny01ODQ2LmpwZWc.jpeg
+  width: 599
+  height: 412
+  page: https://www.discogs.com/artist/4639801-5000-4
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4639801-5000-4
+releases:
+- title: 赤線
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4095428303_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://5000tokyo.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2008827352
+      track: 2616227867
+  source: https://5000tokyo.bandcamp.com/album/-
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - rûth
+  - ilill
+  - istilah
+  cover:
+    url: https://f4.bcbits.com/img/a3822774638_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 105755659
+      track: 1424321673
+  source: https://canopusdistro.bandcamp.com/album/cd11-4-way-split
+  with_links:
+  - name: rûth
+    slug: ruth
+  - name: ilill
+    slug: ilill
+  - name: istilah
+    slug: istilah
+- title: Split
+  type: split
+  year: 2017
+  with:
+  - Cape Light
+  cover:
+    url: https://i.discogs.com/_fudHua_OepcPcQs2Iu7kTQpwGCokBdbmmnfp7KYjNc/rs:fit/g:sm/q:90/h:511/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTU2/NDU2LTE0OTk4Mzk2/MzgtOTQyNS5qcGVn.jpeg
+    width: 600
+    height: 511
+  listen:
+    url: https://adabana.bandcamp.com/album/5000-cape-light-split-casette
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 447744340
+  source: https://adabana.bandcamp.com/album/5000-cape-light-split-casette
+  with_links:
+  - name: Cape Light
+    slug: cape-light
+live: []
+members:
+- name: 粟国智彦
+  id: discogs:8265027
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: ナツノムジナ
+    slug: null
+- name: Ito
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Tamang
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: 偶人
+    slug: gu-jin
+- name: Kobayashi
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: 偶人
+    slug: gu-jin
+- name: Ueda
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: 偶人
+    slug: gu-jin
+connected:
+- name: 偶人
+  slug: gu-jin
+  via:
+  - Tamang
+  - Kobayashi
+  - Ueda
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/4639801-5000-4

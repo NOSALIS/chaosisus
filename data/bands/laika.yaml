@@ -1,0 +1,76 @@
+name: Laika
+slug: laika
+aka:
+- LAIKA.
+- Laïka
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Philadelphia
+region: Pennsylvania
+geo:
+  lat: 39.9524
+  lon: -75.1636
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Basement (2013)'
+periods: null
+description: Laika played in Philadelphia, Pennsylvania.
+description_source:
+  label: Bandcamp
+  url: https://laikaphl.bandcamp.com/music
+photo: null
+links:
+- label: bandcamp
+  url: https://laikaphl.bandcamp.com
+releases:
+- title: Basement
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0451119325_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laikaphl.bandcamp.com/album/basement-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2040786254
+      track: 463122912
+  source: https://laikaphl.bandcamp.com/album/basement-tape
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Anodes
+  cover:
+    url: https://f4.bcbits.com/img/a4057309623_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anodes.bandcamp.com/album/split-w-laika
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 32458303
+      track: 439131549
+  source: https://anodes.bandcamp.com/album/split-w-laika
+  with_links:
+  - name: Anodes
+    slug: anodes
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/LAIKA.
+- label: Bandcamp
+  url: https://laikaphl.bandcamp.com

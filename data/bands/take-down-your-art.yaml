@@ -1,0 +1,157 @@
+name: Take Down Your Art
+slug: take-down-your-art
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Newark
+region: Delaware
+geo: null
+formed: 2004
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2005
+description: Take Down Your Art was a screamo band from Newark, Delaware, active from 2004 to 2005.
+description_source:
+  label: Bandcamp
+  url: https://takedownyourart.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0014278862_0.jpg
+  width: 1600
+  height: 1200
+  page: https://takedownyourart.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://takedownyourart.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1324950910_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://takedownyourart.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3566380705
+  source: https://takedownyourart.bandcamp.com/album/demo
+- title: Split
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1135166199_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://takedownyourart.bandcamp.com/album/split-with-sweetheart
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 884227125
+  source: https://takedownyourart.bandcamp.com/album/split-with-sweetheart
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Towers
+  cover:
+    url: https://f4.bcbits.com/img/a0572867562_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://takedownyourart.bandcamp.com/album/split-with-towers
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1075187443
+  source: https://takedownyourart.bandcamp.com/album/split-with-towers
+  with_links:
+  - name: Towers
+    slug: null
+- title: Vox Populi Capax Infiniti
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1837525961_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://takedownyourart.bandcamp.com/album/vox-populi-capax-infiniti
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 53087021
+  source: https://takedownyourart.bandcamp.com/album/vox-populi-capax-infiniti
+live: []
+members:
+- name: John Amelchenko
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Jamie Faulstich
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Teddy Griffith
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: the Holy Fucking Spirit
+    slug: the-holy-fucking-spirit
+- name: Chris Haug
+  id: null
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Benn Roe
+  id: null
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: the Holy Fucking Spirit
+    slug: the-holy-fucking-spirit
+  - name: Pyramids
+    slug: pyramids
+  - name: A Petal Fallen
+    slug: a-petal-fallen
+connected:
+- name: the Holy Fucking Spirit
+  slug: the-holy-fucking-spirit
+  via:
+  - Teddy Griffith
+  - Benn Roe
+- name: A Petal Fallen
+  slug: a-petal-fallen
+  via:
+  - Benn Roe
+- name: Pyramids
+  slug: pyramids
+  via:
+  - Benn Roe
+sources:
+- label: Bandcamp
+  url: https://takedownyourart.bandcamp.com

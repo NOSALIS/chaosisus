@@ -1,0 +1,1258 @@
+name: Coma Regalia
+slug: coma-regalia
+aka:
+- COMA REGALIA
+- Coma Regalia)
+- coma regalia
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Lafayette
+region: Indiana
+geo:
+  lat: 40.4167
+  lon: -86.8753
+formed: 2010
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2010
+  - null
+description: coma regalia is a screamo band from Indiana.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Coma+Regalia/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7ca1d1f776c28c8f0f39e03786971d3f.jpg
+  width: 2784
+  height: 1856
+  page: https://www.last.fm/music/Coma+Regalia/+images/7ca1d1f776c28c8f0f39e03786971d3f
+  credit: Last.fm user partingthewave
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2842670
+releases:
+- title: Mixed Manias & Sorrow Songs
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2724511938_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/mixed-manias-sorrow-songs-tape
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1873788156
+      track: 2345901574
+  source: https://middlemanrecords.bandcamp.com/album/mixed-manias-sorrow-songs-tape
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Quantis
+  cover:
+    url: https://coverartarchive.org/release/a45977a7-84d7-4eaf-bc23-8b1f7b737266/41594869016-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/quantis-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 289536672
+  source: https://middlemanrecords.bandcamp.com/album/quantis-coma-regalia-split-7
+  with_links:
+  - name: Quantis
+    slug: quantis
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Capacities
+  cover:
+    url: https://f4.bcbits.com/img/a4195391426_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://capacitiesnj.bandcamp.com/album/capacities-coma-regalia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3969323749
+      track: 528467623
+  source: https://musicbrainz.org/release-group/b8398dd9-14c6-4bdf-90ac-f46a34cee64a
+  with_links:
+  - name: Capacities
+    slug: capacities
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Laeirs
+  cover:
+    url: https://coverartarchive.org/release/0e2183a1-e040-47e7-8033-8449fb82a8c9/41290354639-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-laeirs-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 158256315
+  source: https://musicbrainz.org/release-group/4e3bbbfc-8da2-4ce8-9822-b0a6cd01eea0
+  with_links:
+  - name: Laeirs
+    slug: laeirs
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Marital Roles
+  cover:
+    url: https://coverartarchive.org/release/4aa8fa05-9756-4ae4-b4f8-c665f8fe2a86/41595619438-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-marital-roles-split-cassette
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1235803401
+  source: https://musicbrainz.org/release-group/156efd4b-b05e-4a3a-89c8-521d1911446e
+  with_links:
+  - name: Marital Roles
+    slug: marital-roles
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - VOWEL
+  cover:
+    url: https://coverartarchive.org/release/0772e2cc-b3fe-423a-9b4e-5ae88d71dd60/41595601997-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-vowel-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3867385138
+  source: https://musicbrainz.org/release-group/90428354-502c-43af-a921-c08733c44034
+  with_links:
+  - name: VOWEL
+    slug: null
+- title: En Sperata
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1245008662_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/en-sperata
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1567766410
+      track: 120132042
+  source: https://middlemanrecords.bandcamp.com/album/en-sperata
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Locktender
+  - Oaken
+  - Wounded Knee
+  - Middle-Man Records
+  - Coma Regalia as Gorgon Sans Seer
+  cover:
+    url: https://f4.bcbits.com/img/a3281854086_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/locktender-coma-regalia-oaken-wounded-knee-split-12
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2884414337
+      track: 2294107302
+  source: https://musicbrainz.org/release-group/eeb15dc5-f2ca-438b-bb1d-af7df973ca53
+  with_links:
+  - name: Locktender
+    slug: locktender
+  - name: Oaken
+    slug: null
+  - name: Wounded Knee
+    slug: wounded-knee
+  - name: Middle-Man Records
+    slug: null
+  - name: Coma Regalia as Gorgon Sans Seer
+    slug: null
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - The Catlin Elm
+  cover:
+    url: https://f4.bcbits.com/img/a3803792449_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 329806278
+      track: 3803825310
+  source: https://middlemanrecords.bandcamp.com/album/thecatlinelm-coma-regalia-split-7
+  with_links:
+  - name: The Catlin Elm
+    slug: the-catlin-elm
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Cavalcades
+  - Heart On My Sleeve
+  cover:
+    url: https://coverartarchive.org/release/8a8cdd60-eee9-4114-bf6f-2ef90721dcb7/8639720511-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/cavalcades-coma-regalia-heart-on-my-sleeve-split-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2820245504
+  source: https://middlemanrecords.bandcamp.com/album/cavalcades-coma-regalia-heart-on-my-sleeve-split-10
+  with_links:
+  - name: Cavalcades
+    slug: null
+  - name: Heart On My Sleeve
+    slug: heart-on-my-sleeve
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Book of Caverns
+  cover:
+    url: https://coverartarchive.org/release/d470e57c-7e13-4c19-9f08-fbee10870d8c/41290229425-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-book-of-caverns-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1298749459
+  source: https://middlemanrecords.bandcamp.com/album/coma-regalia-book-of-caverns-split-7
+  with_links:
+  - name: Book of Caverns
+    slug: book-of-caverns
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Gas Up Yr Hearse!
+  cover:
+    url: https://coverartarchive.org/release/662673cc-6da3-4644-bbbc-f746675f06e9/41595650523-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/coma-regalia-gas-up-yr-hearse-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3497716584
+  source: https://middlemanrecords.bandcamp.com/album/coma-regalia-gas-up-yr-hearse-split-7
+  with_links:
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Greyscale
+  cover:
+    url: https://coverartarchive.org/release/de4fb2ee-de10-4024-bcae-805040da402d/41595709509-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/greyscale-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4093516367
+  source: https://musicbrainz.org/release-group/83bd7c61-428e-4e03-864f-093b4ddddf5c
+  with_links:
+  - name: Greyscale
+    slug: greyscale
+- title: Sordid States
+  type: split
+  year: 2014
+  with:
+  - Anodes
+  - The Story Changes
+  - Gas Up Yr Hearse!
+  - Acidic Tree
+  - Dessa Sons
+  cover:
+    url: https://f4.bcbits.com/img/a1316677953_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anodes.bandcamp.com/album/sordid-states-6-way-split-ft-anodes-the-story-changes-gas-up-yr-hearse-acidic-tree-dessa-sons-coma-regalia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3155157156
+      track: 1668521201
+  source: https://musicbrainz.org/release-group/f17c6f29-834b-438e-8fe7-51f99eff3a5e
+  with_links:
+  - name: Anodes
+    slug: anodes
+  - name: The Story Changes
+    slug: null
+  - name: Gas Up Yr Hearse!
+    slug: gas-up-yr-hearse
+  - name: Acidic Tree
+    slug: null
+  - name: Dessa Sons
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - We Had a Deal
+  cover:
+    url: https://coverartarchive.org/release/a111f7bb-b5a2-4f76-a59e-53243e228c5f/41595707851-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/we-had-a-deal-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3016426662
+  source: https://musicbrainz.org/release-group/4edd7649-eb1b-4a4c-98a6-a3b5b4cb3772
+  with_links:
+  - name: We Had a Deal
+    slug: null
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Foxmoulder
+  cover:
+    url: https://coverartarchive.org/release/3d29637a-9c72-4629-84c7-604f4b56f5db/43766189756-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/foxmoulder-coma-regalia-split-5
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3167270292
+  source: https://musicbrainz.org/release-group/036b5fa3-6aba-4bfd-ab12-7dda548fc360
+  with_links:
+  - name: Foxmoulder
+    slug: foxmoulder
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Marcy
+  - Mothlight
+  - Flesh Born
+  cover:
+    url: https://f4.bcbits.com/img/a4067545197_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/marcy-coma-regalia-mothlight-flesh-born-10
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 428409662
+      track: 2215232475
+  source: https://musicbrainz.org/release-group/368ee71d-dc05-49cc-bdc8-136cb2e4688f
+  with_links:
+  - name: Marcy
+    slug: marcy
+  - name: Mothlight
+    slug: gothlight
+  - name: Flesh Born
+    slug: flesh-born
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Diploid
+  cover:
+    url: https://coverartarchive.org/release/0ed12455-055a-4c2a-be65-d3ed7af40594/38012013764-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/diploid-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 733307734
+  source: https://musicbrainz.org/release-group/cf676863-9844-462b-ad1a-b438eb5aad6b
+  with_links:
+  - name: Diploid
+    slug: diploid
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Eros + Massacre
+  cover:
+    url: https://coverartarchive.org/release/e61195b0-f32f-477e-941e-81f393c33108/41730306164-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://erosmassacreband.bandcamp.com/album/eros-massacre-coma-regalia-split-8
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 863963255
+  source: https://erosmassacreband.bandcamp.com/album/eros-massacre-coma-regalia-split-8
+  with_links:
+  - name: Eros + Massacre
+    slug: eros-massacre
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Kaoru Nagisa
+  cover:
+    url: https://coverartarchive.org/release/6b7576da-1c67-40ad-9ecd-78af563adf55/42230668925-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kaorunagisa.bandcamp.com/album/kaoru-nagisa-coma-regalia-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3145686173
+  source: https://kaorunagisa.bandcamp.com/album/kaoru-nagisa-coma-regalia-split
+  with_links:
+  - name: Kaoru Nagisa
+    slug: kaoru-nagisa
+- title: Ours Is The Cause Most Noble
+  type: lp
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0842820021_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icorruptrecords.bandcamp.com/album/ours-is-the-cause-most-noble
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 944836551
+      track: 705956865
+  source: https://icorruptrecords.bandcamp.com/album/ours-is-the-cause-most-noble
+  with_links: []
+- title: Split
+  type: split
+  year: 2015
+  with:
+  - Piri Reis
+  cover:
+    url: https://i.discogs.com/T-zoY2mGkmVdiOSePdV3ogF5V66ZQoyk-Y65qub0Ebc/rs:fit/g:sm/q:90/h:596/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NTI0/MjQtMTc1MzM5Nzg5/Mi05MDUwLmpwZWc.jpeg
+    width: 599
+    height: 596
+  listen:
+    url: https://www.youtube.com/watch?v=SCrZ1dSIgqc
+    platform: youtube
+    embed:
+      type: youtube
+      video: SCrZ1dSIgqc
+    tracks:
+    - title: Piri Reis - When Life Hand You Grenade
+      start: 0
+    - title: Piri Reis - Deceived by the Beneficial Hegelian Dialectic
+      start: 212
+    - title: Piri Reis - Of Debris and Bruises
+      start: 242
+    - title: Piri Reis - Unstable Sould Might Get Surprise
+      start: 310
+    - title: Coma Regalia - Panic
+      start: 556
+    - title: Coma Regalia - Longing
+      start: 636
+    - title: Coma Regalia - Melancholy
+      start: 739
+    - title: Coma Regalia - Listless
+      start: 829
+    - title: Coma Regalia - Devoid
+      start: 872
+    - title: Coma Regalia - Clarity
+      start: 900
+    - title: Coma Regalia - Fear
+      start: 1000
+  source: https://www.discogs.com/master/916817-Piri-Reis-Coma-Regalia-Piri-Reis--Coma-Regalia
+  with_links:
+  - name: Piri Reis
+    slug: piri-reis
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Det är därför vi bygger städer
+  cover:
+    url: https://coverartarchive.org/release/1e10a243-25ac-4db5-a5a0-226003a9ba03/41399355102-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/det-r-d-rf-r-vi-bygger-st-der-coma-regalia-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1259794191
+  source: https://musicbrainz.org/release-group/768468fb-0e73-4d9b-83e5-7b7cc044b6f8
+  with_links:
+  - name: Det är därför vi bygger städer
+    slug: det-ar-darfor-vi-bygger-stader
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - Gillian Carter
+  cover:
+    url: https://coverartarchive.org/release/50f47e8f-d867-4460-b5e3-3641fc2f151b/41936042086-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/gillian-carter-coma-regalia-6
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2332432971
+  source: https://musicbrainz.org/release-group/bf3996d6-9c46-4d83-bc7f-8762f74c336f
+  with_links:
+  - name: Gillian Carter
+    slug: gillian-carter
+- title: The Gentle Harm of Tradition
+  type: split
+  year: 2016
+  with:
+  - Youth Novel
+  cover:
+    url: https://coverartarchive.org/release/ed765862-0d2b-4050-87a6-1d9ca8a1f92c/42620866689-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=LdRxydQ_Mjk
+    platform: youtube
+    embed:
+      type: youtube
+      video: LdRxydQ_Mjk
+    tracks:
+    - title: Youth Novel - V
+      start: 0
+    - title: Youth Novel - VI
+      start: 172
+    - title: Coma Regalia - Each Day A Gift
+      start: 359
+    - title: Coma Regalia - From Me To You
+      start: 446
+  source: https://musicbrainz.org/release-group/330e2949-93f2-433e-858f-f1311a7ff1b5
+  with_links:
+  - name: Youth Novel
+    slug: youth-novel
+- title: There's Still Time
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1812535966_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icorruptrecords.bandcamp.com/album/theres-still-time
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 787581927
+      track: 1265659189
+  source: https://icorruptrecords.bandcamp.com/album/theres-still-time
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - What Of Us
+  cover:
+    url: https://f4.bcbits.com/img/a0220465991_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://whatofus.bandcamp.com/album/split-lp-w-coma-regalia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 837322586
+      track: 3862431598
+  source: https://www.discogs.com/master/1042360-What-Of-Us-Coma-Regalia-What-Of-Us-Coma-Regalia
+  with_links:
+  - name: What Of Us
+    slug: what-of-us
+- title: our laughter under cerulean skies
+  type: split
+  year: 2017
+  with:
+  - tapestry
+  cover:
+    url: https://f4.bcbits.com/img/a1266439769_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://sgtapestry.bandcamp.com/album/our-laughter-under-cerulean-skies
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2120558111
+      track: 122253566
+  source: https://sgtapestry.bandcamp.com/album/our-laughter-under-cerulean-skies
+  with_links:
+  - name: tapestry
+    slug: null
+- title: Yarrow
+  type: split
+  year: 2017
+  with:
+  - Untold Want
+  - Ostraca
+  - Vril
+  cover:
+    url: https://coverartarchive.org/release/ab28c0b1-4a6c-4687-8484-68c1dc70122f/38437391842-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/yarrow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1209467098
+  source: https://middlemanrecords.bandcamp.com/album/yarrow
+  with_links:
+  - name: Untold Want
+    slug: untold-want
+  - name: Ostraca
+    slug: ostraca
+  - name: Vril
+    slug: vril
+- title: Split
+  type: split
+  year: 2018
+  with:
+  - Drei Affen
+  cover:
+    url: https://coverartarchive.org/release/31569ecf-4130-48bd-b17f-0430f0d4696f/36163622085-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://adornorecords.bandcamp.com/album/split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2713081839
+  source: https://adornorecords.bandcamp.com/album/split-2
+  with_links:
+  - name: Drei Affen
+    slug: drei-affen
+- title: Desolate Hands Move the Hour
+  type: split
+  year: 2018
+  with:
+  - CADY
+  - Majorel
+  - Agak
+  cover:
+    url: https://coverartarchive.org/release/63b41813-9759-42ec-a0d9-5bae60dc8c02/43787755115-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=0ikYbPOiK7g
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0ikYbPOiK7g
+    tracks:
+    - title: CADY - Diamond Dust
+      start: 0
+    - title: CADY - Beyond Being Seen
+      start: 131
+    - title: Majorel - Negation
+      start: 298
+    - title: Majorel - Surrounded By Heartbeats
+      start: 434
+    - title: Majorel - Behind Glass
+      start: 565
+    - title: Agak - 焦燥
+      start: 697
+    - title: Agak - 衝動
+      start: 808
+    - title: Agak - 選択
+      start: 895
+    - title: Coma Regalia - Avalon
+      start: 1093
+    - title: Coma Regalia - Edara
+      start: 1157
+    - title: Coma Regalia - Pangea
+      start: 1326
+  source: https://musicbrainz.org/release-group/8f6aea89-42be-4325-8e98-943738d9f852
+  with_links:
+  - name: CADY
+    slug: cady
+  - name: Majorel
+    slug: majorel
+  - name: Agak
+    slug: agak
+- title: The Mirror
+  type: lp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2767231215_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/the-mirror
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3174888788
+      track: 1501361401
+  source: https://middlemanrecords.bandcamp.com/album/the-mirror
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Uragano
+  cover:
+    url: https://coverartarchive.org/release/c669888b-5ccb-4997-a09c-48ac6267ce59/44277516835-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=4WKZiiL2S1Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: 4WKZiiL2S1Y
+    tracks:
+    - title: Uragano - Navi
+      start: 0
+    - title: Coma Regalia - There's Something Wrong With The Choir
+      start: 80
+  source: https://musicbrainz.org/release-group/ccfb5415-adf1-49e1-8b0d-2dff9fa20755
+  with_links:
+  - name: Uragano
+    slug: uragano
+- title: Vau Faelgoh
+  type: lp
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3716380549_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/vau-faelgoh
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 727352504
+      track: 694287350
+  source: https://middlemanrecords.bandcamp.com/album/vau-faelgoh
+  with_links: []
+- title: Held Tight In Fragile Embraces
+  type: split
+  year: 2020
+  with:
+  - Burial Etiquette
+  cover:
+    url: https://i.discogs.com/OViebU7h9stHJVCGQNjjiIp8cfmcsPXTBY0QFnD1fA8/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDM3/MTEzLTE2MDIzMTIy/ODktODA2Mi5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://burialetiquette.bandcamp.com/album/held-tight-in-fragile-embraces
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 729759437
+      track: 3644007460
+  source: https://www.discogs.com/master/1819160-Burial-Etiquette-Coma-Regalia-Held-Tight-In-Fragile-Embraces
+  with_links:
+  - name: Burial Etiquette
+    slug: burial-etiquette
+- title: Marked
+  type: lp
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1086280756_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://icorruptrecords.bandcamp.com/album/marked
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1283515113
+      track: 1493281873
+  source: https://icorruptrecords.bandcamp.com/album/marked
+  with_links: []
+- title: The Cold Promise of Uncertainty
+  type: split
+  year: 2020
+  with:
+  - Sonagi
+  - Obroa-skai
+  - Indisposed
+  cover:
+    url: https://coverartarchive.org/release/501994b6-45e8-45a3-a673-83f3c3ae032c/37545670682-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=PNQWaW05CR0
+    platform: youtube
+    embed:
+      type: youtube
+      video: PNQWaW05CR0
+    tracks:
+    - title: 소나기 - 070587 (blue ticket)
+      start: 0
+    - title: 소나기 - endless waltz
+      start: 174
+    - title: obroa-skai - opportunistic activism
+      start: 420
+    - title: obroa-skai - diminution of environmental policy
+      start: 552
+    - title: indisposed - support
+      start: 663
+    - title: coma regalia - reach
+      start: 998
+    - title: coma regalia - pause
+      start: 1166
+    - title: coma regalia - break
+      start: 1205
+  source: https://musicbrainz.org/release-group/e732d947-6888-452b-af59-f04cc203d78e
+  with_links:
+  - name: Sonagi
+    slug: sonagi
+  - name: Obroa-skai
+    slug: obroa-skai
+  - name: Indisposed
+    slug: indisposed
+- title: Another Year in Hell
+  type: split
+  year: 2021
+  with:
+  - Overo
+  - Punch On
+  - Zochor
+  cover:
+    url: https://coverartarchive.org/release/e1b752bc-9137-4e8f-adfd-f5aa517df93c/36164665103-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=GgwkwTjNTOQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: GgwkwTjNTOQ
+    tracks:
+    - title: Overo - Another Year in Hell
+      start: 0
+    - title: Overo - A Hole in the Earth
+      start: 145
+    - title: Punch On! - Gore-tex Aorta
+      start: 310
+    - title: Punch On! - Rokycany
+      start: 494
+    - title: Punch On! - Defensive about Being on Fire
+      start: 617
+    - title: Zochor - Have You Considered Going There?
+      start: 824
+    - title: Zochor - Syncopation
+      start: 994
+    - title: Coma Regalia - Unmoving
+      start: 1152
+    - title: Coma Regalia - In Sentiment Only
+      start: 1316
+    - title: Coma Regalia - Further into You
+      start: 1384
+  source: https://musicbrainz.org/release-group/c6af3f5a-27fd-4faf-b30f-f637d0cd39d4
+  with_links:
+  - name: Overo
+    slug: null
+  - name: Punch On
+    slug: punch-on
+  - name: Zochor
+    slug: null
+- title: il evectes
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0818664279_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/il-evectes
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3244712808
+      track: 398903096
+  source: https://middlemanrecords.bandcamp.com/album/il-evectes
+  with_links: []
+- title: LACK
+  type: split
+  year: 2023
+  with:
+  - Atameo
+  - Letterbombs
+  - Keratin
+  cover:
+    url: https://f4.bcbits.com/img/a0011110922_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/lack
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2753484206
+      track: 1480058412
+  source: https://middlemanrecords.bandcamp.com/album/lack
+  with_links:
+  - name: Atameo
+    slug: atameo
+  - name: Letterbombs
+    slug: letterbombs
+  - name: Keratin
+    slug: keratin
+- title: MMXXIII
+  type: split
+  year: 2023
+  with:
+  - Snag
+  cover:
+    url: https://f4.bcbits.com/img/a0736087093_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://snagmke.bandcamp.com/album/mmxxiii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3627858212
+      track: 692822488
+  source: https://snagmke.bandcamp.com/album/mmxxiii
+  with_links:
+  - name: Snag
+    slug: snag
+- title: Aul Taemacea
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0053257944_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/aul-taemacea
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1247007701
+      track: 4252815906
+  source: https://middlemanrecords.bandcamp.com/album/aul-taemacea
+  with_links: []
+- title: All The World's Most Beautiful Liars
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0856999718_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/all-the-worlds-most-beautiful-liars
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3142863537
+      track: 1062908009
+  source: https://middlemanrecords.bandcamp.com/album/all-the-worlds-most-beautiful-liars
+  with_links: []
+- title: besides
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1109309571_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://middlemanrecords.bandcamp.com/album/besides
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1308345187
+      track: 2882209088
+  source: https://middlemanrecords.bandcamp.com/album/besides
+  with_links: []
+live:
+- title: COMA REGALIA - New Friends Fest 2023
+  url: https://www.youtube.com/watch?v=QSZn4OFZHg0
+  channel: SCOPED EXPOSURE
+  kind: full_set
+  year: 2023
+  seconds: 1241
+  views: 431
+  embed:
+    type: youtube
+    video: QSZn4OFZHg0
+- title: Coma Regalia live at Art Closet KCMO
+  url: https://www.youtube.com/watch?v=C59F-Fhn3ts
+  channel: TGICRECORDS
+  kind: full_set
+  year: 2015
+  seconds: 1180
+  views: 585
+  embed:
+    type: youtube
+    video: C59F-Fhn3ts
+- title: Coma Regalia - Mother Pugs Saloon - Staten Island, NY - 11.2.14
+  url: https://www.youtube.com/watch?v=HyiQr-UVEjE
+  channel: okaboutmyself
+  kind: full_set
+  year: 2014
+  seconds: 1121
+  views: 1593
+  embed:
+    type: youtube
+    video: HyiQr-UVEjE
+- title: Coma Regalia live at Swamp Fest Day 1
+  url: https://www.youtube.com/watch?v=Tx-XGT36bLM
+  channel: Messe Jowery
+  kind: full_set
+  year: 2016
+  seconds: 1097
+  views: 203
+  embed:
+    type: youtube
+    video: Tx-XGT36bLM
+- title: Coma Regalia - The Cooler Ranch - New Brunswick, NJ - 12.28.14
+  url: https://www.youtube.com/watch?v=xmz-kPXvvVc
+  channel: okaboutmyself
+  kind: full_set
+  year: 2014
+  seconds: 965
+  views: 376
+  embed:
+    type: youtube
+    video: xmz-kPXvvVc
+- title: Coma Regalia - Live at Unitarian (Polar Bear Summer Fest 2026)
+  url: https://www.youtube.com/watch?v=11iC8U4ee_c
+  channel: KAA Zine
+  kind: full_set
+  year: 2026
+  seconds: 1327
+  views: 98
+  embed:
+    type: youtube
+    video: 11iC8U4ee_c
+members:
+- name: Shawn Michael Decker
+  id: discogs:3073793
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: kaki.o.badi
+    slug: kaki-o-badi
+  - name: Plague Walker
+    slug: plague-walker
+  - name: Hex Lariat
+    slug: hex-lariat
+  - name: It Kills Me
+    slug: it-kills-me
+  - name: Body Of Wasps
+    slug: body-of-wasps
+  - name: Grave of Errors
+    slug: grave-of-errors
+  - name: Déraciné
+    slug: deracine
+  - name: Lizarel
+    slug: lizarel
+  - name: Notion of Distance
+    slug: notion-of-distance
+  - name: The Longer We Stray From The Light
+    slug: the-longer-we-stray-from-the-light
+  - name: Dance And Destroy
+    slug: null
+  - name: Deracine
+    slug: deracine
+  - name: All These Fucking Eyes
+    slug: all-these-fucking-eyes
+  - name: Static Intervals
+    slug: static-intervals
+  - name: Ephemera
+    slug: ephemera
+  - name: Lacrima
+    slug: null
+- name: Mark Stanton Pritchard
+  id: discogs:3073794
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Chris Zibutis
+  id: discogs:3163685
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jason Wolpert
+  id: discogs:3303376
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Déformer
+    slug: deformer
+  - name: Coma Of Eris
+    slug: coma-of-eris
+  - name: Bad Hex
+    slug: null
+  - name: Vociferii
+    slug: null
+  - name: Corpse Shadow
+    slug: null
+  - name: Greying
+    slug: null
+  - name: Reaping Fields
+    slug: null
+  - name: Violent Abuse
+    slug: null
+- name: Tom Burkitt
+  id: discogs:6595518
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brad Carlson
+  id: discogs:755147
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: kaki.o.badi
+    slug: kaki-o-badi
+  - name: Walker
+    slug: null
+  - name: Vice Dolls
+    slug: null
+  - name: John Q. Public
+    slug: null
+  - name: Boy Named Sue
+    slug: null
+  - name: (ache/emelie)
+    slug: null
+connected:
+- name: kaki.o.badi
+  slug: kaki-o-badi
+  via:
+  - Shawn Michael Decker
+  - Brad Carlson
+- name: Body Of Wasps
+  slug: body-of-wasps
+  via:
+  - Shawn Michael Decker
+- name: Coma Of Eris
+  slug: coma-of-eris
+  via:
+  - Jason Wolpert
+- name: Déformer
+  slug: deformer
+  via:
+  - Jason Wolpert
+- name: Déraciné
+  slug: deracine
+  via:
+  - Shawn Michael Decker
+- name: Grave of Errors
+  slug: grave-of-errors
+  via:
+  - Shawn Michael Decker
+- name: Hex Lariat
+  slug: hex-lariat
+  via:
+  - Shawn Michael Decker
+- name: It Kills Me
+  slug: it-kills-me
+  via:
+  - Shawn Michael Decker
+- name: Lizarel
+  slug: lizarel
+  via:
+  - Shawn Michael Decker
+- name: Notion of Distance
+  slug: notion-of-distance
+  via:
+  - Shawn Michael Decker
+- name: Plague Walker
+  slug: plague-walker
+  via:
+  - Shawn Michael Decker
+- name: The Longer We Stray From The Light
+  slug: the-longer-we-stray-from-the-light
+  via:
+  - Shawn Michael Decker
+- name: All These Fucking Eyes
+  slug: all-these-fucking-eyes
+  via:
+  - Shawn Michael Decker
+- name: Static Intervals
+  slug: static-intervals
+  via:
+  - Shawn Michael Decker
+- name: Ephemera
+  slug: ephemera
+  via:
+  - Shawn Michael Decker
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/93bd3b40-a71f-4c29-9174-7709d449cece
+- label: Last.fm
+  url: https://www.last.fm/music/Coma+Regalia
+- label: Discogs
+  url: https://www.discogs.com/artist/2842670-Coma-Regalia

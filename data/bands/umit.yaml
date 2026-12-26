@@ -1,0 +1,104 @@
+name: Ümit
+slug: umit
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Mexico
+country_code: MX
+city: null
+region: null
+geo: null
+formed: 2021
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2021
+  - null
+description: Ambient/Screamo duo from Mexico. Since 2021
+description_source:
+  label: Bandcamp
+  url: https://umit.bandcamp.com
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/umit-cbb3bed956bfb23d.jpg
+  width: 1400
+  height: 1400
+  page: https://idioteq.com/an-intercontinental-5-way-screamo-split-arrives-with-new-tracks-from-jamais-vu-razones-para-el-olvido-portia-lori-and-umit/
+  credit: idioteq.com
+  license: Not stated
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://umit.bandcamp.com
+releases:
+- title: Tek Atış
+  type: lp
+  year: 2021
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2946929180_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://umit.bandcamp.com/album/tek-at
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1550837742
+      track: 2311899618
+  source: https://umit.bandcamp.com/album/tek-at
+  with_links: []
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Jamais Vu
+  - Razones para el olvido
+  - Portia
+  - Löri
+  cover:
+    url: https://f4.bcbits.com/img/a1901170249_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mcdla.bandcamp.com/album/5-way-split-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2343365160
+      track: 4156747701
+  source: https://umit.bandcamp.com/album/5-way-split-jamais-vu-razones-para-el-olvido-portia-l-ri-mit
+  with_links:
+  - name: Jamais Vu
+    slug: jamais-vu
+  - name: Razones para el olvido
+    slug: razones-para-el-olvido
+  - name: Portia
+    slug: portia
+  - name: Löri
+    slug: lori
+live: []
+members:
+- name: Elí Gutiérrez
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Christian Gutiérrez
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%C3%9Cmit
+- label: Discogs
+  url: https://www.discogs.com/artist/17582691-Ümit-4
+- label: Bandcamp
+  url: https://umit.bandcamp.com

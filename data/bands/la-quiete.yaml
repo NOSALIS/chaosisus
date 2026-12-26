@@ -1,0 +1,491 @@
+name: La Quiete
+slug: la-quiete
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Italy
+country_code: IT
+city: Forlì
+region: Emilia-Romagna
+geo:
+  lat: 44.2218
+  lon: 12.0414
+formed: 2000
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: La Quiete are a screamo band formed in Forlì, Italy, in 2000. Italian artists Erica il Cane, Blu and Kabu made music videos for the band.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/La+Quiete/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0040528019_10.jpg
+  width: 1200
+  height: 800
+  page: https://laquiete.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://laquiete.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Acrimonie
+  cover:
+    url: https://i.discogs.com/buCOlqybj-pSNeLfXlwxGppLS1kMNIe0B5oxFswYL0U/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzI3/NDctMTU5OTUzOTI4/Mi0xMjQ0LmpwZWc.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=osl5bEkBXV4
+    platform: youtube
+    embed:
+      type: youtube
+      video: osl5bEkBXV4
+    tracks:
+    - title: La Quiete - La Maestra Non Sa Che Illich Mi Ha Parlato Del Programma Occulto
+      start: 0
+      side: A
+    - title: La Quiete - Istruzioni Sul Funzionamento Della Macchina Di Arthur
+      start: 139
+      side: A
+    - title: La Quiete - Che Tu Sia Per Me Il Coltello
+      start: 234
+      side: A
+    - title: Acrimonie - Cloudburst
+      start: 339
+      side: B
+    - title: Acrimonie - Acrimonie Loves Impaled Nazarene Except Me
+      start: 466
+      side: B
+  source: https://www.discogs.com/master/415659-La-Quiete-Acrimonie-2-La-Quiete-Acrimonie
+  with_links:
+  - name: Acrimonie
+    slug: acrimonie
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Catena Collapse
+  cover:
+    url: https://coverartarchive.org/release/aa87bb97-648c-41f3-b633-aff4de2af143/41684271742-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=XdORIg1AoYs
+    platform: youtube
+    embed:
+      type: youtube
+      video: XdORIg1AoYs
+    tracks:
+    - title: Catena Collapse - Hand to hand recessiation
+      start: 0
+    - title: Catena Collapse - Elektra boogie
+      start: 212
+    - title: La Quiete - Fiori Neri Per Ivan Illich
+      start: 375
+    - title: La Quiete - Instrumental
+      start: 502
+    - title: 'La Quiete - Musica Per Un Giardino Segreto #1'
+      start: 609
+  source: https://musicbrainz.org/release-group/4b5bbe46-8132-39ec-8f77-2743e6e6d0ea
+  with_links:
+  - name: Catena Collapse
+    slug: catena-collapse
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - The Apoplexy Twist Orchestra
+  cover:
+    url: https://coverartarchive.org/release/2d806393-d55b-44e2-9f29-fcb44e042da2/42344275598-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=hi03dnHAAuk
+    platform: youtube
+    embed:
+      type: youtube
+      video: hi03dnHAAuk
+    tracks:
+    - title: La Quiete - Teorema Di Peters
+      start: 0
+      side: A
+    - title: La Quiete - Helas
+      start: 116
+      side: A
+    - title: La Quiete - Ai Bambini Occorre Educazione
+      start: 169
+      side: A
+    - title: The Apoplexy Twist Orchestra - "It's All I Can Do To You." Said The Bullet To The Head
+      start: 246
+      side: B
+    - title: The Apoplexy Twist Orchestra - This Time We All Know Who Is To Blame
+      start: 333
+      side: B
+    - title: The Apoplexy Twist Orchestra - Mr. Poe's "Tell-Tale Heart" Learned To Reinvent Itself?
+      start: 373
+      side: B
+  source: https://musicbrainz.org/release-group/e2e37b3a-2416-3e89-bd8f-1ebba143be3f
+  with_links:
+  - name: The Apoplexy Twist Orchestra
+    slug: the-apoplexy-twist-orchestra
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - K.C. Milian
+  cover:
+    url: https://coverartarchive.org/release/811e259f-c9ec-4659-8729-24faae7712ee/42230376351-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=j0EDJeplPQ8
+    platform: youtube
+    embed:
+      type: youtube
+      video: j0EDJeplPQ8
+    tracks:
+    - title: La Quiete - Lettere Che Avevo Intenzione Di Scrivere
+      start: 0
+      side: B
+    - title: La Quiete - Fobbeo
+      start: 123
+      side: B
+    - title: K.C. Milian - A Cusack Movie
+      start: 273
+      side: A
+  source: https://musicbrainz.org/release-group/33f38a60-2332-444e-9d9f-0992235f6ac2
+  with_links:
+  - name: K.C. Milian
+    slug: null
+- title: La Fine Non è La Fine
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1221366966_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laquiete.bandcamp.com/album/la-fine-non-la-fine-remastered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 906587783
+      track: 2968736331
+  source: https://laquiete.bandcamp.com/album/la-fine-non-la-fine-remastered
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - The Pine
+  cover:
+    url: https://coverartarchive.org/release/8171d121-c658-4d63-8401-7ea2bdd49b1d/32628280711-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=ndkMYhyjHIc
+    platform: youtube
+    embed:
+      type: youtube
+      video: ndkMYhyjHIc
+    tracks:
+    - title: The Pine - Junkyard
+      start: 0
+    - title: La Quiete - Greyskull
+      start: 322
+      side: B
+    - title: La Quiete - Theme For A Secet Garden
+      start: 452
+      side: B
+  source: https://musicbrainz.org/release-group/2f7e7c0f-874b-4bf9-9fb3-a4ccf465b68d
+  with_links:
+  - name: The Pine
+    slug: null
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Louise Cyphre
+  cover:
+    url: https://coverartarchive.org/release/7d977d6b-3a97-48f8-8f34-43119b9de82d/42344304465-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=iyGiqKuFlLk
+    platform: youtube
+    embed:
+      type: youtube
+      video: iyGiqKuFlLk
+    tracks:
+    - title: La Quiete - Fai Finta Di Non Girarti
+      start: 0
+    - title: La Quiete - Cosmonauta Gagarin, Non Voltarti Indietro
+      start: 149
+    - title: La Quiete - Tutto Lasciato A Metà
+      start: 244
+    - title: La Quiete - Al Citofono Era Anthony Hopkins
+      start: 431
+    - title: Louise Cyphre - Revolver A.K.A. Schall Und Rauch
+      start: 557
+    - title: Louise Cyphre - For Those About To Destroy Pigs
+      start: 701
+    - title: Louise Cyphre - In The End... Everyone Dies Alone
+      start: 749
+    - title: Louise Cyphre - Your Punkrock, Our Friendship
+      start: 800
+    - title: Louise Cyphre - Felicità
+      start: 951
+  source: https://musicbrainz.org/release-group/9a6cc545-f8bf-3b72-8f30-cbcf3ecbe243
+  with_links:
+  - name: Louise Cyphre
+    slug: louise-cyphre
+- title: s/t (2006 - Remastered)
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1008657813_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laquiete.bandcamp.com/album/s-t-2006-remastered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3345548440
+      track: 1118351624
+  source: https://laquiete.bandcamp.com/album/s-t-2006-remastered
+  with_links: []
+- title: Tenpeun 01.05
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1577555269_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laquiete.bandcamp.com/album/tenpeun-0105
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2424421258
+      track: 1949825922
+  source: https://laquiete.bandcamp.com/album/tenpeun-0105
+  with_links: []
+- title: La Quiete
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/DYddiIR4YaSJzIx5EBmqSdqt6vYXS56V4lf2jyVGwWg/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzYw/MDQtMTI3Mzg4MjA1/Mi5qcGVn.jpeg
+    width: 600
+    height: 585
+  listen:
+    url: https://www.youtube.com/watch?v=jrw0lq3PyUE
+    platform: youtube
+    embed:
+      type: youtube
+      video: jrw0lq3PyUE
+    tracks:
+    - title: Cosa Sei Disposto A Perdere
+      start: 0
+      side: A
+    - title: 'Musica Per Un Giardino Segreto #4'
+      start: 134
+      side: A
+    - title: Le Conseguenze Di Un Abbraccio
+      start: 273
+      side: B
+    - title: Gemelli Siamesi
+      start: 406
+      side: B
+  source: https://www.discogs.com/master/578390-La-Quiete-La-Quiete
+  with_links: []
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Phoenix Bodies
+  cover:
+    url: https://coverartarchive.org/release/650fd823-17be-4527-9fb1-caf90cc6fe71/42488934356-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=spbuy4fr_lw
+    platform: youtube
+    embed:
+      type: youtube
+      video: spbuy4fr_lw
+    tracks:
+    - title: La Quiete - Animali Di Fede E Di Memoria
+      start: 0
+    - title: Phoenix Bodies - Get A Job
+      start: 110
+  source: https://musicbrainz.org/release-group/678b2814-e14d-4707-8d3f-9c32c60a1789
+  with_links:
+  - name: Phoenix Bodies
+    slug: phoenix-bodies
+live:
+- title: '[STICKTIGHT x RDR] LA QUIETE - full set @ Live Club - Milan, 04/11/2025 [1080p]'
+  url: https://www.youtube.com/watch?v=v9B52LBZxI8
+  channel: STICK TIGHT Productions
+  kind: full_set
+  year: 2025
+  seconds: 2061
+  views: 1401
+  embed:
+    type: youtube
+    video: v9B52LBZxI8
+- title: La Quiete @ Freakout Club - Bologna 09/04/2025 Live full show
+  url: https://www.youtube.com/watch?v=y2xAKDKGspE
+  channel: Herecometheromeplows
+  kind: full_set
+  year: 2025
+  seconds: 2093
+  views: 2190
+  embed:
+    type: youtube
+    video: y2xAKDKGspE
+- title: La Quiete @ Phobic Club 2016
+  url: https://www.youtube.com/watch?v=vWLQYcyLhHA
+  channel: Trivel Collective
+  kind: full_set
+  year: 2016
+  seconds: 2080
+  views: 1919
+  embed:
+    type: youtube
+    video: vWLQYcyLhHA
+- title: LA QUIETE live at PHOBIC CLUB (Full HD - Full Concert) 1/2
+  url: https://www.youtube.com/watch?v=VhP6-Q7-2nY
+  channel: Cheap Talks Records
+  kind: full_set
+  year: 2016
+  seconds: 934
+  views: 1393
+  embed:
+    type: youtube
+    video: VhP6-Q7-2nY
+- title: LA QUIETE @MAT Laboratorio Urbano, Terlizzi 27/10/16
+  url: https://www.youtube.com/watch?v=DZbam2z0ot0
+  channel: Carlo Elias Gonnella
+  kind: full_set
+  year: 2016
+  seconds: 2128
+  views: 936
+  embed:
+    type: youtube
+    video: DZbam2z0ot0
+- title: La Quiete  2005.03.09.  Live@Hobgoblin,Brighton
+  url: https://www.youtube.com/watch?v=4BQUngnRFfk
+  channel: rebegin
+  kind: full_set
+  year: 2005
+  seconds: 1680
+  views: 613
+  embed:
+    type: youtube
+    video: 4BQUngnRFfk
+members:
+- name: Fulvio
+  id: discogs:2261413
+  status: current
+  roles:
+  - vocals
+  years: joined c. 2004
+  also: []
+- name: Andrea
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Cebio
+  id: discogs:4515813
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Angelino
+  id: discogs:2261407
+  status: current
+  roles:
+  - bass
+  years: joined c. 2004
+  also: []
+- name: Michele
+  id: discogs:1481295
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Raein
+    slug: raein
+  - name: Contrasto
+    slug: null
+  - name: Roid
+    slug: null
+  - name: Scena
+    slug: null
+- name: Fobbeo
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Rocco
+  id: discogs:1236936
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: The Death of Anna Karina
+    slug: the-death-of-anna-karina
+  - name: Le Ceneri
+    slug: le-ceneri
+- name: Boris
+  id: discogs:1740666
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: Raein
+  slug: raein
+  via:
+  - Michele
+- name: The Death of Anna Karina
+  slug: the-death-of-anna-karina
+  via:
+  - Rocco
+- name: Le Ceneri
+  slug: le-ceneri
+  via:
+  - Rocco
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/08f1e9cc-9f22-46f2-9a7b-c6e53e2aa210
+- label: Wikipedia
+  url: https://es.wikipedia.org/wiki/La_Quiete
+- label: Last.fm
+  url: https://www.last.fm/music/La+Quiete
+- label: Discogs
+  url: https://www.discogs.com/artist/572625-La-Quiete
+- label: Bandcamp
+  url: https://laquiete.bandcamp.com

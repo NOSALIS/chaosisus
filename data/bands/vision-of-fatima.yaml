@@ -1,0 +1,265 @@
+name: Vision of Fatima
+slug: vision-of-fatima
+aka: []
+genres:
+- screamo
+tags:
+- chaotic
+- mathy
+country: Japan
+country_code: JP
+city: Kyoto
+region: null
+geo:
+  lat: 35.0211
+  lon: 135.7538
+formed: 2011
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Vision of Fatima is a screamo band from Kyoto, Japan, with a chaotic, mathy sound.
+description_source: null
+photo:
+  url: https://i.discogs.com/MSr-4lpOzmmcg8dltF1RVqLCVkPQr0eenaD5eLo8ZDg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ1NTU4/MDctMTUwNjE5NjQ2/NS0zNzk0LmpwZWc.jpeg
+  width: 599
+  height: 600
+  page: https://www.discogs.com/artist/4555807-Vision-of-Fatima
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://visionoffatima.bandcamp.com
+releases:
+- title: Weatherapist
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://i.discogs.com/-NIGN7ozFyzvihWcEbvITdL40nL4vrXd9756BYoWnlw/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDkx/NzcxLTE3MDUyODg1/MjQtNDE0NC5qcGVn.jpeg
+    width: 200
+    height: 200
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=SBbspfLZ8ig,Ixqu8s6xuTo,QqmblTFiIGM,Boo2OBzdZOw
+    platform: youtube
+    embed:
+      type: youtube
+      video: SBbspfLZ8ig
+      videos:
+      - SBbspfLZ8ig
+      - Ixqu8s6xuTo
+      - QqmblTFiIGM
+      - Boo2OBzdZOw
+    tracks:
+    - title: Lights = Quality
+      seconds: 294
+    - title: Lights = Quality
+      seconds: 220
+    - title: Weatherapist
+      seconds: 90
+    - title: Drab Eyes
+      seconds: 255
+  source: https://www.discogs.com/release/29491771-Vision-of-Fatima-Weatherapist
+  with_links: []
+- title: In Your Blot
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://i.discogs.com/Nkz5BAgf8cKPKMM8U-EHusZFZLtCtF1PajcoQV3ubqw/rs:fit/g:sm/q:90/h:592/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNTEw/OTktMTQzOTU1MTcx/OS0zMDUzLmpwZWc.jpeg
+    width: 592
+    height: 592
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_naVJUQW_XvxbzQRyAEKK9wWOM6wy1N2zc
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_naVJUQW_XvxbzQRyAEKK9wWOM6wy1N2zc
+    tracks:
+    - title: Absinthe 89.9
+      seconds: 200
+    - title: Fall Into Rapture
+      seconds: 205
+    - title: It's Far Gone
+      seconds: 162
+    - title: 'In Your Blot : __'
+      seconds: 142
+    - title: The Giver & The Taker
+      seconds: 223
+    - title: Lights=Quality
+      seconds: 207
+  source: https://www.discogs.com/release/7351099-Vision-of-Fatima-In-Your-Blot_
+  with_links: []
+- title: Wolf / Wave
+  type: split
+  year: 2016
+  with:
+  - Azami
+  cover:
+    url: https://i.discogs.com/6FHLcE2LCvLnjZuLitiWi0SkpKXTU2OhZ_sKE_OP_FA/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjA3/MjM5LTE1MDA4Mzc4/MjktNzA3NC5qcGVn.jpeg
+    width: 300
+    height: 300
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kxvu4S6nXEroYpIl_E1T-VQlTkOuLCljc
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kxvu4S6nXEroYpIl_E1T-VQlTkOuLCljc
+    tracks:
+    - title: Vision of Fatima - Thirst -Deep In My Cleft Heart- (feat. Shion Miura)
+      seconds: 186
+    - title: Vision of Fatima - Dirty Teeth -Your Beautiful Tongue-
+      seconds: 158
+    - title: Vision of Fatima - Need A Killer In Neighborhood -I Am You-
+      seconds: 198
+  source: https://www.discogs.com/release/10607239-Azami-4-Vision-of-Fatima-Wolf-Wave
+  with_links:
+  - name: Azami
+    slug: null
+- title: Ai no Tekka
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/8I4vdbyJR-A/maxresdefault.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kPQlBAS-xqUpx-zVIK1tlYXzuxcM89WH8
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kPQlBAS-xqUpx-zVIK1tlYXzuxcM89WH8
+    tracks:
+    - title: 気孔
+      seconds: 133
+    - title: けだるい正気
+      seconds: 118
+    - title: 石ころとして
+      seconds: 136
+    - title: すくすく
+      seconds: 116
+    - title: 愛の綴化
+      seconds: 195
+    - title: 光の燃え殻
+      seconds: 182
+    - title: 木漏れ日がいつか
+      seconds: 238
+    - title: あの凍った森で山びこはないている
+      seconds: 181
+    - title: みんな美しい
+      seconds: 222
+    - title: 埃は微笑む
+      seconds: 235
+  source: https://www.youtube.com/playlist?list=OLAK5uy_kPQlBAS-xqUpx-zVIK1tlYXzuxcM89WH8
+  with_links: []
+live:
+- title: '[Agp Studio] VISION OF FATIMA on August 29,2026 | ONA FES 2026'
+  url: https://www.youtube.com/watch?v=NE_XGcuTMJQ
+  channel: Agp Studio
+  kind: full_set
+  year: 2026
+  seconds: 1253
+  views: 8022
+  embed:
+    type: youtube
+    video: NE_XGcuTMJQ
+- title: '[Agp Studio] VISION OF FATIMA - April 21,2024'
+  url: https://www.youtube.com/watch?v=uDyIQH49AD8
+  channel: Agp Studio
+  kind: full_set
+  year: 2024
+  seconds: 3084
+  views: 610
+  embed:
+    type: youtube
+    video: uDyIQH49AD8
+- title: '[Agp Studio] VISION OF FATIMA on February 22,2026'
+  url: https://www.youtube.com/watch?v=uLG418fY1wU
+  channel: Agp Studio
+  kind: full_set
+  year: 2026
+  seconds: 1768
+  views: 446
+  embed:
+    type: youtube
+    video: uLG418fY1wU
+- title: Vision Of Fatima - Live at PIT FEST OSAKA 2015 -DESTRAGE Japan Tour- [Full HD]
+  url: https://www.youtube.com/watch?v=WhD0iYa4RhM
+  channel: Pudding Broadcastプリン放送（Taicho 隊長）
+  kind: full_set
+  year: 2015
+  seconds: 1117
+  views: 19890
+  embed:
+    type: youtube
+    video: WhD0iYa4RhM
+- title: Vision of Fatima - Live at Fukuoka beatstation
+  url: https://www.youtube.com/watch?v=mxDUNv8TSns
+  channel: Vision of Fatima
+  kind: full_set
+  year: 2016
+  seconds: 910
+  views: 13350
+  embed:
+    type: youtube
+    video: mxDUNv8TSns
+- title: Vision of Fatima Live Set 2015.04.19
+  url: https://www.youtube.com/watch?v=ESfXTRfnuoo
+  channel: Vision of Fatima
+  kind: full_set
+  year: 2015
+  seconds: 1668
+  views: 688
+  embed:
+    type: youtube
+    video: ESfXTRfnuoo
+members:
+- name: Takasuke Kato
+  id: discogs:6473428
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Mitch Katoh
+  id: discogs:4407161
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kaoru "Gtreindeer" Fuji
+  id: discogs:6473431
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kenta Hirotsu
+  id: discogs:6473430
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Kengo Hayashi
+  id: discogs:6473427
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Vision+of+Fatima
+- label: Discogs
+  url: https://www.discogs.com/artist/4555807-Vision-of-Fatima
+- label: Bandcamp
+  url: https://visionoffatima.bandcamp.com

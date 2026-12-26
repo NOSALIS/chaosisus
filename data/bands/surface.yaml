@@ -1,0 +1,132 @@
+name: Surface
+slug: surface
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Thousand Oaks
+region: California
+geo: null
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Seven Times Overfold (1996)'
+periods: null
+description: '(Photo credit: Chad Stroup) Surface was a metalcore band from Thousand Oaks, California.'
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/05/surface-discography-1996-1998.html
+photo:
+  url: https://blogger.googleusercontent.com/img/a/AVvXsEhod0tIpgTDjVG7IAMayxvyEMJ2l-b557PY7Np5PHX2s-wgPG4ukPRPDLaVsru4F8QXbEdS_oJyMRt8DCBVcQKxF7mFY2mpwEMCZfNgVAb9Wxp4IpnvP4vbYoX_BQ-PaNl60TC4NFgEuK7J44GvAD0tk3rafFsqb0NuiZKm3cvEn0t2lRlTKsOLVUB8
+  width: 1038
+  height: 1325
+  page: https://canadianwastelandarchives.blogspot.com/2023/05/surface-discography-1996-1998.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
+releases:
+- title: Seven Times Overfold
+  type: lp
+  year: 1996
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/VwvkFcd_VeA/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=VwvkFcd_VeA
+    platform: youtube
+    embed:
+      type: youtube
+      video: VwvkFcd_VeA
+    tracks:
+    - title: My Own
+      start: 0
+    - title: Spilt Milk Issue
+      start: 234
+    - title: Mark Of Indication
+      start: 488
+    - title: Human Is...
+      start: 782
+    - title: Tucked In
+      start: 1070
+    - title: Makeshift
+      start: 1260
+    - title: Retrieval Process
+      start: 1488
+    - title: Someday
+      start: 2097
+    - title: Spark
+      start: 2304
+    - title: '"O"'
+      start: 2586
+  source: https://www.youtube.com/watch?v=VwvkFcd_VeA
+live: []
+members:
+- name: Scott Miller
+  id: discogs:1552307
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Cattle Decapitation
+    slug: null
+  - name: Pro-Death
+    slug: null
+  - name: Al Qaeda
+    slug: null
+  - name: Bruant des Marais
+    slug: null
+  - name: Circle Of Eyes
+    slug: null
+  - name: Sutekh Hexen
+    slug: null
+  - name: Skog
+    slug: null
+  - name: Deathstench
+    slug: null
+  - name: Death Monk
+    slug: null
+  - name: B.S.T.V. Trio
+    slug: null
+  - name: Slurred Oath
+    slug: null
+  - name: Sheep Ditch
+    slug: null
+- name: Nate
+  id: discogs:3157672
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Rob
+  id: discogs:3157676
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jason Cook
+  id: discogs:4963712
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ryan Slater
+  id: discogs:4963713
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1511869-Surface-11

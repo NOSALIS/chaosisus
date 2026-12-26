@@ -1,0 +1,62 @@
+name: Same Deep Water
+slug: same-deep-water
+aka: []
+genres:
+- screamo
+tags:
+- post-hardcore
+- emo
+country: United Kingdom
+country_code: GB
+city: Glasgow
+region: null
+geo:
+  lat: 55.8651
+  lon: -4.2576
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Same Deep Water are a screamo band from Glasgow, Scotland. They draw on Italian and French screamo from the late 1990s and early 2000s.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Same+Deep+Water/+wiki
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/same-deep-water-12dd036753a95ecd.jpg?v=12dd036753a95ecd
+  width: 1280
+  height: 908
+  page: https://www.instagram.com/vlucekv/
+  credit: '@vlucekv'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://samedeepwater.bandcamp.com
+releases:
+- title: Will I Still Wake Waiting to Be Something?
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2875702735_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://samedeepwater.bandcamp.com/album/will-i-still-wake-waiting-to-be-something
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 317561122
+      track: 513504329
+  source: https://samedeepwater.bandcamp.com/album/will-i-still-wake-waiting-to-be-something
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Same+Deep+Water
+- label: Bandcamp
+  url: https://samedeepwater.bandcamp.com

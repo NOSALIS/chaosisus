@@ -1,0 +1,283 @@
+name: Danse Macabre
+slug: danse-macabre
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Trier
+region: null
+geo:
+  lat: 49.7557
+  lon: 6.6394
+formed: 2001
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2001
+  - 2010
+description: Danse Macabre was a five-piece screamo band from Trier, Germany. They were active from 2001 to 2010.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1088284-Danse-Macabre-9
+photo:
+  url: https://i.discogs.com/EAtQugSlfPQiiC-5Y-t0UiYofy9A_owyWSxuByMWaVk/rs:fit/g:sm/q:90/h:375/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTEwODgy/ODQtMTI3NTE2ODc1/MC5qcGVn.jpeg
+  width: 500
+  height: 375
+  page: https://www.discogs.com/artist/1088284-Danse-Macabre-9
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1088284-Danse-Macabre-9
+releases:
+- title: Die Kritik Ist Keine Leidenschaft Des Kopfes...
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/O3TMeUyS-z3T0v0NpeqQTrL0v5VYagyv-TYqsUf9UfM/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mzkw/MTctMTYxNzAzNDUz/Mi01MTc3LmpwZWc.jpeg
+    width: 600
+    height: 587
+  listen:
+    url: https://www.youtube.com/watch?v=x6cGYLp4PHQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: x6cGYLp4PHQ
+    tracks:
+    - start: 0
+      title: Gregor
+    - start: 132
+      title: Was bleibt?
+    - start: 193
+      title: Ein leiser Tod
+    - start: 254
+      title: Tantalos Traum
+    - start: 343
+      title: Ehrengast auf dem Ball der Reminiszenz
+    - start: 386
+      title: Phoenix
+  source: https://www.discogs.com/release/1939017-Danse-Macabre-9-Die-Kritik-Ist-Keine-Leidenschaft-Des-Kopfes
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Killed By Malaise
+  cover:
+    url: https://i.discogs.com/Jhsyvi1mMn-Q7vvfz0px0PLocJq8V2Wm6tTDV1YA21k/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzI2/NzUtMTQxNjMyNDM5/Ny0xMTY1LmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=5gWpPKs2BmE
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5gWpPKs2BmE
+    tracks:
+    - title: Danse Macabre - Le Zero et L'Infini
+      start: 0
+    - title: Danse Macabre - Sekunden Rhetorik
+      start: 117
+    - title: Danse Macabre - My insurrection drama
+      start: 184
+    - title: Killed By Malaise - Endzeit Erwachen
+      start: 260
+  source: https://www.discogs.com/master/426708-Danse-Macabre-9-Killed-By-Malaise-Danse-Macabre-Killed-By-Malaise
+  with_links:
+  - name: Killed By Malaise
+    slug: killed-by-malaise
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Her Breath On Glass
+  cover:
+    url: https://i.discogs.com/90NbNHCEQMiMohu3YspfV-5QlyL-PIOZdvOGzp0qtHc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODY3/MDYtMTc2NDA4Njk5/NC00MzcxLmpwZWc.jpeg
+    width: 596
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=7XcyFKcfWys
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7XcyFKcfWys
+    tracks:
+    - title: Her Breath On Glass - Gradually And Then Suddenly
+      start: 0
+    - title: Danse Macabre - Ich habe keine ansteckende Krankheit außer Besoffski
+      start: 83
+  source: https://www.discogs.com/release/1286706-Danse-Macabre-9-Her-Breath-On-Glass-Danse-Macabre-Her-Breath-On-Glass
+  with_links:
+  - name: Her Breath On Glass
+    slug: her-breath-on-glass
+- title: Synkopenleben, Nein Danke
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/gbtY1tE2uEg2g0_WEM6rdOi56nNjAlD9IldhQkoSOWU/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mjk4/OTMtMTM0OTYwNDk3/NS0yNDEzLmpwZWc.jpeg
+    width: 200
+    height: 200
+  listen:
+    url: https://www.youtube.com/watch?v=ToEpGBO-VIw
+    platform: youtube
+    embed:
+      type: youtube
+      video: ToEpGBO-VIw
+    tracks:
+    - title: Zeitbombe
+      start: 0
+    - title: Synkopenleben, Nein Danke
+      start: 67
+    - title: Phoenix Part 2
+      start: 184
+    - title: Eine Schwalbe Macht Noch Keinen Sommer
+      start: 287
+    - title: Keine Atempause
+      start: 364
+    - title: Eine Frage Der Opportunitätskosten
+      start: 518
+    - title: Syntax Error
+      start: 641
+    - title: Da Kann Noch Einiges Optimiert Werden
+      start: 763
+    - title: Life Is A Pralinenschachtel
+      start: 858
+    - title: Vier-und-Sechzig, Neun, Ein-und-Zwanzig
+      start: 955
+    - title: Tanzt Das Brot
+      start: 1011
+    - title: Es Ging Mir Schonmal Besser
+      start: 1073
+  source: https://www.discogs.com/master/485830-Danse-Macabre-9-Synkopenleben-Nein-Danke
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Am I Dead Yet
+  cover:
+    url: https://i.discogs.com/IrRaE1c_hCk6KbC1mZ0LIyoo9pPw-i-mO8pGR5-sD50/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQ1/NzEtMTMwMzIxOTIy/NS5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=23LZwUQG3Nk
+    platform: youtube
+    embed:
+      type: youtube
+      video: 23LZwUQG3Nk
+    tracks:
+    - title: Danse Macabre - Stars Down To Earth
+      start: 0
+    - title: Danse Macabre - Schon OK Irgendwie, Aber Nicht Mein Cup Of Tea
+      start: 68
+    - title: Danse Macabre - My Roommates Car Needs To Be Cleaned Up And So Does My Life
+      start: 165
+    - title: Am I Dead Yet! - Distance And A Saxophone
+      start: 284
+    - title: Am I Dead Yet! - Knife Chasing The American Dream
+      start: 391
+    - title: Am I Dead Yet! - Resurrectionist
+      start: 475
+  source: https://www.discogs.com/master/828270-Danse-Macabre-9-Am-I-Dead-Yet-Split-7
+  with_links:
+  - name: Am I Dead Yet
+    slug: am-i-dead-yet
+- title: Einerseits/Andererseits
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/erSIVj6k5hq1JKb_LLZPEXyt3CxQTultfqXeZdTYetc/rs:fit/g:sm/q:90/h:565/w:574/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTQx/NDMtMTI5MDE4MTE4/Ny5qcGVn.jpeg
+    width: 574
+    height: 565
+  listen:
+    url: https://www.youtube.com/watch?v=8KuoJYJOQSM
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8KuoJYJOQSM
+    tracks:
+    - title: '"Als Band Unhörbar, Als DJs Allererste Sahne"'
+      start: 0
+    - title: Einerseits/Andererseits
+      start: 106
+    - title: L'Apparemment Café
+      start: 256
+    - title: Der Pharisäische Käfer
+      start: 313
+    - title: '"Privat Bin Ich Eher Nicht So Gut"'
+      start: 427
+    - title: Fiasko
+      start: 560
+    - title: Zuhause, Aber Wo Ist Das?
+      start: 694
+    - title: Further Research Is Needed
+      start: 824
+    - title: Ja, Nein, Vielleicht
+      start: 933
+  source: https://www.discogs.com/release/2554143-Danse-Macabre-9-EinerseitsAndererseits
+  with_links: []
+live: []
+members:
+- name: Stefan Weyer
+  id: discogs:2263768
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Quattro Stagioni
+    slug: null
+  - name: The Suicide Handbook
+    slug: null
+  - name: Love A
+    slug: null
+  - name: Sons Of Ipanema
+    slug: null
+- name: Bernhard Robert
+  id: discogs:3597900
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Tobias Hauptmann
+  id: discogs:9902419
+  status: current
+  roles:
+  - guitar
+  years: 2001–2006
+  also: []
+- name: Benjamin Rosenbaum
+  id: discogs:11347142
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Suicide Handbook
+    slug: null
+- name: Philipp Lorig
+  id: discogs:11347145
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Dan
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: 2006–2010
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1088284-Danse-Macabre-9

@@ -1,0 +1,148 @@
+name: The Monaco Heartattack
+slug: the-monaco-heartattack
+aka:
+- The Monaco Heart Attack
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: Johore
+region: null
+geo:
+  lat: 1.4655
+  lon: 103.7578
+formed: 2006
+formed_basis: source
+ended: 2010
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2010
+description: The Monaco Heartattack was a screamy, chaotic hardcore band from Johore, Malaysia, that existed from 2006 to 2010.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2557877-The-Monaco-Heartattack
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0d661b16515e459b81627b1c1afd4fde.jpg
+  width: 600
+  height: 799
+  page: https://www.last.fm/music/The+Monaco+Heartattack
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2557877-The-Monaco-Heartattack
+releases:
+- title: Demo
+  type: ep
+  year: 2007
+  with: []
+  cover:
+    url: https://i.discogs.com/mSP7TSx7KDcd-SKFEgJQtSAz-yfBE8hNH4hF4jxqWic/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzI3/ODIyLTE3MjMxODEy/NDItNDQ5NC5qcGVn.jpeg
+    width: 600
+    height: 399
+  listen:
+    url: https://www.youtube.com/watch?v=Cp0_tOOsdQg
+    platform: youtube
+    embed:
+      type: youtube
+      video: Cp0_tOOsdQg
+    tracks:
+    - title: The Abandoned Heart Of Men
+      start: 0
+    - title: Deleted S*x Scene
+      start: 30
+    - title: Rip Off Inc
+      start: 91
+    - title: Sad Story On July 23rd
+      start: 167
+  source: https://www.discogs.com/release/10327822-The-Monaco-Heartattack-Demo
+  with_links: []
+- title: The Monaco Heartattack
+  type: ep
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/hCPG3UqY4i5TclWAh__RXYg3oY0uikpOPLgYfkjcxEE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTYw/MzgtMTYxMDU4MTA1/NC01MDUwLmpwZWc.jpeg
+    width: 600
+    height: 599
+  listen:
+    url: https://www.youtube.com/watch?v=0kcmbvZWKSA
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0kcmbvZWKSA
+    tracks:
+    - title: Falling Down On Radar
+      start: 0
+    - title: A Traitor Like You
+      start: 90
+    - title: Killed By Rhetorical Words
+      start: 152
+    - title: Prime Cut
+      start: 179
+    - title: Motivation to Life
+      start: 261
+  source: https://www.discogs.com/master/397183-The-Monaco-Heartattack-The-Monaco-Heartattack
+  with_links: []
+live: []
+members:
+- name: Suffi
+  id: discogs:10947497
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+  - name: Halal
+    slug: halal
+  - name: Colours Octave
+    slug: colours-octave
+- name: Ahmad Daniel Ismail
+  id: discogs:10947503
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+- name: Fauzan Abd Aziz
+  id: discogs:14945669
+  status: current
+  roles:
+  - guitar
+  - bass
+  years: null
+  also:
+  - name: Impression Year
+    slug: impression-year
+  - name: Syahid
+    slug: null
+  - name: Day Of Tomorrow
+    slug: null
+connected:
+- name: Impression Year
+  slug: impression-year
+  via:
+  - Suffi
+  - Ahmad Daniel Ismail
+  - Fauzan Abd Aziz
+- name: Colours Octave
+  slug: colours-octave
+  via:
+  - Suffi
+- name: Halal
+  slug: halal
+  via:
+  - Suffi
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Monaco+Heartattack
+- label: Discogs
+  url: https://www.discogs.com/artist/2557877-The-Monaco-Heartattack

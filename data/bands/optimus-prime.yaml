@@ -1,0 +1,169 @@
+name: Optimus Prime
+slug: optimus-prime
+aka:
+- optimus prime
+genres:
+- screamo
+tags:
+- emo
+country: Russia
+country_code: RU
+city: Moscow
+region: Moscow
+geo:
+  lat: 55.752
+  lon: 37.6178
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Optimus Prime (2010)'
+periods: null
+description: Optimus Prime was a DIY screamo band from Moscow. They started in 2005. After looking for a bassist for a month, Alec met Kirill at a friend’s birthday. Natasha joined on viola, then Kirill’s brother Denis Psycho joined on guitar. They wrote five songs and played them at their first show at the Jerry Rubin club. They broke up in 2011 after their last show at Актовый зал in Moscow.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1441118-Optimus-Prime-7
+photo:
+  url: https://i.discogs.com/TLNpyoNNzAgJjZ9lt7wn-82rJaGW38EMV87686ZJ6ng/rs:fit/g:sm/q:90/h:600/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE0NDEx/MTgtMTM1MDMwMTk2/OC0zMDExLmpwZWc.jpeg
+  width: 399
+  height: 600
+  page: https://www.discogs.com/artist/1441118-Optimus-Prime-7
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1441118-Optimus-Prime-7
+releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Gone With The Pain
+  cover:
+    url: https://i.discogs.com/x5QPPh9Btl17W37pYfkKM1JJ2TvjLLpvs38CQJbczCU/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTI2/ODgtMTc2NTg3Mzcw/Mi0xMzg2LmpwZWc.jpeg
+    width: 600
+    height: 527
+  listen:
+    url: https://www.youtube.com/watch?v=FprAXHuRH3M
+    platform: youtube
+    embed:
+      type: youtube
+      video: FprAXHuRH3M
+    tracks:
+    - title: Optimus Prime - Без названия
+      start: 0
+      side: A
+    - title: Optimus Prime - Протяни руки
+      start: 238
+      side: A
+    - title: Optimus Prime - Я не хочу верить в вашу реальность
+      start: 454
+      side: A
+    - title: Optimus Prime - Песня нерождённых детей
+      start: 575
+      side: A
+    - title: Optimus Prime - Сумерки в полдень
+      start: 813
+      side: A
+    - title: Optimus Prime - Outro
+      start: 995
+      side: A
+    - title: Gone With The Pain - Linda Manz
+      start: 1175
+      side: B
+    - title: Gone With The Pain - El ocaso
+      start: 1326
+      side: B
+    - title: Gone With The Pain - Semper eadem
+      start: 1483
+      side: B
+    - title: Gone With The Pain - La muerte del silencio
+      start: 1641
+      side: B
+    - title: Gone With The Pain - Octubre
+      start: 1798
+      side: B
+    - title: Gone With The Pain - Fig nº1
+      start: 2058
+      side: B
+    - title: Gone With The Pain - AM
+      start: 2217
+      side: B
+  source: https://www.discogs.com/release/1752688-Optimus-Prime-7-Gone-With-The-Pain-Optimus-Prime-Gone-With-The-Pain
+  with_links:
+  - name: Gone With The Pain
+    slug: gone-with-the-pain
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - totoro
+  cover:
+    url: https://f4.bcbits.com/img/a3372391365_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://trvsrecords.bandcamp.com/album/optimus-prime-totoro
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3469445535
+      track: 2461836034
+  source: https://trvsrecords.bandcamp.com/album/optimus-prime-totoro
+  with_links:
+  - name: totoro
+    slug: null
+- title: Optimus Prime
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://i.discogs.com/w89mKZ6zRprSYdgCxECGLGzP5PjqSfDb4m2tJgHUDtM/rs:fit/g:sm/q:90/h:532/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5ODI3/MzQtMTc0Nzc1NjM4/Mi04NjIwLmpwZWc.jpeg
+    width: 600
+    height: 532
+  listen:
+    url: https://www.youtube.com/watch?v=lQ6avTTkG2w
+    platform: youtube
+    embed:
+      type: youtube
+      video: lQ6avTTkG2w
+    tracks:
+    - title: Здесь и сейчас = Here And Now
+      start: 0
+    - title: Боль и страх = Pain And Fear
+      start: 254
+    - title: Ручная революция = Manual Revolution
+      start: 374
+    - title: Украденное детство = Stolen Childhood
+      start: 675
+    - title: Эпилог = Epilogue
+      start: 821
+    - title: И дождь смывает все следы... = And The Rain Will Wash The Stains Away...
+      start: 1015
+    - title: Клеймо Нансена = Nanseen's Stigma
+      start: 1279
+  source: https://www.discogs.com/release/3982734-Optimus-Prime-7-Optimus-Prime
+  with_links: []
+live:
+- title: Optimus Prime @ Актовый зал / Москва (17.06.2011)
+  url: https://www.youtube.com/watch?v=y9l0IiOKNYg
+  channel: allsictransit
+  kind: full_set
+  year: 2011
+  seconds: 3461
+  views: 316
+  embed:
+    type: youtube
+    video: y9l0IiOKNYg
+members:
+- name: Denis
+  id: discogs:3084372
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1441118-Optimus-Prime-7

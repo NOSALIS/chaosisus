@@ -1,0 +1,181 @@
+name: Pretty Faces
+slug: pretty-faces
+aka:
+- Pretty faces
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Massachusetts
+geo: null
+formed: 2002
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Pretty Faces played hardcore, screamo, punk and rock and roll in Massachusetts.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Pretty+Faces/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/28fdc6da2a1db9a8866a746cb07ce17c.jpg
+  width: 800
+  height: 532
+  page: https://www.last.fm/music/Pretty+Faces
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2026795-Pretty-Faces
+releases:
+- title: Pretty Faces
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2465475398_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://torjohnsonrecords.bandcamp.com/album/pretty-faces
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1474662151
+      track: 1172681601
+  source: https://torjohnsonrecords.bandcamp.com/album/pretty-faces
+  with_links: []
+- title: Split
+  type: split
+  year: 2004
+  with:
+  - Kodan Armada
+  cover:
+    url: https://i.discogs.com/cFdwPPjHKpBHKFclTBascY-L6HEtlYp0tSD4ldPhbNQ/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNzc0/ODYtMTcxNzYzOTI1/Ny0xODQzLmpwZWc.jpeg
+    width: 588
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=ndQ7NP4kNKY
+    platform: youtube
+    embed:
+      type: youtube
+      video: ndQ7NP4kNKY
+    tracks:
+    - title: Kodan Armada - Kodan Armada Gave Me The Clap
+      start: 0
+    - title: Pretty Faces - Pretty Faces... Broke My Shit Up
+      start: 370
+  source: https://www.discogs.com/release/3277486-Kodan-Armada-Pretty-Faces-Kodan-Armada-Pretty-Faces
+  with_links:
+  - name: Kodan Armada
+    slug: kodan-armada
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - How To Beat A Dead Horse
+  cover:
+    url: https://i.discogs.com/cBQdf81VJJk8fNSCpHbd2tQUoIG97a7n_UgN3e_VjYg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjM4/MzktMTY3MzgwMTg3/NC03MDAxLmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=7OUkPMxPwBE
+    platform: youtube
+    embed:
+      type: youtube
+      video: 7OUkPMxPwBE
+    tracks:
+    - title: How To Beat A Dead Horse - Liars Make Great Actors
+      start: 0
+    - title: How To Beat A Dead Horse - 1001 Pyramid Schemes For Ambulance Drivers
+      start: 175
+    - title: How To Beat A Dead Horse - Cocoon Of Grand Muses
+      start: 288
+    - title: Pretty Faces - Ugliness Is A Birth Defect
+      start: 475
+    - title: Pretty Faces - Prognosis Negative
+      start: 607
+    - title: Pretty Faces - One Night Only
+      start: 772
+  source: https://www.discogs.com/master/2941417-How-To-Beat-A-Dead-Horse-Pretty-Faces-Pretty-Faces-How-To-Beat-A-Dead-Horse
+  with_links:
+  - name: How To Beat A Dead Horse
+    slug: how-to-beat-a-dead-horse
+live: []
+members:
+- name: Daniel Madden
+  id: discogs:1133962
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Daniel Striped Tiger
+    slug: null
+  - name: Complaints
+    slug: null
+  - name: Four Eyes
+    slug: null
+  - name: Laika's Orbit
+    slug: null
+- name: Myke Cameron
+  id: discogs:1483770
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Bravo Fucking Bravo
+    slug: bravo-fucking-bravo
+  - name: Luau
+    slug: null
+  - name: Consumer
+    slug: null
+- name: Ian Gustafson
+  id: discogs:2944981
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Halfsour
+    slug: null
+  - name: Babydriver
+    slug: null
+- name: Chris Basso
+  id: discogs:2944983
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matt Bingham
+  id: discogs:2944985
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt Sisto
+  id: discogs:3212658
+  status: former
+  roles:
+  - synthesizer
+  - programming
+  years: '2003'
+  also:
+  - name: Christians & Lions
+    slug: null
+connected:
+- name: Bravo Fucking Bravo
+  slug: bravo-fucking-bravo
+  via:
+  - Myke Cameron
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Pretty+Faces
+- label: Discogs
+  url: https://www.discogs.com/artist/2026795-Pretty-Faces

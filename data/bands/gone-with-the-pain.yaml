@@ -1,0 +1,217 @@
+name: Gone With the Pain
+slug: gone-with-the-pain
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Spain
+country_code: ES
+city: null
+region: null
+geo: null
+formed: 2006
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2008)'
+periods: null
+description: Spanish Screamo Band
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Gone+With+the+Pain/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/64d9ddeefa564dc0aa9e79bc17ec0934.jpg
+  width: 600
+  height: 871
+  page: https://www.last.fm/music/Gone+With+the+Pain
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1441117-Gone-With-The-Pain
+releases:
+- title: Gone With The Pain
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/bicx8J4l9mrIWeULsIxfBxuJJidkgdzU08Spum6g080/rs:fit/g:sm/q:90/h:443/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MjAw/MjctMTM3NzI3Nzk0/OC00NDE1LmpwZWc.jpeg
+    width: 481
+    height: 443
+  listen:
+    url: https://www.youtube.com/watch?v=B-Mc4b9LPoc
+    platform: youtube
+    embed:
+      type: youtube
+      video: B-Mc4b9LPoc
+    tracks:
+    - title: Linda Manz
+      start: 0
+    - title: El ocaso
+      start: 148
+    - title: Semper eadem
+      start: 304
+    - title: La muerte del silencio
+      start: 462
+    - title: Octubre
+      start: 619
+    - title: Fig nº1
+      start: 878
+    - title: AM
+      start: 1037
+  source: https://www.discogs.com/release/4420027-Gone-With-The-Pain-Gone-With-The-Pain
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Reaction-Reaction!
+  - Under The Waves
+  cover:
+    url: https://i.discogs.com/jjidd04VwA5x9bk3LCO54BHkhQAZdRZDFpiUW20MbwI/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzQ5/ODUtMTM5NTIwOTcz/Mi0zMzgwLmpwZWc.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://astoriarecords.bandcamp.com/album/3-way-split-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 832465840
+  source: https://www.discogs.com/release/3474985-Reaction-Reaction-Gone-With-The-Pain-Under-The-Waves-3-Way-Split-Ep
+  with_links:
+  - name: Reaction-Reaction!
+    slug: reaction-reaction
+  - name: Under The Waves
+    slug: null
+- title: La Ideología Del Vacío
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/cLm1CTFehqp9D_71I4hfQgksNsvRbJdqWC20-7bqgq0/rs:fit/g:sm/q:90/h:395/w:372/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MDc0/NjEtMTM5NTE2MzQz/Mi03MDc3LmpwZWc.jpeg
+    width: 372
+    height: 395
+  listen:
+    url: https://www.youtube.com/watch?v=bjS0crMSCfU
+    platform: youtube
+    embed:
+      type: youtube
+      video: bjS0crMSCfU
+    tracks:
+    - title: La indiferencia
+      start: 0
+    - title: Treinta
+      start: 40
+    - title: Existencia
+      start: 125
+    - title: Pasado-Futuro-Presente
+      start: 214
+    - title: Humano... demasiado humano
+      start: 293
+    - title: La ira
+      start: 389
+    - title: Tetris
+      start: 499
+    - title: El habla dormida
+      start: 582
+    - title: El arte de la reaccion
+      start: 669
+    - title: Jeliza Rose
+      start: 744
+  source: https://www.discogs.com/master/3542737-Gone-With-The-Pain-La-Ideología-Del-Vacío
+  with_links: []
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Optimus Prime
+  cover:
+    url: https://i.discogs.com/x5QPPh9Btl17W37pYfkKM1JJ2TvjLLpvs38CQJbczCU/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTI2/ODgtMTc2NTg3Mzcw/Mi0xMzg2LmpwZWc.jpeg
+    width: 600
+    height: 527
+  listen:
+    url: https://www.youtube.com/watch?v=FprAXHuRH3M
+    platform: youtube
+    embed:
+      type: youtube
+      video: FprAXHuRH3M
+    tracks:
+    - title: Optimus Prime - Без названия
+      start: 0
+      side: A
+    - title: Optimus Prime - Протяни руки
+      start: 238
+      side: A
+    - title: Optimus Prime - Я не хочу верить в вашу реальность
+      start: 454
+      side: A
+    - title: Optimus Prime - Песня нерождённых детей
+      start: 575
+      side: A
+    - title: Optimus Prime - Сумерки в полдень
+      start: 813
+      side: A
+    - title: Optimus Prime - Outro
+      start: 995
+      side: A
+    - title: Gone With The Pain - Linda Manz
+      start: 1175
+      side: B
+    - title: Gone With The Pain - El ocaso
+      start: 1326
+      side: B
+    - title: Gone With The Pain - Semper eadem
+      start: 1483
+      side: B
+    - title: Gone With The Pain - La muerte del silencio
+      start: 1641
+      side: B
+    - title: Gone With The Pain - Octubre
+      start: 1798
+      side: B
+    - title: Gone With The Pain - Fig nº1
+      start: 2058
+      side: B
+    - title: Gone With The Pain - AM
+      start: 2217
+      side: B
+  source: https://www.discogs.com/release/1752688-Optimus-Prime-7-Gone-With-The-Pain-Optimus-Prime-Gone-With-The-Pain
+  with_links:
+  - name: Optimus Prime
+    slug: optimus-prime
+live: []
+members:
+- name: Álex Pérez
+  id: discogs:2618716
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Toundra
+    slug: null
+  - name: Exquirla
+    slug: null
+- name: Héctor Ngomo
+  id: discogs:5368138
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Trono de Sangre
+    slug: trono-de-sangre
+  - name: Afilador
+    slug: null
+  - name: Okomo
+    slug: null
+connected:
+- name: Trono de sangre
+  slug: trono-de-sangre
+  via:
+  - Héctor Ngomo
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Gone+With+the+Pain
+- label: Discogs
+  url: https://www.discogs.com/artist/1441117-Gone-With-The-Pain

@@ -1,0 +1,111 @@
+name: Noarmsnolegs
+slug: noarmsnolegs
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Cincinnati
+region: Ohio
+geo: null
+formed: 2001
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: The Sodomy Of Sound (2005)'
+periods: null
+description: Noarmsnolegs were a hardcore band formed in Cincinnati, Ohio, in late 2001. They worked with Limbless Records and toured the United States in June 2004.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Noarmsnolegs/+wiki
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/noarmsnolegs-a6e2ebbf2f34851a.jpg
+  width: 922
+  height: 614
+  page: https://www.flickr.com/photos/joe_lamb/2646100919/
+  credit: Joe Lamb
+  license: null
+  reviewed: true
+links: []
+releases:
+- title: The Sodomy Of Sound
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/h5ckXJu4HWg/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=h5ckXJu4HWg
+    platform: youtube
+    embed:
+      type: youtube
+      video: h5ckXJu4HWg
+    tracks:
+    - title: 20 Years Old, In Constant Pain & Loving Every Hour-Long Minute Of It
+      start: 0
+    - title: Fucking Baby Jesus In The Soft Spot
+      start: 97
+    - title: We Stop, You Clap, Don't Fuck It
+      start: 336
+    - title: 'A Farewell To Arms...And Legs. An Opera Of Birth, School, Free Jazz And Death In Three Parts: A) Some Motherfuckers Are Always Trying To Iceskate Uphill; B) I Want My Foreskin Back; C) Peacetoallthegodsandtheearths'''
+      start: 560
+  source: https://www.youtube.com/watch?v=h5ckXJu4HWg
+live: []
+members:
+- name: Kevin McNair
+  id: discogs:11771756
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Matthew Ayers
+  id: discogs:3783004
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Kane Kitchen
+  id: discogs:4778942
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rusty Morris
+  id: discogs:11771762
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Ryan Murphy
+  id: discogs:11802848
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gerald Lewis
+  id: discogs:6119213
+  status: former
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: They Found My Naked Corpse Face Down in the Snow
+    slug: they-found-my-naked-corpse-face-down-in-the-snow
+connected:
+- name: They Found My Naked Corpse Face Down in the Snow
+  slug: they-found-my-naked-corpse-face-down-in-the-snow
+  via:
+  - Gerald Lewis
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Noarmsnolegs

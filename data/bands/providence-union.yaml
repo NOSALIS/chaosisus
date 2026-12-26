@@ -1,0 +1,109 @@
+name: Providence Union
+slug: providence-union
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Jacksonville
+region: Florida
+geo: null
+formed: 2000
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Die Me Infinity + 4 (2001)'
+periods: null
+description: Providence Union played emo and post-hardcore in Jacksonville and Daytona Beach from 2000 to 2001.
+description_source:
+  label: Bandcamp
+  url: https://stickfigurerecordings.bandcamp.com/album/die-me-infinity-4
+photo:
+  url: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5cG1X6dTXf31zPkBbdl6dFwPDz_5lQgVKwbvEGi7xmr1elV9WNOLUOh-qKW719UqsgyD1H2oN9Pagr6RG_va8AbREu_rnmIq6Ns_ATQoNoZrCyJnBUyclFIpJvZ3-6zHjJbpmnIJNL6K4EKWbRBbRZRip2190P7m-H4wXxBIXk416aWrGERkNhc1wB-E/s320/Screenshot_20240404_125023_Instagram.jpg
+  width: 320
+  height: 200
+  page: https://canadianwastelandarchives.blogspot.com/2023/03/providence-union-reach-conceit-7-1999.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
+releases:
+- title: Reach / Conceit
+  type: ep
+  year: 1999
+  with:
+  - Reach
+  - Conceit
+  cover:
+    url: https://i.ytimg.com/vi/FhHS1TGOwkI/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=FhHS1TGOwkI
+    platform: youtube
+    embed:
+      type: youtube
+      video: FhHS1TGOwkI
+    tracks:
+    - title: Reach
+      start: 0
+    - title: Conceit
+      start: 319
+  source: https://www.youtube.com/watch?v=FhHS1TGOwkI
+- title: 5 songs
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/royFVpOwu0k/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=royFVpOwu0k
+    platform: youtube
+    embed:
+      type: youtube
+      video: royFVpOwu0k
+  source: https://www.youtube.com/watch?v=royFVpOwu0k
+- title: Die Me Infinity + 4
+  type: lp
+  year: 2001
+  with:
+  - Die Me Infinity
+  cover:
+    url: https://i.ytimg.com/vi/mWVOiFejmFk/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://stickfigurerecordings.bandcamp.com/album/die-me-infinity-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3688598942
+  source: https://stickfigurerecordings.bandcamp.com/album/die-me-infinity-4
+live: []
+members:
+- name: Andrew Burr
+  id: discogs:1598714
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Woven Bones
+    slug: null
+- name: Chris Coello
+  id: discogs:2415439
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Bottom Of The Hudson
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Providence+Union
+- label: Discogs
+  url: https://www.discogs.com/artist/3725507-Providence-Union

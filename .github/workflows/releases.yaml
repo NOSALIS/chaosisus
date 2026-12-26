@@ -1,0 +1,177 @@
+name: Check Bandcamp releases
+
+on:
+  schedule:
+    - cron: '43 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  pull-requests: read
+
+concurrency:
+  group: bandcamp-releases
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      verified: ${{ steps.files.outcome == 'success' && steps.verify.outputs.verified || '' }}
+    steps:
+      - name: Select alternate UTC days
+        id: plan
+        run: |
+          # Counting days since the epoch keeps the interval across month boundaries.
+          if [[ $GITHUB_EVENT_NAME == workflow_dispatch || $(( $(date -u +%s) / 86400 % 2 )) == 1 ]]; then
+            echo "scan=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Next Bandcamp check is scheduled for tomorrow." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.plan.outputs.scan == 'true'
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            data/bands
+            scripts
+            tests
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.plan.outputs.scan == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Test release matching and install Chromium
+        if: steps.plan.outputs.scan == 'true'
+        run: |
+          python -m pip install --only-binary=:all: PyYAML==6.0.3 Pillow==12.2.0 playwright==1.63.0
+          python -m unittest discover -s tests -p test_check_releases.py
+          python -m playwright install --with-deps chromium
+
+      - name: Check the last ten days and resume once after throttling
+        if: steps.plan.outputs.scan == 'true'
+        run: |
+          if ! python scripts/check_releases.py --quiet --out release-watch; then
+            jq -e 'any(.errors[]; contains("HTTP 429"))' release-watch/report.json
+            sleep 90
+            python scripts/check_releases.py --resume --quiet --out release-watch
+          fi
+
+      - name: Load the previous main report and pull request outcomes
+        if: steps.plan.outputs.scan == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/release_history.py release-watch
+
+      - name: Verify artist releases and stage catalogue edits
+        id: verify
+        if: steps.plan.outputs.scan == 'true'
+        run: |
+          status=0
+          python scripts/verify_releases.py release-watch || status=$?
+          jq -e '.verified | type == "array"' release-watch/report.json > /dev/null
+          echo "verified=$(jq -c '.verified' release-watch/report.json)" >> "$GITHUB_OUTPUT"
+          exit "$status"
+
+      - name: Save verified band files
+        id: files
+        if: ${{ !cancelled() && steps.verify.outputs.verified != '' && steps.verify.outputs.verified != '[]' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: verified-bands
+          path: release-watch/*.yaml
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: Summarize candidates and coverage
+        if: ${{ !cancelled() && steps.plan.outputs.scan == 'true' && hashFiles('release-watch/report.json') != '' }}
+        run: |
+          jq -r '
+            (if .history then "**Bandcamp** \(.verified | length) verified, \(.review | length) to review."
+             else "**Bandcamp verification did not complete.**" end),
+            "",
+            (.errors | to_entries[] | "    \(.key): \(.value | gsub("[[:space:]]+"; " ") | .[:200])"),
+            (.review[]? | "    \(.)")
+          ' release-watch/report.json >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save review report including partial results
+        if: ${{ !cancelled() && steps.plan.outputs.scan == 'true' && hashFiles('release-watch/report.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bandcamp-releases
+          path: release-watch/report.json
+          retention-days: 90
+          if-no-files-found: error
+
+  propose:
+    needs: check
+    if: >-
+      ${{ !cancelled() && github.ref == 'refs/heads/main' &&
+      needs.check.outputs.verified != '' && needs.check.outputs.verified != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        release: ${{ fromJSON(needs.check.outputs.verified) }}
+    env:
+      BRANCH: bandcamp/album-${{ matrix.release.album }}
+      SLUG: ${{ matrix.release.slug }}
+      ALBUM: ${{ matrix.release.album }}
+    steps:
+      - name: Skip albums already proposed, including closed PRs
+        id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ $SLUG =~ ^[a-z0-9-]+$ && $ALBUM =~ ^[0-9]+$ ]]
+          count=$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --state all --json number --jq length)
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.existing.outputs.count == '0'
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: steps.existing.outputs.count == '0'
+        with:
+          name: verified-bands
+          path: ${{ runner.temp }}/verified-bands
+
+      - name: Apply the verified band file
+        if: steps.existing.outputs.count == '0'
+        run: |
+          target="data/bands/$SLUG.yaml"
+          git ls-files --error-unmatch -- "$target"
+          cp "$RUNNER_TEMP/verified-bands/$ALBUM.yaml" "$target"
+          git diff --check -- "$target"
+
+      - name: Open a catalogue pull request
+        if: steps.existing.outputs.count == '0'
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          base: main
+          branch: ${{ env.BRANCH }}
+          author: chaos admin <hey@chaosis.us>
+          committer: chaos admin <hey@chaosis.us>
+          add-paths: data/bands/${{ env.SLUG }}.yaml
+          title: Review Bandcamp release for ${{ env.SLUG }}
+          commit-message: Update ${{ env.SLUG }} from Bandcamp album ${{ env.ALBUM }}
+          body: |
+            [Bandcamp release](${{ matrix.release.url }})
+
+            ${{ matrix.release.profile_match && 'The Bandcamp profile matches the catalogue.' || 'Only the artist name matches. Please check that this is the right band.' }}
+
+            The release date matched and the artwork loaded. Audio was available for all ${{ matrix.release.tracks }} tracks.
+            Please check the release type and whether another edition is already listed.
+
+            [Verification report](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})

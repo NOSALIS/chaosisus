@@ -1,0 +1,137 @@
+name: Kodiak
+slug: kodiak
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Austin
+region: Texas
+geo: null
+formed: 1995
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Kodiak were a hardcore and screamo band from Austin, Texas, with Chris Pfeffer on drums. They broke up around 1997.
+description_source:
+  label: Rate Your Music
+  url: https://rateyourmusic.com/artist/kodiak_f1
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/kodiak-94d74a019379ff3a.jpg
+  width: 425
+  height: 362
+  page: https://www.last.fm/music/Kodiak/+images/edc5d759db1a4800aaf8bef456e3d300
+  credit: null
+  license: null
+  reviewed: true
+links: []
+releases:
+- title: 5 songs demo
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/9uExptUYN5U/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=9uExptUYN5U
+    platform: youtube
+    embed:
+      type: youtube
+      video: 9uExptUYN5U
+    tracks:
+    - title: Tugboat
+      start: 0
+    - title: Topic Of Cancer
+      start: 52
+    - title: Antietam
+      start: 277
+    - title: Anicin Awakening
+      start: 322
+    - title: Barrel
+      start: 395
+  source: https://www.youtube.com/watch?v=9uExptUYN5U
+- title: Extra Gothic
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/BBQZNGcO0zdoxVmNBpAatQ0CNuLryz_VOL7RnGYaQoQ/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDg4/MzEtMTY3NzIyMDI0/Ny03ODk1LmpwZWc.jpeg
+    width: 593
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=FY1hiba8YmQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: FY1hiba8YmQ
+    tracks:
+    - title: Anicin Awakening
+      start: 0
+    - title: Arsenic Kid
+      start: 94
+    - title: Antietam
+      start: 150
+    - title: '"Untitled"'
+      start: 178
+    - title: Topic Of Cancer
+      start: 266
+  source: https://www.discogs.com/release/3708831-Kodiak-12-Extra-Gothic
+  with_links: []
+live: []
+members:
+- name: Adam Young
+  id: discogs:4377541
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Chad Holland
+  id: discogs:4377540
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Chris Pfeffer
+  id: discogs:423380
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: James Delarenzie
+  id: discogs:4377542
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Jason Ladewig
+  id: discogs:1708388
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Shane Tison
+  id: discogs:4377543
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: John King
+  id: null
+  status: null
+  roles: []
+  years: null
+  also: []
+- name: Kip Savage
+  id: null
+  status: null
+  roles: []
+  years: null
+  also: []
+connected: []
+sources: []

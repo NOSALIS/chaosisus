@@ -1,0 +1,342 @@
+name: The Death of Anna Karina
+slug: the-death-of-anna-karina
+aka:
+- The Death Of Anna Karina
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Italy
+country_code: IT
+city: Correggio
+region: Emilia-Romagna
+geo:
+  lat: 44.7674
+  lon: 10.7835
+formed: 2002
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Dicotomia (2013)'
+periods: null
+description: The Death of Anna Karina grew out of Inedia, a hardcore band Davide and Alessandro started with friends in 1999. Boris from Heroine Records approached the band after their second show.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Death+of+Anna+Karina/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/4b861b557c05443eb1a38a651d89a005.jpg
+  width: 523
+  height: 450
+  page: https://www.last.fm/music/The+Death+of+Anna+Karina
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1614466-The-Death-Of-Anna-Karina
+releases:
+- title: The Death Of Anna Karina
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/W5IbLuJftggRPuR5t9Avhcdr0hP-WMSu7auQBecgDYU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNzM1/MDAtMTU0NjA0ODEz/OC00MzM1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=hRNtXWOFur4
+    platform: youtube
+    embed:
+      type: youtube
+      video: hRNtXWOFur4
+    tracks:
+    - title: The Infection
+      start: 0
+    - title: L'Age D'Or
+      start: 108
+    - title: You Are My Cannibal
+      start: 279
+    - title: Youthdeadefenestration
+      start: 462
+    - title: '...'
+      start: 700
+    - title: Mission Alphaville
+      start: 759
+    - title: Rebels Of The Neon God
+      start: 882
+    - title: The Sixth Part Of The World
+      start: 1024
+    - title: Anemic Amour
+      start: 1411
+    - title: Ian T. Williams Is My Guitar Hero
+      start: 1668
+  source: https://www.discogs.com/master/310107-The-Death-Of-Anna-Karina-The-Death-Of-Anna-Karina
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - The Flying Worker
+  cover:
+    url: https://i.discogs.com/1-Ek_yMVbiP9hMQRQV5nP6jQVc905oR_3xFUcWYVMFY/rs:fit/g:sm/q:90/h:600/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODg0/NjItMTQzMjYzNzU4/MC02MTM1LmpwZWc.jpeg
+    width: 449
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=wmGilC0RKzo
+    platform: youtube
+    embed:
+      type: youtube
+      video: wmGilC0RKzo
+    tracks:
+    - title: The Death Of Anna Karina - Themes And Variations About The End Of U.S.A
+      start: 0
+    - title: The Death Of Anna Karina - Castration
+      start: 111
+    - title: The FlyingWorker! - Le Goût Du Vrai
+      start: 282
+    - title: The FlyingWorker! - Dawn Of
+      start: 379
+  source: https://www.discogs.com/master/464339-The-Death-Of-Anna-Karina-The-FlyingWorker-The-Death-Of-Anna-Karina-The-FlyingWorker
+  with_links:
+  - name: The Flying Worker
+    slug: the-flying-worker
+- title: New Liberalistic Pleasures
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/0VzE1k6bcw-cMAwZzuvpj3GGx5ydlrRfIuOmqnIjfW0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzc2/NzEtMTU0NjA0ODE4/NC01NDU2LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_mvCt0XJIiEM660cHLiKcaKKGkLM9woinA
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_mvCt0XJIiEM660cHLiKcaKKGkLM9woinA
+    tracks:
+    - title: Me And Wittgenstein Down In The Street By The Schoolyard
+      seconds: 158
+    - title: Decapitationdecapitation
+      seconds: 204
+    - title: The State
+      seconds: 157
+    - title: Every Revolution Is A Throw Of Dice
+      seconds: 139
+    - title: Simon Le Bon Against The Tradition (Revisited)
+      seconds: 144
+    - title: Kickin' A Dead Pig Bag
+      seconds: 131
+    - title: The Cure
+      seconds: 167
+    - title: Castration
+      seconds: 185
+    - title: I Hear The Seduction Of New Liberalistic Pleasures On Your CD
+      seconds: 363
+    - title: Jlg And Anna Karina In A Bar
+      seconds: 185
+    - title: Instrumental
+      seconds: 294
+  source: https://www.discogs.com/master/243905-The-Death-Of-Anna-Karina-New-Liberalistic-Pleasures
+  with_links: []
+- title: Lacrima/Pantera
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/JqYRFKrfJmaO-TkHBHb5WqCzGHJtPFtUIDGlgANMltQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMzUy/NDktMTU0NjA0ODA5/My0yNjQxLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=wuPnMuQ2zvQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: wuPnMuQ2zvQ
+    tracks:
+    - title: Gli errori e di fronte a noi il nulla
+      start: 0
+    - title: Sparate sempre prima di strisciare
+      start: 271
+    - title: Quello che non c'è
+      start: 451
+    - title: Dissoluzione
+      start: 722
+    - title: Inabilmente
+      start: 966
+    - title: Anticipazione della notte
+      start: 1185
+    - title: Un'ultima volta
+      start: 1477
+    - title: Strumentale
+      start: 1776
+    - title: Per scherzo
+      start: 2187
+    - title: Così che non potranno più prenderci
+      start: 2459
+    - title: Vile omicidio
+      start: 2684
+  source: https://www.discogs.com/master/373216-The-Death-Of-Anna-Karina-LacrimaPantera
+  with_links: []
+- title: Dicotomia
+  type: split
+  year: 2013
+  with:
+  - Chambers
+  cover:
+    url: https://i.discogs.com/RzyUVrPCMb4jo3IeIJkweYmcD7Q5i61AmcZfYl9ZsaA/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTg2/MTgtMTM2NjU4Nzkx/NS0yMjE4LmpwZWc.jpeg
+    width: 350
+    height: 350
+  listen:
+    url: https://www.youtube.com/playlist?list=PLX9OU4uRUDNk0uLMYDjt1XWTBI_m3wF4m
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: PLX9OU4uRUDNk0uLMYDjt1XWTBI_m3wF4m
+    tracks:
+    - title: Chambers - La sera leoni, la mattina leoni
+      seconds: 282
+    - title: Chambers - Tutto è bene quel che finisce
+      seconds: 358
+    - title: Chambers - Le facce uguali di due medaglie diverse (feat. Johnny Mox)
+      seconds: 281
+    - title: The Death of Anna Karina - Nero
+      seconds: 206
+    - title: The Death of Anna Karina - Crepuscolare
+      seconds: 213
+    - title: The Death of Anna Karina - Poi niente
+      seconds: 98
+    - title: The Death of Anna Karina - Labile
+      seconds: 313
+  source: https://www.discogs.com/master/816765-Chambers-6-The-Death-Of-Anna-Karina-Dicotomia
+  with_links:
+  - name: Chambers
+    slug: null
+live: []
+members:
+- name: Alessandro Zanotti
+  id: discogs:1737491
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Ornaments
+    slug: null
+  - name: Headsman
+    slug: null
+  - name: Dominance
+    slug: null
+  - name: DIEVEL
+    slug: null
+  - name: Siberian
+    slug: null
+- name: Adriano Pratissoli
+  id: discogs:2349629
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Society Of Jesus
+    slug: null
+  - name: By All Means
+    slug: null
+  - name: No Somos Nada
+    slug: null
+  - name: Lady Tornado
+    slug: null
+  - name: Mourn
+    slug: null
+  - name: Jonestown Kids
+    slug: null
+  - name: Kint
+    slug: null
+- name: Luca Gabrielli
+  id: discogs:3148191
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Amp Rive
+    slug: null
+  - name: Colbach
+    slug: null
+  - name: Dolpo
+    slug: null
+  - name: New Processean Order
+    slug: null
+- name: Andrea Ghiacci
+  id: discogs:3429124
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Mourn
+    slug: null
+  - name: Mindless Collision
+    slug: null
+  - name: Kint
+    slug: null
+- name: Davide Gherardi
+  id: discogs:4828183
+  status: current
+  roles:
+  - guitar
+  - keyboards
+  years: null
+  also:
+  - name: Ornaments
+    slug: null
+  - name: Los Pirates
+    slug: null
+  - name: Folkstone
+    slug: null
+  - name: Collars
+    slug: null
+- name: Rocco Rampino
+  id: discogs:1236936
+  status: former
+  roles:
+  - guitar
+  - keyboards
+  years: null
+  also:
+  - name: La Quiete
+    slug: la-quiete
+  - name: Le Ceneri
+    slug: le-ceneri
+- name: Tommaso Gorla
+  id: discogs:1764225
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Hell Demonio
+    slug: null
+  - name: Afraid!
+    slug: null
+- name: Giulio Bursi
+  id: discogs:4561821
+  status: former
+  roles:
+  - vocals
+  - keyboards
+  - synthesizer
+  years: '2001'
+  also: []
+connected:
+- name: La Quiete
+  slug: la-quiete
+  via:
+  - Rocco Rampino
+- name: Le Ceneri
+  slug: le-ceneri
+  via:
+  - Rocco Rampino
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Death+of+Anna+Karina
+- label: Discogs
+  url: https://www.discogs.com/artist/1614466-The-Death-Of-Anna-Karina

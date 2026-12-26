@@ -1,0 +1,247 @@
+name: Kias Fansuri
+slug: kias-fansuri
+aka:
+- KIAS FANSURI
+- Kias
+- Kias.
+- kias
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Malaysia
+country_code: MY
+city: null
+region: Selangor
+geo: null
+formed: 2003
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Epic screamo band from Malaysia.
+description_source:
+  label: Bandcamp
+  url: https://kias.bandcamp.com
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0b5a00ddb5854b7a876ece3efd068e54.jpg
+  width: 440
+  height: 430
+  page: https://www.last.fm/music/Kias+Fansuri
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://kias.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Only For The Sake Of Aching
+  - Synalgie Records
+  cover:
+    url: https://f4.bcbits.com/img/a4128971193_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://synalgierecords.bandcamp.com/album/only-for-the-sake-of-aching-kias-fansuri-split-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4112203907
+      track: 2908158569
+  source: https://www.discogs.com/release/3389608-Only-For-The-Sake-Of-Aching-Kias-Fansuri-Kias-Fansuri-Only-For-The-Sake-Of-Aching
+  with_links:
+  - name: Only For The Sake Of Aching
+    slug: only-for-the-sake-of-aching
+  - name: Synalgie Records
+    slug: null
+- title: Dua Tahun Pertama
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0679644426_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kias.bandcamp.com/album/dua-tahun-pertama
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4117035546
+      track: 2015017981
+  source: https://dogknightsproductions.bandcamp.com/album/dk173-kias-fansuri-dua-tahun-pertama-lp
+  with_links: []
+- title: Connections Part 2 (A Sixway Split Record)
+  type: split
+  year: 2010
+  with:
+  - Suis La Lune
+  - The Saddest Landscape
+  - Captain, Your Ship Is Sinking
+  - Isaïah
+  - Adorno
+  cover:
+    url: https://coverartarchive.org/release/004e05f1-7f6b-4e5c-ac66-73f0e0c370f6/43619771715-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nICjzig6fkpOAUlwY8E-DYKpXMb7OfnnM
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nICjzig6fkpOAUlwY8E-DYKpXMb7OfnnM
+    tracks:
+    - title: Suis La Lune - In a Deep Hole with Clay and Remorse
+      seconds: 218
+    - title: Suis La Lune - Postlude to 5 Years of Hurting
+      seconds: 261
+    - title: The Saddest Landscape - The Actress and the Funeral
+      seconds: 109
+    - title: The Saddest Landscape - The Temptation That Is You (Forgiveness Version)
+      seconds: 451
+    - title: Captain, Your Ship Is Sinking - Always Giving Parties to Cover the Silence
+      seconds: 380
+    - title: Kias Fansuri - Apa Yangtinggal Hanyalah Kiasan
+      seconds: 78
+    - title: Kias Fansuri - Kabus Ribut Datang Menjemput
+      seconds: 149
+    - title: Kias Fansuri - Satira Politik Dunia
+      seconds: 226
+    - title: Kias Fansuri - Hati Plastik, Nafsu Serakah
+      seconds: 320
+    - title: Isaïah - Qu’ils crèvent enfin …
+      seconds: 199
+    - title: Isaïah - … Et nous laissent décider
+      seconds: 151
+    - title: Adorno - Missing a Warm Light
+      seconds: 154
+    - title: Adorno - Connections
+      seconds: 192
+  source: https://musicbrainz.org/release-group/2cb33d06-de1b-4743-9f82-1325b43fa33d
+  with_links:
+  - name: Suis La Lune
+    slug: suis-la-lune
+  - name: The Saddest Landscape
+    slug: the-saddest-landscape
+  - name: Captain, Your Ship Is Sinking
+    slug: captain-your-ship-is-sinking
+  - name: Isaïah
+    slug: isaiah
+  - name: Adorno
+    slug: null
+- title: Connection Part II
+  type: ep
+  year: 2020
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0469658797_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kias.bandcamp.com/album/connection-part-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3885007288
+      track: 1271365824
+  source: https://kias.bandcamp.com/album/connection-part-ii
+  with_links: []
+- title: Swatantra
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1603116649_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://kias.bandcamp.com/album/swatantra-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3701494031
+      track: 1513152866
+  source: https://kias.bandcamp.com/album/swatantra-2
+  with_links: []
+live: []
+members:
+- name: Akhmar Razak
+  id: discogs:1472481
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Elentári
+    slug: elentari
+- name: Azwari Zainal
+  id: discogs:1472482
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Utarid
+    slug: utarid
+  - name: Quantis
+    slug: quantis
+  - name: Piri Reis
+    slug: piri-reis
+  - name: Second Combat
+    slug: null
+- name: Qadzar Azarane
+  id: discogs:1472483
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Triangle
+    slug: null
+- name: Yusuf Zakaria
+  id: discogs:1472485
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Last Minute
+    slug: null
+  - name: Tools Of The Trade
+    slug: null
+- name: Yuhelmy Yusop
+  id: discogs:1472487
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: cues in braille
+    slug: cues-in-braille
+connected:
+- name: Piri Reis
+  slug: piri-reis
+  via:
+  - Azwari Zainal
+- name: Quantis
+  slug: quantis
+  via:
+  - Azwari Zainal
+- name: Utarid
+  slug: utarid
+  via:
+  - Azwari Zainal
+- name: Elentári
+  slug: elentari
+  via:
+  - Akhmar Razak
+- name: cues in braille
+  slug: cues-in-braille
+  via:
+  - Yuhelmy Yusop
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Kias+Fansuri
+- label: Discogs
+  url: https://www.discogs.com/artist/1358853-Kias-Fansuri
+- label: Bandcamp
+  url: https://kias.bandcamp.com

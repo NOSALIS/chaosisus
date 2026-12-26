@@ -1,0 +1,18 @@
+{{- $manifest := dict
+  "id" site.Home.RelPermalink
+  "name" site.Title
+  "short_name" (site.Params.tabTitle | default site.Title)
+  "description" site.Params.description
+  "start_url" site.Home.RelPermalink
+  "scope" site.Home.RelPermalink
+  "display" "standalone"
+  "background_color" "#121211"
+  "theme_color" "#121211"
+  "icons" (slice
+    (dict "src" ("icon-192.png" | relURL) "sizes" "192x192" "type" "image/png" "purpose" "any")
+    (dict "src" ("icon-512.png" | relURL) "sizes" "512x512" "type" "image/png" "purpose" "any")
+    (dict "src" ("icon-512-maskable.png" | relURL) "sizes" "512x512" "type" "image/png" "purpose" "maskable")
+    (dict "src" ("favicon.svg" | relURL) "sizes" "any" "type" "image/svg+xml" "purpose" "any")
+  )
+-}}
+{{- $manifest | jsonify (dict "indent" "  ") -}}

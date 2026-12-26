@@ -1,0 +1,198 @@
+name: Mr. Willis of Ohio
+slug: mr-willis-of-ohio
+aka:
+- Mr. Willis Of Ohio
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Switzerland
+country_code: CH
+city: null
+region: null
+geo: null
+formed: 2004
+formed_basis: source
+ended: 2008
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2008
+description: Mr. Willis of Ohio was a four-piece screamo band from Switzerland, formed in 2004.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1599125-Mr-Willis-Of-Ohio
+photo:
+  url: https://i.discogs.com/l34412qNpK1DcqWfgSkIYZRmOWHoa3tgph65Z7r1NUE/rs:fit/g:sm/q:90/h:294/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1OTkx/MjUtMTUxNTkzMjM2/OC0zOTkyLmpwZWc.jpeg
+  width: 500
+  height: 294
+  page: https://www.discogs.com/artist/1599125-Mr-Willis-Of-Ohio
+  credit: Discogs
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1599125-Mr-Willis-Of-Ohio
+releases:
+- title: Mr. Willis Of Ohio
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/C_rWqpKgJ1I6ERiKgT9WhA0x44Zlf78U4lkK6SMjfnw/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2Njgy/NTktMTM3MTY1MTMz/OS03NDg2LmpwZWc.jpeg
+    width: 600
+    height: 525
+  listen:
+    url: https://www.youtube.com/watch?v=GRyADMydXD4
+    platform: youtube
+    embed:
+      type: youtube
+      video: GRyADMydXD4
+    tracks:
+    - title: Was Du Willst
+      start: 0
+    - title: Mensch
+      start: 190
+    - title: Sterbende Seele
+      start: 391
+    - title: Interludium
+      start: 583
+    - title: Posttraumatische Bewältigungstrategie
+      start: 681
+    - title: Schatten
+      start: 836
+  source: https://www.discogs.com/release/4668259-Mr-Willis-Of-Ohio-Mr-Willis-Of-Ohio
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - I Not Dance
+  cover:
+    url: https://i.discogs.com/d0g3gSIBG96Y8eaYFRjb9eVFdL81eSIkK5KKTA6Xguc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzEy/MzUyLTE1MjEwOTg1/NTEtMTEwNC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Dg2QQLVHJgQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: Dg2QQLVHJgQ
+    tracks:
+    - title: I Not Dance - Cuffs
+      start: 0
+    - title: I Not Dance - What Happens Next
+      start: 153
+    - title: I Not Dance - Not Dead Yet
+      start: 314
+    - title: Mr. Willis of Ohio - Ein Leben lang
+      start: 495
+    - title: Mr. Willis of Ohio - Worte
+      start: 725
+    - title: Mr. Willis of Ohio - Interludium II
+      start: 946
+    - title: Mr. Willis of Ohio - Ich Lasse Euch Zurück
+      start: 1059
+  source: https://www.discogs.com/release/11712352-Mr-Willis-Of-Ohio-I-Not-Dance-I-Not-Dance-Mr-Willis-Of-Ohio
+  with_links:
+  - name: I Not Dance
+    slug: i-not-dance
+- title: Eure Welt
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/A8ssw2P21RPE52VXlDYkZb83PSQsMCtlKC1KEZJzt4k/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTcz/NDEtMTU5OTY2Mzcz/Mi0zNzkwLmpwZWc.jpeg
+    width: 587
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=Nc9pSBi3xAA
+    platform: youtube
+    embed:
+      type: youtube
+      video: Nc9pSBi3xAA
+    tracks:
+    - title: Eure Welt
+      start: 0
+    - title: Gläserne Menschen
+      start: 165
+    - title: Ein Leben lang
+      start: 340
+    - title: Gehirnwäsche
+      start: 518
+  source: https://www.discogs.com/master/2666123-MRWILLISOFOHIO-Eure-Welt
+  with_links: []
+live: []
+members:
+- name: Marianne Hofstetter
+  id: discogs:1760752
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: FERGUSON
+    slug: ferguson
+  - name: Profax
+    slug: null
+  - name: Sundowner
+    slug: null
+  - name: Farrokh Bulsara
+    slug: farrokh-bulsara
+- name: Andreas Gehringer
+  id: discogs:1760753
+  status: current
+  roles:
+  - guitar
+  years: 2007–2009
+  also:
+  - name: Fall Apart
+    slug: null
+- name: Ivo Münger
+  id: discogs:2222049
+  status: current
+  roles:
+  - drums
+  - electronics
+  years: null
+  also:
+  - name: Eno
+    slug: null
+- name: Ralph Ehrbar
+  id: discogs:4404879
+  status: current
+  roles:
+  - guitar
+  years: 2004–2007
+  also: []
+- name: Stefan Schöne
+  id: discogs:4404880
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Dying In Motion
+    slug: dying-in-motion
+connected:
+- name: Dying In Motion
+  slug: dying-in-motion
+  via:
+  - Stefan Schöne
+- name: FERGUSON
+  slug: ferguson
+  via:
+  - Marianne Hofstetter
+- name: Farrokh Bulsara
+  slug: farrokh-bulsara
+  via:
+  - Marianne Hofstetter
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Mr.+Willis+of+Ohio
+- label: Discogs
+  url: https://www.discogs.com/artist/1599125-Mr-Willis-Of-Ohio

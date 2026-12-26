@@ -1,0 +1,79 @@
+name: Disforia
+slug: disforia
+aka:
+- disforia
+genres:
+- emoviolence
+- screamo
+tags:
+- emo
+country: Brazil
+country_code: BR
+city: São Luís
+region: null
+geo:
+  lat: -2.5297
+  lon: -44.3028
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Ayrton Ahid's solo screamo and emoviolence project from São Luís, Brazil.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Disforia/+wiki
+photo: null
+links:
+- label: bandcamp
+  url: https://disforiaslz.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2025
+  with:
+  - Memorial para uma inexistência
+  cover:
+    url: https://f4.bcbits.com/img/a3966232990_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://memorialparaumainexistencia.bandcamp.com/album/disforia-memorial-para-uma-inexist-ncia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 206603219
+      track: 4267965837
+  source: https://memorialparaumainexistencia.bandcamp.com/album/disforia-memorial-para-uma-inexist-ncia
+  with_links:
+  - name: Memorial para uma inexistência
+    slug: memorial-para-uma-inexistencia
+- title: disforia the demo 2027
+  year: 2026
+  type: ep
+  with: []
+  with_links: []
+  source: https://disforiaslz.bandcamp.com/album/disforia-the-demo-2027
+  cover:
+    url: https://f4.bcbits.com/img/a3911582422_10.jpg
+    width: 1200
+    height: 1070
+  listen:
+    url: https://disforiaslz.bandcamp.com/album/disforia-the-demo-2027
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 754061687
+live: []
+members:
+- name: Ayrton Ahid
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://disforiaslz.bandcamp.com

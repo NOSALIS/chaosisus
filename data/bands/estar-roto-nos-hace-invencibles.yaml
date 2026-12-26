@@ -1,0 +1,64 @@
+name: Estar roto nos hace invencibles
+slug: estar-roto-nos-hace-invencibles
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Peru
+country_code: PE
+city: Lima
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Estar Roto Nos Hace Invencibles is a screamo band from Lima, Peru.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16268821-Estar-Roto-Nos-Hace-Invencibles
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/estar-roto-nos-hace-invencibles-214f444b0dc1539d.jpg
+  width: 640
+  height: 481
+  page: https://www.instagram.com/fiozuki/
+  credit: '@fiozuki'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://ernhi.bandcamp.com
+releases:
+- title: Marzo Split
+  type: split
+  year: 2025
+  with:
+  - Club De Pesca
+  cover:
+    url: https://i.discogs.com/z3ujBWrVLaFO_ibL3MS8TlnwE7K-5acXJxZ74Ggl41s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Mjcx/NjA4LTE3NDk5NTUx/NDYtODMyNi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://bowlingrecords.bandcamp.com/album/marzo-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1455976025
+  source: https://bowlingrecords.bandcamp.com/album/marzo-split
+  with_links:
+  - name: Club De Pesca
+    slug: null
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/estar+roto+nos+hace+invencibles
+- label: Discogs
+  url: https://www.discogs.com/artist/16268821-Estar-Roto-Nos-Hace-Invencibles
+- label: Bandcamp
+  url: https://ernhi.bandcamp.com

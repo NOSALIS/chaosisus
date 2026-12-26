@@ -1,0 +1,103 @@
+name: Fields Lay Fallow
+slug: fields-lay-fallow
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- post-hardcore
+country: United States
+country_code: US
+city: Lancaster City
+region: Pennsylvania
+geo: null
+formed: 1997
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Fields Lay Fallow were an emo-hardcore band from Lancaster, Pennsylvania.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1174800-Fields-Lay-Fallow
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/cd5ec4da308f581650e74f6e5a3a9bbf.jpg
+  width: 599
+  height: 418
+  page: https://www.last.fm/music/Fields+Lay+Fallow
+  credit: Last.fm
+links: []
+releases:
+- title: One Hundred Years Of High Rises...
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/eL4RzxVnTvI/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=eL4RzxVnTvI
+    platform: youtube
+    embed:
+      type: youtube
+      video: eL4RzxVnTvI
+    tracks:
+    - title: Notes On Hate
+      start: 0
+    - title: Lockdown
+      start: 194
+    - title: Notes On Paradigms
+      start: 348
+    - title: Storming
+      start: 584
+    - title: Wood For Fire
+      start: 809
+    - title: Notes On Fronts
+      start: 1009
+  source: https://www.youtube.com/watch?v=eL4RzxVnTvI
+live: []
+members:
+- name: Julie Coy
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Gus Martin
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Encyclopedia of American Traitors
+    slug: encyclopedia-of-american-traitors
+  - name: Spirit Assembly
+    slug: spirit-assembly
+- name: Tim Nichols
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Sam Stansbery
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected:
+- name: Encyclopedia of American Traitors
+  slug: encyclopedia-of-american-traitors
+  via:
+  - Gus Martin
+- name: Spirit Assembly
+  slug: spirit-assembly
+  via:
+  - Gus Martin
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Fields+Lay+Fallow
+- label: Discogs
+  url: https://www.discogs.com/artist/1174800-Fields-Lay-Fallow

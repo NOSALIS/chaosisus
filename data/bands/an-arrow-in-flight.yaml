@@ -1,0 +1,111 @@
+name: An arrow in flight
+slug: an-arrow-in-flight
+aka:
+- An Arrow In Flight
+- An Arrow in Flight
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: San Diego
+region: California
+geo: null
+formed: 2001
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Filling The Sky (2004)'
+periods: null
+description: an arrow in flight formed on June 21, 2001, with Jeremy, Josh and Mike, and played its first show in November. Van trouble forced them to cancel a tour. Matt became too busy, Dan left, and Tara left after him. Josh returned and Con joined. The band played a few more shows before breaking up on June 17, 2005.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/An+Arrow+In+Flight/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/e266c8ded5050e5a20d1ec3bb84bf541.jpg
+  width: 687
+  height: 442
+  page: https://www.last.fm/music/An+Arrow+In+Flight
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3887506-An-Arrow-In-Flight
+- label: bandcamp
+  url: https://anarrowinflight.bandcamp.com
+releases:
+- title: Various Movements And Methods
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/-rSQD_A-IMjuepk3TSKBPpqj7RWgQVizb1UM2ZTKjvA/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MDY3/NjgtMTQ0OTE3NTE5/Ny03NjkzLmpwZWc.jpeg
+    width: 598
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=CefmOQpbPB8
+    platform: youtube
+    embed:
+      type: youtube
+      video: CefmOQpbPB8
+    tracks:
+    - title: Theory and Practice of Seizing Days
+      start: 0
+    - title: An Aero and It's Speed
+      start: 230
+    - title: Humyn Political Constructs
+      start: 524
+    - title: Useless Levers
+      start: 684
+    - title: Potential for a Life Truly Lived
+      start: 948
+    - title: Sleeping Soundly
+      start: 1112
+  source: https://www.discogs.com/release/7806768-An-Arrow-In-Flight-Various-Movements-And-Methods
+  with_links: []
+- title: Filling The Sky
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://i.discogs.com/uOXgBfesQewUfJPtnVo1-i4Wq30ZQB5yYdEtrqGTYzc/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4MjU4/MjktMTQwMzc0NDY0/My03NjY2LmpwZWc.jpeg
+    width: 600
+    height: 539
+  listen:
+    url: https://anarrowinflight.bandcamp.com/album/filling-the-sky
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3604357884
+  source: https://www.discogs.com/release/5825829-An-Arrow-In-Flight-Filling-The-Sky
+  with_links: []
+live: []
+members:
+- name: Josh Flemming
+  id: discogs:3887507
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Brian Hill
+  id: discogs:1251148
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Griz
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/An+Arrow+In+Flight
+- label: Discogs
+  url: https://www.discogs.com/artist/3887506-An-Arrow-In-Flight

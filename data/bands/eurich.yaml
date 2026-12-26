@@ -1,0 +1,146 @@
+name: Eurich
+slug: eurich
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Charleston
+region: South Carolina
+geo:
+  lat: 32.7763
+  lon: -79.9327
+formed: 1994
+formed_basis: source
+ended: 1997
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 1997
+description: Eurich was an Emo / hardcore band from South Carolina circa 1994 - 1996.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Eurich/+wiki
+photo:
+  url: https://i.discogs.com/3VfXTuRs_QsbVS0Iw5hti9SSSTlv4sdi7UXALleHiWQ/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTY4MzQy/My0xNDk1MDMzMDI4/LTM2ODguanBlZw.jpeg
+  width: 599
+  height: 399
+  page: https://www.discogs.com/artist/683423-Eurich
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://eurich.bandcamp.com
+releases:
+- title: Eurich
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://i.discogs.com/RnJC2f4wmCBHbQ1xX-RIgend-uhwW40P_dRMC2tL8r4/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjE3/MTQtMTU5OTQyMjU3/Ni0xNTQzLmpwZWc.jpeg
+    width: 600
+    height: 575
+  listen:
+    url: https://www.youtube.com/watch?v=Y6jrEgjfd3w
+    platform: youtube
+    embed:
+      type: youtube
+      video: Y6jrEgjfd3w
+    tracks:
+    - title: Distant
+      start: 0
+    - title: Paper Cut
+      start: 124
+    - title: New year song
+      start: 262
+    - title: Cow shed
+      start: 327
+    - title: Alien
+      start: 434
+    - title: Eeyore
+      start: 520
+  source: https://www.discogs.com/master/1155903-Eurich-Eurich
+  with_links: []
+- title: The Unified Field Theory
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/cE_zraAKCDqmg_A5m2pmAXsiwke-dQpSdoIK6uHhX_Q/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjAw/NDYtMTQxMTc5Njcy/Ny04NjQ1LmpwZWc.jpeg
+    width: 600
+    height: 588
+  listen:
+    url: https://www.youtube.com/watch?v=1wjA1pfaUd0
+    platform: youtube
+    embed:
+      type: youtube
+      video: 1wjA1pfaUd0
+    tracks:
+    - title: Frantic starship race track dream
+      start: 0
+    - title: Coldhands
+      start: 68
+    - title: Cancer
+      start: 157
+    - title: Sunya
+      start: 242
+    - title: Social Anecdote
+      start: 307
+  source: https://www.discogs.com/master/1747849-Eurich-The-Unified-Field-Theory-EP
+  with_links: []
+- title: Discography (1994-1996)
+  type: comp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1181937693_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://eurich.bandcamp.com/album/discography-1994-1996
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3165552746
+  source: https://eurich.bandcamp.com/album/discography-1994-1996
+  with_links: []
+live: []
+members:
+- name: Cris Piss
+  id: discogs:1462883
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: John Kale
+  id: discogs:1462885
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Brad Martins
+  id: discogs:1462886
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Chris L
+  id: discogs:11902715
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Eurich
+- label: Discogs
+  url: https://www.discogs.com/artist/683423-Eurich
+- label: Bandcamp
+  url: https://eurich.bandcamp.com

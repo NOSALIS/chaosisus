@@ -1,0 +1,69 @@
+name: My First Step Toward Failure
+slug: my-first-step-toward-failure
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: Connecticut
+geo: null
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: My First Step Toward Failure was a Connecticut band also known as MFSTF.
+description_source:
+  label: Bandcamp
+  url: https://mfstf.bandcamp.com/album/postman-highway
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/my-first-step-toward-failure-6d2a882cc1335a1b.jpg
+  width: 640
+  height: 354
+  page: https://www.instagram.com/myfirststeptowardfailure/
+  credit: via @myfirststeptowardfailure
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://mfstf.bandcamp.com
+releases:
+- title: Postman Highway
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1480783007_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mfstf.bandcamp.com/album/postman-highway
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3909434792
+      track: 4010213315
+  source: https://mfstf.bandcamp.com/album/postman-highway
+  with_links: []
+live: []
+members: []
+connected:
+- name: They And The Children
+  slug: they-and-the-children
+  via:
+  - Christopher Perrotti
+  - Ross Menze
+- name: Schematic of a Waking Life
+  slug: schematic-of-a-waking-life
+  via:
+  - Ross Menze
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/My+First+Step+Toward+Failure
+- label: Bandcamp
+  url: https://mfstf.bandcamp.com
+status_note: null

@@ -1,0 +1,140 @@
+name: Knives and Greenwater
+slug: knives-and-greenwater
+aka:
+- Knives And Greenwater
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: null
+region: New York
+geo: null
+formed: 1998
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2002)'
+periods: null
+description: Knives and Greenwater was a screamo and emo band from New York.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Knives+and+Greenwater/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5a2c231d77df43a395680a8c202f754e.png
+  width: 500
+  height: 333
+  page: https://www.last.fm/music/Knives+and+Greenwater
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1434439-Knives-And-Greenwater
+releases:
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Racebannon
+  cover:
+    url: https://i.discogs.com/Evd1MNFMhvIbSgrCUSpvYaxdG4Gv1nbc6VxSWVaZIRA/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDI5/NzEtMTcyODE5MzU4/NS05NTU3LmpwZWc.jpeg
+    width: 600
+    height: 593
+  listen:
+    url: https://www.youtube.com/watch?v=ZjlP9cik4vE
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZjlP9cik4vE
+    tracks:
+    - title: Knives And Greenwater - On Horsell Common
+      start: 0
+    - title: Knives And Greenwater - November 1992
+      start: 268
+    - title: Racebannon - On A Cloud Of Green Smoke
+      start: 473
+    - title: Racebannon - Jeff Seet
+      start: 671
+  source: https://www.discogs.com/master/105538-Knives-And-Greenwater-Racebannon-Knives-And-Greenwater-Racebannon
+  with_links:
+  - name: Racebannon
+    slug: racebannon
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Suicide Note
+  cover:
+    url: https://i.discogs.com/1eSbayPF0pxjtWdQqUTCxRIuUrFqFkTZ-cxqzJvsx1Y/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NzY0/MzUtMTcyODE5MzYy/NS02OTYzLmpwZWc.jpeg
+    width: 600
+    height: 595
+  listen:
+    url: https://www.youtube.com/watch?v=jMyjv3akmuw
+    platform: youtube
+    embed:
+      type: youtube
+      video: jMyjv3akmuw
+    tracks:
+    - title: Knives And Greenwater - The Getting In From The Typhoon
+      start: 0
+    - title: Suicide Note - Rods And Cones
+      start: 288
+    - title: Suicide Note - Doomsday Picnic
+      start: 421
+  source: https://www.discogs.com/master/988674-Knives-And-Greenwater-Suicide-Note-Knives-And-Greenwater-Suicide-Note
+  with_links:
+  - name: Suicide Note
+    slug: null
+live: []
+members:
+- name: Adam Dooling
+  id: discogs:1484694
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Gospel
+    slug: gospel
+  - name: Watership Down
+    slug: null
+  - name: I Am The Resurrection
+    slug: null
+- name: Richard Michaels
+  id: discogs:1544499
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Jarrod Shavelson
+  id: discogs:1544507
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Brett Welch
+  id: discogs:1544510
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Andrew Keym
+  id: discogs:1544506
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Skycamefalling
+    slug: null
+connected:
+- name: Gospel
+  slug: gospel
+  via:
+  - Adam Dooling
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Knives+and+Greenwater
+- label: Discogs
+  url: https://www.discogs.com/artist/1434439-Knives-And-Greenwater

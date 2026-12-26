@@ -1,0 +1,92 @@
+name: Marie Chante
+slug: marie-chante
+aka: []
+genres:
+- screamo
+tags:
+- post-rock
+country: Belarus
+country_code: BY
+city: Minsk
+region: null
+geo:
+  lat: 53.9002
+  lon: 27.5665
+formed: 2008
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Снаружи (2016)'
+periods: null
+description: Marie Chante formed in 2008 as Marie Chante Quelle Elle Telephone. They mixed melodic post-rock and screamo, and used fragmented, playful lyrics.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Marie+Chante/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7908e34c599a482e8a8de5713085b5f3.jpg
+  width: 807
+  height: 538
+  page: https://www.last.fm/music/Marie+Chante
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://mariechante.bandcamp.com
+releases:
+- title: Снаружи
+  type: lp
+  year: 2016
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1997012697_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://mariechante.bandcamp.com/album/--2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3969823979
+      track: 974333773
+  source: https://mariechante.bandcamp.com/album/--2
+  with_links: []
+live:
+- title: MARIE CHANTE. TROYKA FEST 5/9/15 (Электрозавод)
+  url: https://www.youtube.com/watch?v=8RYXXrHA6b4
+  channel: Artem Grebnev
+  kind: full_set
+  year: 2015
+  seconds: 2746
+  views: 1493
+  embed:
+    type: youtube
+    video: 8RYXXrHA6b4
+members:
+- name: Sasha Pushkin
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Zhenya Shim
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Leonid Basharkevich
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Marie+Chante
+- label: Bandcamp
+  url: https://mariechante.bandcamp.com

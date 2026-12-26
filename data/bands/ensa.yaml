@@ -1,0 +1,91 @@
+name: ENSA
+slug: ensa
+aka:
+- Ensa
+genres:
+- screamo
+- emoviolence
+tags:
+- grind
+- crust
+country: Japan
+country_code: JP
+city: null
+region: null
+geo: null
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: アラガウ (2022)'
+periods: null
+description: Ensa mixes screamo, emoviolence and neocrust in Japan.
+description_source:
+  label: Bandcamp
+  url: https://catabasisrecords.bandcamp.com/album/-
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/7d932df26f3db60892d431f811a7e265.jpg
+  width: 1200
+  height: 853
+  page: https://www.last.fm/music/Ensa
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/11580290-Ensa
+releases:
+- title: アラガウ
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2697416558_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://catabasisrecords.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2408472382
+      track: 10917429
+  source: https://catabasisrecords.bandcamp.com/album/-
+  with_links: []
+live: []
+members:
+- name: Yusuke
+  id: discogs:7262548
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Strong
+  id: discogs:11716886
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Ken
+  id: discogs:11716892
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Maa
+  id: discogs:11716895
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Ensa
+- label: Discogs
+  url: https://www.discogs.com/artist/11580290-Ensa

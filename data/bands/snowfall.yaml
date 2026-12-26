@@ -1,0 +1,119 @@
+name: snowfall
+slug: snowfall
+aka:
+- Snowfall
+genres:
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Ventura
+region: California
+geo: null
+formed: 2013
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Split (2026)'
+periods: null
+description: Four-piece emoviolence band from Ventura, California.
+description_source:
+  label: Bandcamp
+  url: https://snowfallev.bandcamp.com
+photo: null
+links:
+- label: bandcamp
+  url: https://snowfallev.bandcamp.com
+releases:
+- title: 3-Song Demo
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0498403311_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://snowfallev.bandcamp.com/album/3-song-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1536607925
+  source: https://snowfallev.bandcamp.com/album/3-song-demo
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Letters of Marque
+  - A Home Beneath
+  - Sue
+  cover:
+    url: https://f4.bcbits.com/img/a0917131128_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://diskusa.bandcamp.com/album/four-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4056248910
+  source: https://musicbrainz.org/release-group/cd98880e-770b-4156-badc-a0f8c9399a3c
+  with_links:
+  - name: Letters of Marque
+    slug: letters-of-marque
+  - name: A Home Beneath
+    slug: null
+  - name: Sue
+    slug: null
+live: []
+members:
+- name: Anya Sweeney
+  id: discogs:18301404
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Colby Holbrook
+  id: discogs:18301407
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Briana Sweeney
+  id: discogs:18301410
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Matt L'oranger
+  id: discogs:18301941
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Peter Rouvalis
+  id: discogs:18306045
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Logan
+  id: discogs:18326463
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/024f00e7-13c2-4264-a9e3-df234ffd7399
+- label: Discogs
+  url: https://www.discogs.com/artist/18301443-snowfall-11
+- label: Bandcamp
+  url: https://snowfallev.bandcamp.com

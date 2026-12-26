@@ -1,0 +1,125 @@
+name: The Short Blooming
+slug: the-short-blooming
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Essen
+region: null
+geo:
+  lat: 51.4566
+  lon: 7.0123
+formed: 2006
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2007
+description: The Short Blooming was a screamo band from Essen, Germany, active from 2006 to 2007. They worked with Yehonala Tapes.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Short+Blooming/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/c71a9559fff24d7c932556daa7616dc0.jpg
+  width: 399
+  height: 600
+  page: https://www.last.fm/music/The+Short+Blooming
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2319748-The-Short-Blooming
+releases:
+- title: Zu Wahr Um Schön Zu Sein
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/Rpwv-CPg68J4VKD172-tmGo4DqHzl10r7CUFg6XKFTU/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NTAy/MDItMTY0Nzk4MDI2/Ny04MTYzLmpwZWc.jpeg
+    width: 600
+    height: 528
+  listen:
+    url: https://www.youtube.com/watch?v=UI6v9ZtqBt4
+    platform: youtube
+    embed:
+      type: youtube
+      video: UI6v9ZtqBt4
+    tracks:
+    - title: Abendkasse
+      start: 0
+    - title: Gefangen
+      start: 144
+    - title: Kostenfrage
+      start: 184
+    - title: Next One, please!
+      start: 412
+    - title: Repetition kills peculiarity
+      start: 563
+    - title: The short blooming
+      start: 719
+    - title: Von Fingerabdrücken, Schneeflocken und so
+      start: 803
+    - title: Wishful Thinking
+      start: 971
+  source: https://www.discogs.com/release/4950202-The-Short-Blooming-Zu-Wahr-Um-Schön-Zu-Sein
+  with_links: []
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Zarathustra Has Been Killed In The 70ies
+  - Spectres
+  - Vlado Petrik
+  cover:
+    url: https://i.discogs.com/0wDpi1RMGJtk_7B1VrRqNWKDLTJv-MNbnJhdFacIIs8/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MjEy/OTktMTY5ODkwNjYz/MS04NjgxLmpwZWc.jpeg
+    width: 600
+    height: 589
+  listen:
+    url: https://www.youtube.com/watch?v=BvSS_RJ5N_c
+    platform: youtube
+    embed:
+      type: youtube
+      video: BvSS_RJ5N_c
+    tracks:
+    - title: The Short Blooming - Von Fingerabdrücken, Schneeflocken Und So...
+      start: 0
+    - title: The Short Blooming - Wishful Thinking
+      start: 167
+    - title: Zarathustra Has Been Killed in the 70's - Seiya Vs. Cassius
+      start: 325
+    - title: Zarathustra Has Been Killed in the 70's - Sonrisas Robadas Por Espectros Danzantes
+      start: 442
+    - title: Spectres - Quick Drop And A Sudden Stop
+      start: 544
+    - title: Vlado Petrik - Intro
+      start: 675
+    - title: Vlado Petrik - Simulacro Al Descontento
+      start: 795
+    - title: Vlado Petrik - Trinidad
+      start: 954
+  source: https://www.discogs.com/release/3521299-The-Short-Blooming-Zarathustra-Has-Been-Killed-In-The-70s-Spectres-3-Vlado-Petrik-A-Four-Way-Split
+  with_links:
+  - name: Zarathustra Has Been Killed In The 70ies
+    slug: null
+  - name: Spectres
+    slug: null
+  - name: Vlado Petrik
+    slug: null
+live: []
+members:
+- name: Gianna
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Short+Blooming
+- label: Discogs
+  url: https://www.discogs.com/artist/2319748-The-Short-Blooming

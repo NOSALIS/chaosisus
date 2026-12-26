@@ -1,0 +1,91 @@
+name: Hourglass
+slug: hourglass
+aka: []
+genres:
+- emo
+tags: []
+country: United States
+country_code: US
+city: Buffalo
+region: New York
+geo:
+  lat: 42.8865
+  lon: -78.8784
+formed: 1995
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1995
+  - 1998
+- - 2021
+  - null
+description: Chaotic hardcore band from Buffalo, New York. They played their final show of the original run in 1998 and regrouped in 2021.
+description_source:
+  label: No Echo
+  url: https://www.noecho.net/features/hourglass-90s-buffalo-hardcore-band
+photo:
+  url: https://blogger.googleusercontent.com/img/a/AVvXsEgM6QzBYdFKoDhJPxAQi7x8Xxw_gP1J2id7PQFj3qQfJFlbd-bO-5GD-SlHgoUgooieNQFYE68G_8i-wbe8SybwbdB0MeyfeJIjnplOasgyTq_6BOo6Fxh8yjQxBwlVsZpCmAK3X9v44vBS2URNr4znvpc9gv21oH00vTKIUNZVzJT1Q7njtzP77Lro
+  width: 600
+  height: 394
+  page: https://canadianwastelandarchives.blogspot.com/2023/06/hourglass-discography-1995-1997.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
+releases:
+- title: Discography
+  type: comp
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2719537783_0.jpg
+    width: 1400
+    height: 1403
+  listen:
+    url: https://immigrantsunrecords.bandcamp.com/album/discography
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1637895849
+  source: https://immigrantsunrecords.bandcamp.com/album/discography
+live: []
+members:
+- name: Michael Zebrowski
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Joe Orlando
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Gerald Thomas
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Matt Roberts
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Paul Bell
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources: []
+status_note: null

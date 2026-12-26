@@ -1,0 +1,145 @@
+name: Cowboys Are Indians
+slug: cowboys-are-indians
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Hooksett
+region: New Hampshire
+geo:
+  lat: 43.0968
+  lon: -71.4651
+formed: 2006
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2012
+description: Cowboys Are Indians were a screamo band from Hooksett, New Hampshire.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Cowboys+Are+Indians/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/61e56aba05964bde9555d07ae25d7844.jpg
+  width: 535
+  height: 323
+  page: https://www.last.fm/music/Cowboys+Are+Indians
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2754361-Cowboys-Are-Indians
+releases:
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Giant Fucking Mirror
+  cover:
+    url: https://f4.bcbits.com/img/a2254964533_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cowboysareindiansnh.bandcamp.com/album/live-split-with-giant-fucking-mirror
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3208614202
+  source: https://www.discogs.com/release/7702287-Cowboys-Are-Indians-Giant-Fucking-Mirror-A-Split-Cassette
+  with_links:
+  - name: Giant Fucking Mirror
+    slug: null
+- title: Split
+  type: split
+  year: 2008
+  with:
+  - Cassettes On Fire
+  cover:
+    url: https://i.discogs.com/nAPMU7QsIM_p69Xt4NVJRqLcRryxJoGOOGOWm3mk2P8/rs:fit/g:sm/q:90/h:491/w:494/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3MDIy/MzUtMTQ0NzAzMTIw/MS05ODc3LmpwZWc.jpeg
+    width: 494
+    height: 491
+  listen:
+    url: https://www.youtube.com/watch?v=gXvItznyncY
+    platform: youtube
+    embed:
+      type: youtube
+      video: gXvItznyncY
+    tracks:
+    - title: Cowboys Are Indians - There Is No Safe Way To Fly
+      start: 0
+    - title: Cowboys Are Indians - Robots
+      start: 129
+    - title: Cowboys Are Indians - To Have...Oh, And Hold On
+      start: 253
+    - title: Cowboys Are Indians - Hey, Man
+      start: 398
+    - title: Cowboys Are Indians - Hiatus (Countdown)
+      start: 568
+    - title: Cowboys Are Indians - Hiatus (Countdown) No Fade!
+      start: 884
+    - title: Cassettes On Fire - Barney
+      start: 1381
+    - title: Cassettes On Fire - Hazel
+      start: 1506
+    - title: Cassettes On Fire - This Is Self Evaluating
+      start: 1781
+    - title: Cassettes On Fire - I Wanted To Be An Astronaut
+      start: 1923
+  source: https://www.discogs.com/release/7702235-Cowboys-Are-Indians-Cassettes-On-Fire-Cowboys-Are-Indians-Cassettes-On-Fire
+  with_links:
+  - name: Cassettes On Fire
+    slug: cassettes-on-fire
+- title: constantly f*ck
+  type: lp
+  year: 2011
+  with: []
+  cover:
+    url: https://i.discogs.com/V61jiknXNZMWmaqauQa9wOzfEQqIHHlHy8_A5jpwO2E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDgw/OTgtMTUxNDExODY5/MC0yNjcwLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://cowboysareindiansnh.bandcamp.com/album/constantly-fucked
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1847261241
+  source: https://www.youtube.com/watch?v=fF275ynrSQc
+  with_links: []
+live:
+- title: Cowboys Are Indians - 06/12/2011 - Wacky Kastle - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=c4YO-bndNvw
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2011
+  seconds: 1418
+  views: 217
+  embed:
+    type: youtube
+    video: c4YO-bndNvw
+members:
+- name: Adam Gerhold
+  id: discogs:11367815
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Tim Bemis
+  id: discogs:11368049
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Cowboys+Are+Indians
+- label: Discogs
+  url: https://www.discogs.com/artist/2754361-Cowboys-Are-Indians

@@ -1,0 +1,130 @@
+name: The Brass
+slug: the-brass
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Brooklyn
+region: New York
+geo:
+  lat: 40.6501
+  lon: -73.9496
+formed: 2022
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Four Songs (2022)'
+periods: null
+description: Punk/Screamo band from Brooklyn NY featuring members of On the Might of Princes, Latterman, Splurge, Air Raid Barcelona & more.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/The+Brass/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0030181390_10.jpg
+  width: 600
+  height: 399
+  page: https://thebrass.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://thebrass.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2009
+  with:
+  - Her Breath on Glass
+  cover:
+    url: https://i.discogs.com/7E8mIliY_x3eB-vS8mOUszOC_Y-jG6bThiWp6rhFzhk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NTM2/NDktMTU5OTQzMzc2/My0zNzIwLmpwZWc.jpeg
+    width: 597
+    height: 600
+  listen:
+    url: https://archive.org/details/chaosis-her-breath-on-glass-the-brass-split-2009
+    platform: archive
+    embed:
+      type: archive
+      item: chaosis-her-breath-on-glass-the-brass-split-2009
+      files:
+      - 01 - The Brass - Triggers.mp3
+      - 02 - The Brass - Sleep, City, Sleep.mp3
+      - 03 - Her Breath On Glass - Memories Of A Life On Fire (Fallen Ash Version).mp3
+    tracks:
+    - title: The Brass - Triggers
+      seconds: 179.015
+      side: The Brass
+    - title: The Brass - Sleep, City, Sleep
+      seconds: 157.431
+      side: The Brass
+    - title: Her Breath On Glass - Memories Of A Life On Fire (Fallen Ash Version)
+      seconds: 182.579
+      side: Her Breath On Glass
+    source: editor
+  source: https://www.discogs.com/release/3653649-Her-Breath-On-Glass-The-Brass-Her-Breath-On-Glass-The-Brass
+  with_links:
+  - name: Her Breath on Glass
+    slug: her-breath-on-glass
+- title: Four Songs
+  type: ep
+  year: 2022
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3853492260_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://thebrass.bandcamp.com/album/four-songs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1581764774
+      track: 2244518153
+  source: https://thebrass.bandcamp.com/album/four-songs
+  with_links: []
+live: []
+members:
+- name: Jason Rosenthal
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also:
+  - name: The Saddest Landscape
+    slug: the-saddest-landscape
+- name: Jon Ellis
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Mike Campbell
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Stella May Vlad
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: The Saddest Landscape
+  slug: the-saddest-landscape
+  via:
+  - Jason Rosenthal
+sources:
+- label: Bandcamp
+  url: https://thebrass.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/1625190-The-Brass

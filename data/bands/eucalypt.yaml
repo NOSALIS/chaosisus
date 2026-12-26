@@ -1,0 +1,302 @@
+name: Eucalypt
+slug: eucalypt
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Sydney
+region: null
+geo:
+  lat: -33.8678
+  lon: 151.2073
+formed: 2006
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Leave Nothing But Footprints, Take Nothing But Photographs - Chapter II (2012)'
+periods: null
+description: Eucalypt was a screamo band from Sydney and Newcastle, New South Wales, formed in 2006. The band's guitarists played without distortion.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Eucalypt/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0000938108_10.jpg
+  width: 956
+  height: 618
+  page: https://eucalypt.bandcamp.com
+  credit: Bandcamp
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://eucalypt.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Needletail
+  cover:
+    url: https://i.discogs.com/-MQoksKqoMtQTmWOtcXkz8pSfAiJ036METSu5ns0n-U/rs:fit/g:sm/q:90/h:336/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTUx/MjctMTMxMjAxOTAx/NC5qcGVn.jpeg
+    width: 336
+    height: 336
+  listen:
+    url: https://www.youtube.com/watch?v=HY1tzpjBZhI
+    platform: youtube
+    embed:
+      type: youtube
+      video: HY1tzpjBZhI
+    tracks:
+    - start: 0
+      title: Eucalypt - The Aftermath (Spanish Song)
+    - start: 82
+      title: Eucalypt - Last Things Last
+    - start: 182
+      title: Eucalypt - Kepéla
+    - start: 284
+      title: Needletail - Made of Poison
+    - start: 457
+      title: Needletail - If She Starts Going All 'Oprah Winfrey' On Me, I'll Just Leave
+    - start: 648
+      title: Needletail - Dance Tonight! Dance Dance Revolution Tomorrow!
+  source: https://www.discogs.com/master/3474268-Eucalypt-Needletail-Eucalypt-Needletail
+  with_links:
+  - name: Needletail
+    slug: null
+- title: Split
+  type: split
+  year: 2007
+  with:
+  - Sophora
+  cover:
+    url: https://i.discogs.com/Br3e0yfxZVgENPdRZ6wMVqQl7NOsvHJ_81sBPfsZ7Q8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTA2/MTQtMTcxNDMwNDI4/Ny01NTU5LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=6VrMG9h1ArI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6VrMG9h1ArI
+    tracks:
+    - title: Eucalypt - The aftermath
+      start: 0
+    - title: Eucalypt - Last things last
+      start: 83
+    - title: Eucalypt - Kapela
+      start: 177
+    - title: Sophora - These cities
+      start: 277
+    - title: Sophora - Untitled
+      start: 383
+  source: https://www.discogs.com/master/837937-Eucalypt-Sophora-Eucalypt-Sophora
+  with_links:
+  - name: Sophora
+    slug: null
+- title: Connections
+  type: split
+  year: 2008
+  with:
+  - arse moreira
+  - Amalthea
+  - Orbit Cinta Benjamin
+  - Dodewaard
+  - Hiro
+  cover:
+    url: https://i.ytimg.com/vi/WJyFaC6wCSA/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=WJyFaC6wCSA
+    platform: youtube
+    embed:
+      type: youtube
+      video: WJyFaC6wCSA
+    tracks:
+    - title: Arse Moreira - Intro
+      start: 0
+      side: A
+    - title: Arse Moreira - How Many Times Do You Have To Die To Forget
+      start: 215
+      side: A
+    - title: Arse Moreira - Tela Blanca
+      start: 268
+      side: A
+    - title: Eucalypt - A Spotlight
+      start: 340
+      side: A
+    - title: Eucalypt - The Six
+      start: 474
+      side: A
+    - title: Amalthea - The Clank Of Chains Scared Him
+      start: 608
+      side: A
+    - title: Amalthea - Reciting Poetry With A Mouth Full
+      start: 780
+      side: A
+    - title: Orbit Cinta Benjamin - Choke Strangle Cake
+      start: 1035
+      side: B
+    - title: Orbit Cinta Benjamin - Fuck Tomorrow
+      start: 1183
+      side: B
+    - title: Dodewaard - Here All Is Killing And Eating
+      start: 1305
+      side: B
+    - title: Dodewaard - Haunted By A Cyberpunk From The Past
+      start: 1608
+      side: B
+    - title: Hiro - Nous Marchons Encore
+      start: 1758
+      side: B
+  source: https://www.youtube.com/watch?v=WJyFaC6wCSA
+  with_links:
+  - name: arse moreira
+    slug: arse-moreira
+  - name: Amalthea
+    slug: null
+  - name: Orbit Cinta Benjamin
+    slug: orbit-cinta-benjamin
+  - name: Dodewaard
+    slug: dodewaard
+  - name: Hiro
+    slug: null
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Majorca
+  cover:
+    url: https://i.discogs.com/CumNiokyHuFUcR0eT6C7gWJ3oSqH1xvdBOMVFR8ramY/rs:fit/g:sm/q:90/h:600/w:569/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQ3/NTItMTYzODEwNzEx/NS0zMzEwLmpwZWc.jpeg
+    width: 569
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=s-ixyUU2ef4
+    platform: youtube
+    embed:
+      type: youtube
+      video: s-ixyUU2ef4
+    tracks:
+    - title: Eucalypt - Circles
+      start: 0
+      side: A
+    - title: Eucalypt - Instrumental
+      start: 306
+      side: A
+    - title: Majorca - Fallen Structures
+      start: 456
+      side: B
+    - title: Majorca - This Was Never Supposed To Be A Stepping Stone
+      start: 495
+      side: B
+    - title: Majorca - Extinguish Our Voices
+      start: 584
+      side: B
+    - title: Majorca - We're Losing More Than Just Time
+      start: 712
+      side: B
+    - title: Majorca - New Tools For Old Escapes
+      start: 851
+      side: B
+  source: https://www.discogs.com/release/3244752-Eucalypt-Majorca-3-Eucalypt-Majorca
+  with_links:
+  - name: Majorca
+    slug: null
+- title: Leave Nothing But Footprints, Take Nothing But Photographs - Chapter II
+  type: split
+  year: 2012
+  with:
+  - The Rabbit Theory
+  - Kids Return
+  - Duct Hearts
+  cover:
+    url: https://i.discogs.com/Z0r-aIZgvqxYObLGGCoNzV0jqmj8hO1-6IVKbPNnZMk/rs:fit/g:sm/q:90/h:392/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjYy/NDQtMTMzNTUzNzk5/NS5qcGVn.jpeg
+    width: 400
+    height: 392
+  listen:
+    url: https://timeasacolor.bandcamp.com/album/time-17-leave-nothing-but-footprints-take-nothing-but-photographs-chapter-ii-7
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 40307917
+  source: https://www.discogs.com/master/612270-The-Rabbit-Theory-Kids-Return-2-Duct-Hearts-Eucalypt-Leave-Nothing-But-Footprints-Take-Nothing-But-P
+  with_links:
+  - name: The Rabbit Theory
+    slug: null
+  - name: Kids Return
+    slug: null
+  - name: Duct Hearts
+    slug: null
+live:
+- title: Eucalypt - Super8 Diaries Launch (full set - 22mins)
+  url: https://www.youtube.com/watch?v=PqCk2kNbO8Q
+  channel: Matt Richards
+  kind: full_set
+  year: 2008
+  seconds: 1284
+  views: 2107
+  embed:
+    type: youtube
+    video: PqCk2kNbO8Q
+members:
+- name: Kerry Robinson
+  id: discogs:1972599
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Tailings
+    slug: null
+- name: Lawrence Hall
+  id: discogs:3215219
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Royal Headache
+    slug: null
+  - name: Bene Gesserit
+    slug: null
+  - name: Mariposa
+    slug: null
+  - name: Royal Sitars
+    slug: null
+- name: Dennis Santiago
+  id: discogs:3231003
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Absolute Boys
+    slug: null
+  - name: Circular Keys
+    slug: null
+- name: Alex Szorkovszky
+  id: discogs:6727949
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also:
+  - name: Tangle
+    slug: null
+  - name: Hee Haw
+    slug: null
+  - name: Do Not Resuscitate
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1420240-Eucalypt
+- label: Bandcamp
+  url: https://eucalypt.bandcamp.com

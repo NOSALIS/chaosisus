@@ -1,0 +1,57 @@
+name: Don't let this be your Deathwish
+slug: don-t-let-this-be-your-deathwish
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Rosenheim
+region: null
+geo: null
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Alien Love Songs (DEMO) (2025)'
+periods: null
+description: Don't Let This Be Your Deathwish is a band from Rosenheim, Germany, that pairs dissonant guitars with screamed vocals.
+description_source:
+  label: Bandcamp
+  url: https://dontletthisbeyourdeathwish.bandcamp.com
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/don-t-let-this-be-your-deathwish-f390c23bb2bef802.jpg
+  width: 640
+  height: 480
+  page: https://www.instagram.com/md_video_productions/
+  credit: '@md_video_productions'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://dontletthisbeyourdeathwish.bandcamp.com
+releases:
+- title: Alien Love Songs (DEMO)
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2182083028_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dontletthisbeyourdeathwish.bandcamp.com/album/alien-love-songs-demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4064552867
+  source: https://dontletthisbeyourdeathwish.bandcamp.com/album/alien-love-songs-demo
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Don't+Let+This+Be+Your+Deathwish
+- label: Bandcamp
+  url: https://dontletthisbeyourdeathwish.bandcamp.com

@@ -1,0 +1,95 @@
+name: Echo, Echo, Landscape!
+slug: echo-echo-landscape
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- chaotic
+country: Sweden
+country_code: SE
+city: Karlstad
+region: null
+geo: null
+formed: 2007
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: Echo, Echo, Landscape! began as Jon's screamo side project in Karlstad, Sweden, in 2007. It became a full band in 2009. Jonas Åsman joined on bass in late 2008, and Alexander joined on drums in 2009. Both left that March.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Echo%2C+Echo%2C+Landscape%21/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/5afbfecbd5364ae9884288718591f9ea.jpg
+  width: 3456
+  height: 2304
+  page: https://www.last.fm/music/Echo%2C+Echo%2C+Landscape%21
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://echolandscape.bandcamp.com
+releases:
+- title: Den Dagen, Den Sorgen
+  type: ep
+  year: 2012
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0483129244_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://echolandscape.bandcamp.com/album/den-dagen-den-sorgen
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2700840400
+  source: https://echolandscape.bandcamp.com/album/den-dagen-den-sorgen
+live: []
+members:
+- name: Kim
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jon Danielsson
+  id: null
+  status: current
+  roles:
+  - vocals
+  - drums
+  years: null
+  also:
+  - name: ØØØ
+    slug: ooo
+- name: Marcus
+  id: null
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Oskar Andersson
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected:
+- name: ØØØ
+  slug: ooo
+  via:
+  - Jon Danielsson
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Echo%2C+Echo%2C+Landscape%21
+- label: Bandcamp
+  url: https://echolandscape.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/2326666-Echo-Echo-Landscape!

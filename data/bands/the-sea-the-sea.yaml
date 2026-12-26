@@ -1,0 +1,170 @@
+name: The Sea, The Sea
+slug: the-sea-the-sea
+aka:
+- The Sea The Sea
+- The sea,the sea
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: Ann Arbor
+region: Michigan
+geo: null
+formed: 2002
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2002
+  - 2004
+- - 2026
+  - null
+description: Screamo and emo-hardcore band from Ann Arbor and Ypsilanti, Michigan. After an initial run from 2002 to 2004, they reunited for shows and released new music in 2026.
+description_source:
+  label: The Sea, The Sea
+  url: https://theseatheseaemo.bigcartel.com/product/reunion-tour-2026-poster
+photo:
+  url: https://i.discogs.com/5HBLKUxXf-30JM8LN3DIV2AhRNLoYlqUK8Fu_12t5jw/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE5Mjg1/NjktMTcwNjc5MzI0/Mi02NzE5LmpwZWc.jpeg
+  width: 599
+  height: 525
+  page: https://www.discogs.com/artist/1928569-The-Sea-The-Sea
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1928569-The-Sea-The-Sea
+releases:
+- title: 4 unreleased songs
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/vPVCN_675gw/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=vPVCN_675gw
+    platform: youtube
+    embed:
+      type: youtube
+      video: vPVCN_675gw
+    tracks:
+    - title: Dream Out Loud
+      start: 0
+    - title: I Wasn't What
+      start: 255
+    - title: Poppy
+      start: 366
+    - title: Scars
+      start: 635
+  source: https://www.youtube.com/watch?v=vPVCN_675gw
+- title: demo
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/8xbN4KHUULI/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=8xbN4KHUULI
+    platform: youtube
+    embed:
+      type: youtube
+      video: 8xbN4KHUULI
+    tracks:
+    - title: Scars
+      start: 0
+    - title: Creeping Crawling Towards
+      start: 222
+    - title: Walk Alone
+      start: 456
+  source: https://www.youtube.com/watch?v=8xbN4KHUULI
+- title: The Sea, The Sea
+  type: ep
+  year: 2004
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/6SZzLNya-8Y/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=6SZzLNya-8Y
+    platform: youtube
+    embed:
+      type: youtube
+      video: 6SZzLNya-8Y
+    tracks:
+    - title: Pull My Teeth
+      start: 0
+    - title: Paperboy
+      start: 314
+    - title: Tempting the Archer
+      start: 536
+  source: https://www.youtube.com/watch?v=6SZzLNya-8Y
+live: []
+members:
+- name: Niki McUmber
+  id: discogs:2312278
+  status: current
+  roles:
+  - vocals
+  - saxophone
+  - synthesizer
+  years: null
+  also:
+  - name: The State Lottery
+    slug: null
+- name: Jeremy Gourneau
+  id: discogs:6945066
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: King Slender
+    slug: king-slender
+- name: Troy Lipan
+  id: discogs:7943626
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Adam Buchanan
+  id: discogs:7943627
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Pete Dykema
+  id: discogs:7943628
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tom Jenkins
+  id: discogs:7943629
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Bev. Clone
+    slug: bev-clone
+connected:
+- name: bev.clone
+  slug: bev-clone
+  via:
+  - Tom Jenkins
+- name: King Slender
+  slug: king-slender
+  via:
+  - Jeremy Gourneau
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1928569-The-Sea-The-Sea

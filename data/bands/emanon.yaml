@@ -1,0 +1,122 @@
+name: Emanon
+slug: emanon
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Latvia
+country_code: LV
+city: Saldus
+region: Saldus Municipality
+geo:
+  lat: 56.6636
+  lon: 22.4881
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Behind The Walls Of Melody (2006)'
+periods: null
+description: Emanon, an emo and screamo band from Latvia.
+description_source: null
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d182c635be884e011710831ad3af69d2.jpg
+  width: 706
+  height: 472
+  page: https://www.last.fm/music/Emanon/+images/d182c635be884e011710831ad3af69d2
+  credit: Last.fm user TTT79
+  license: null
+  reviewed: true
+links: []
+releases:
+- title: Behind The Walls Of Melody
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/snkgfTMzpls/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=snkgfTMzpls
+    platform: youtube
+    embed:
+      type: youtube
+      video: snkgfTMzpls
+    tracks:
+    - title: Intro
+      start: 0
+    - title: Pienem Tagadni Par Nakotni / Zaude Iluziju Par Nakotni
+      start: 16
+    - title: Special One
+      start: 164
+    - title: Dare To Forgive
+      start: 310
+    - title: Silence Never Lies
+      start: 440
+    - title: Light Is Just An Illusion
+      start: 575
+    - title: The Challenge
+      start: 757
+    - title: Mess Of Recognition
+      start: 900
+    - title: Viltus Naids
+      start: 1044
+    - title: Vain Promise
+      start: 1209
+    - title: Undone
+      start: 1541
+  source: https://musicbrainz.org/release-group/bf7f75e3-b35d-4002-8ed4-086bd8ce8857
+  with_links: []
+live: []
+members:
+- name: Mareks Jēkabsons
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Anete Burve
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Mikus Alksnis
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mārcis
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Krists
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Klāvs Zariņš
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/d72518ad-af8e-45d9-8615-a27b7170eb88

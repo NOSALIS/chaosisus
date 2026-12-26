@@ -1,0 +1,238 @@
+name: Celeste
+slug: celeste
+aka:
+- Céleste
+genres:
+- screamo
+tags:
+- sludge
+- blackened
+country: France
+country_code: FR
+city: Lyon
+region: null
+geo:
+  lat: 45.7491
+  lon: 4.8479
+formed: 2005
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: French band from Lyon formed in 2005, combining black metal, sludge metal and post-hardcore.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Celeste_(band)
+photo:
+  url: https://i.discogs.com/xiMGEpP_hm17Ros2Bj0kUYsB6WaIwE1oYb5sTsos9Iw/rs:fit/g:sm/q:90/h:600/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg3MTg0/NS0xNjg5MzY1Mjk1/LTQ2MzIucG5n.jpeg
+  width: 480
+  height: 599
+  page: https://www.discogs.com/artist/871845-Celeste-4
+  credit: Discogs
+links: []
+releases:
+- title: Pessimiste(s)
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/EvNzbyzWfwpa5agBuKMJpfMniwIfgQZckNHRfX-BX_8/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTg1/NjYtMTcyMzY1Nzkz/OS04NTI3LmpwZWc.jpeg
+    width: 600
+    height: 591
+  listen:
+    url: https://www.youtube.com/watch?v=FYZk75ZubA4
+    platform: youtube
+    embed:
+      type: youtube
+      video: FYZk75ZubA4
+    tracks:
+    - title: Afin De Tromper L'Ennui
+      start: 0
+    - title: Diluons Nos Souvenirs D'Enfance
+      start: 113
+    - title: D'Abysse En Abysse
+      start: 391
+    - title: De Notre Aversion À Notre Perversion
+      start: 610
+    - title: Car Quoi Qu'Il Advienne, Tout Est À Chier
+      start: 913
+  source: https://www.discogs.com/master/329998-Celeste-4-Pessimistes
+  with_links: []
+- title: Nihiliste(s)
+  type: lp
+  year: 2008
+  with: []
+  cover:
+    url: https://i.discogs.com/6BIv4Coy0wwNDnuVZFwMnLcQbQQc2kpl3_lH9UG575I/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzAx/NzEtMTI5NTEwNzU5/NC5qcGVn.jpeg
+    width: 400
+    height: 400
+  listen:
+    url: https://www.youtube.com/watch?v=iU_ZCtrkEJw
+    platform: youtube
+    embed:
+      type: youtube
+      video: iU_ZCtrkEJw
+    tracks:
+    - title: On Pendra Les Femmes Et Les Enfants En Premier
+      start: 0
+    - title: Au Feu Le Savoir
+      start: 181
+    - title: Mais Va Vendre Ton Dédain
+      start: 466
+    - title: Abandonner Tout Espoir à Vingt Ans
+      start: 695
+    - title: Pour Maintenir Encore Une Fois La Distance
+      start: 865
+    - title: A Jamais Dénudée
+      start: 1352
+    - title: Tu Regardes Trop Fort, Tu Penses Trop Fort, Tu Parles Trop Fort
+      start: 1526
+    - title: Mais Encore Faut-il Pouvoir Renier Tout Un Programme
+      start: 1888
+    - title: De Sévices En Amitiés
+      start: 2121
+    - title: Comme S'il Suffisait De Lever Le Doigt Pour Refaire
+      start: 2327
+  source: https://www.discogs.com/master/206583-Celeste-4-Nihilistes
+  with_links: []
+- title: Animale(s)
+  type: lp
+  year: 2013
+  with: []
+  cover:
+    url: https://i.discogs.com/J9qfQ_FpEsRjYJIkLaGXDMOskMy7hFnETy0nYT9yOHE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5OTY2/NDMtMTM4MTY3ODg3/MC02Nzk1LmpwZWc.jpeg
+    width: 400
+    height: 400
+  listen:
+    url: https://celesteband.bandcamp.com/album/animale-s-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 324732206
+  source: https://www.discogs.com/master/614673-Celeste-4-Animales
+  with_links: []
+- title: Infidèle(s)
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://i.discogs.com/l_FPcNiIwqxtGMG7opAyUXIwVFevbCD1XSJarSrO2mc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTMy/NDEzLTE1MDY3NTA4/OTUtMTYxNC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://celesteband.bandcamp.com/album/infid-le-s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2579732395
+      track: 155195881
+  source: https://www.discogs.com/master/1244876-Celeste-4-Infidèles
+  with_links: []
+- title: Assassine(s)
+  type: lp
+  year: 2022
+  with: []
+  cover:
+    url: https://i.discogs.com/wTVyHxXReVxaSaI27fhoOs3YCSNXA2_jepVt2pxzOwo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTY5/OTk0LTE2NDM2NTE3/OTktNDg2My5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://celesteband.bandcamp.com/album/assassine-s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2444273222
+  source: https://celesteband.bandcamp.com/album/assassine-s
+  with_links: []
+- title: Epilogue(s)
+  type: ep
+  year: 2023
+  with: []
+  cover:
+    url: https://i.discogs.com/crv7JQ91MSGKJKvaqE-wD48YabX2m3r8o1LanoNTAqg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4OTM2/ODcwLTE3MDAxNzcz/OTItNjc2MC5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://celesteband.bandcamp.com/album/epilogue-s
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2943477279
+  source: https://celesteband.bandcamp.com/album/epilogue-s
+  with_links: []
+live:
+- title: Celeste on Audiotree Live (Full Session)
+  url: https://www.youtube.com/watch?v=TJhPB6fsSWs
+  channel: Audiotree
+  kind: session
+  year: 2018
+  seconds: 1605
+  views: 60366
+  embed:
+    type: youtube
+    video: TJhPB6fsSWs
+- title: CELESTE live at Saint Vitus Bar, Jun. 13th, 2018 (FULL SET)
+  url: https://www.youtube.com/watch?v=jVwC1U3rIkQ
+  channel: Max Volume Silence
+  kind: full_set
+  year: 2018
+  seconds: 2245
+  views: 2374
+  embed:
+    type: youtube
+    video: jVwC1U3rIkQ
+members:
+- name: Johan Girardeau
+  id: discogs:2587623
+  status: current
+  roles:
+  - vocals
+  - bass
+  years: null
+  also:
+  - name: Mihai Edrisch
+    slug: mihai-edrisch
+- name: Sébastien Ducotté
+  id: discogs:3008785
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Llorah
+    slug: null
+  - name: Reka
+    slug: null
+- name: Antoine Royer
+  id: discogs:10452208
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Guillaume Rieth
+  id: discogs:10452211
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Mihai Edrisch
+    slug: mihai-edrisch
+- name: Antoine Kerbrat
+  id: discogs:7084470
+  status: former
+  roles:
+  - bass
+  years: 2005–2013
+  also: []
+connected:
+- name: Mihai Edrisch
+  slug: mihai-edrisch
+  via:
+  - Johan Girardeau
+  - Guillaume Rieth
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/871845-Celeste-4

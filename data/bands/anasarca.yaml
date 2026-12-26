@@ -1,0 +1,198 @@
+name: Anasarca
+slug: anasarca
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- emo-hardcore
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 1994
+formed_basis: source
+ended: 1997
+status: inactive
+status_basis: source
+periods:
+- - 1994
+  - 1997
+description: Anasarca were an emo band from Baltimore, Maryland, later based in Washington, D.C. They were active from 1994 to 1997, and Second Nature Recordings later put out their music.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Anasarca_%28band%29
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Anasarca.jpg/1280px-Anasarca.jpg
+  width: 1200
+  height: 1600
+  page: https://commons.wikimedia.org/wiki/File:Anasarca.jpg
+  credit: RevolutionSummer142
+  license: CC BY 4.0
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1890010
+releases:
+- title: Anasarca
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0122046397_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anasarcadc.bandcamp.com/album/demo-1994
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3172256438
+      track: 14082774
+  source: https://musicbrainz.org/release-group/3984e8c7-69eb-442c-976d-bd53793c62e0
+  with_links: []
+- title: East Bunk Hill / Eugene Debs
+  type: ep
+  year: 1995
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2926194104_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anasarcadc.bandcamp.com/album/east-bunk-hill-b-w-eugene-debs
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3230697397
+      track: 3748938143
+  source: https://www.youtube.com/watch?v=5o8aikIqSr8
+  with_links: []
+- title: Anonymous V. Anasarca
+  type: split
+  year: 1996
+  with:
+  - Anonymous
+  cover:
+    url: https://f4.bcbits.com/img/a3212365210_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://anasarcadc.bandcamp.com/album/split-with-anonymous
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1875528734
+  source: https://www.youtube.com/watch?v=UrVpfNp104Y
+  with_links:
+  - name: Anonymous
+    slug: null
+live:
+- title: Anasarca - DC - 9/30/95
+  url: https://www.youtube.com/watch?v=HJYY_DypvXg
+  channel: Washed Up Emo
+  kind: full_set
+  year: 1995
+  seconds: 1016
+  views: 2208
+  embed:
+    type: youtube
+    video: HJYY_DypvXg
+- title: Anasarca -Live 8/11/95 Cleveland, Ohio
+  url: https://www.youtube.com/watch?v=gjCB8KHL8sg
+  channel: aouoon
+  kind: full_set
+  year: 1995
+  seconds: 679
+  views: 3156
+  embed:
+    type: youtube
+    video: gjCB8KHL8sg
+- title: Anasarca, Greenville NC Feb./Mar. 1996
+  url: https://www.youtube.com/watch?v=lR48gcw6yrM
+  channel: ikatowi
+  kind: full_set
+  year: 1996
+  seconds: 1505
+  views: 52
+  embed:
+    type: youtube
+    video: lR48gcw6yrM
+- title: anasarca - everything was beautiful and nothing hurt (live)
+  url: https://www.youtube.com/watch?v=HbaIxnL-ZYc
+  channel: zombiesaredudes
+  kind: live_song
+  year: 2007
+  seconds: 292
+  views: 7805
+  embed:
+    type: youtube
+    video: HbaIxnL-ZYc
+- title: ANA SARCA
+  url: https://www.youtube.com/watch?v=_p5J6dFhWSs
+  channel: Naoki Ando
+  kind: live_song
+  year: 2006
+  seconds: 335
+  views: 5300
+  embed:
+    type: youtube
+    video: _p5J6dFhWSs
+members:
+- name: Nick Pimentel
+  id: discogs:573125
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Chris Afzal
+  id: discogs:2123172
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Carl Riddle
+  id: discogs:2123173
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Jim Sajor
+  id: discogs:2123174
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Jon Wilson
+  id: discogs:4159964
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Mike Weltz
+  id: discogs:2123175
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/1de1db1c-c50d-4199-9453-6dff7d4b7931
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Anasarca_%28band%29
+- label: Discogs
+  url: https://www.discogs.com/artist/1890010-Anasarca-2
+- label: Bandcamp
+  url: https://anasarcadc.bandcamp.com

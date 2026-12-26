@@ -1,0 +1,132 @@
+name: Raining
+slug: raining
+aka:
+- RAINING
+- raining
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+- post-hardcore
+country: New Zealand
+country_code: NZ
+city: Dunedin
+region: null
+geo:
+  lat: -45.8742
+  lon: 170.5036
+formed: 2016
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2019)'
+periods: null
+description: Raining, a band from Dunedin, New Zealand, that mixes screamo, emoviolence and post-hardcore.
+description_source: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/raining-63cb8313486fabe2.jpg
+  width: 2600
+  height: 1952
+  page: https://www.last.fm/music/Raining/+images/40a5b7a0184dffd7ec5390012b9d8778
+  credit: null
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://raining.bandcamp.com
+releases:
+- title: demo
+  type: ep
+  year: 2016
+  cover:
+    url: https://f4.bcbits.com/img/a1894506747_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raining.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2227104103
+      track: 595304473
+    source: editor
+  source: https://raining.bandcamp.com/album/demo
+  with: []
+  with_links: []
+- title: demo ii
+  type: ep
+  year: 2017
+  cover:
+    url: https://f4.bcbits.com/img/a3799198536_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://raining.bandcamp.com/album/demo-ii
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2532047008
+      track: 2492010636
+    source: editor
+  source: https://raining.bandcamp.com/album/demo-ii
+  with: []
+  with_links: []
+- title: Split
+  type: split
+  year: 2019
+  with:
+  - Apostles of Eris
+  cover:
+    url: https://f4.bcbits.com/img/a1558373483_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/apostles-of-eris-raining-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 841946140
+      track: 3603581995
+  source: https://larry187.bandcamp.com/album/apostles-of-eris-raining-split
+  with_links:
+  - name: Apostles of Eris
+    slug: apostles-of-eris
+live: []
+members:
+- name: Tom McCone
+  id: null
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Tom Rawstorn
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Rory
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Bewildered
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3444608-Raining
+- label: Bandcamp
+  url: https://raining.bandcamp.com

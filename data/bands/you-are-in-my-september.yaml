@@ -1,0 +1,168 @@
+name: You Are in My September!
+slug: you-are-in-my-september
+aka:
+- You Are In My September!
+genres:
+- screamo
+tags:
+- chaotic
+- post-hardcore
+country: Belarus
+country_code: BY
+city: Minsk
+region: null
+geo:
+  lat: 53.9002
+  lon: 27.5665
+formed: 2006
+formed_basis: source
+ended: 2012
+status: inactive
+status_basis: source
+periods:
+- - 2006
+  - 2012
+description: You Are In My September! was an emo and screamo band from Minsk, Belarus, active from 2006 to 2012.
+description_source:
+  label: You Are In My September! on Bandcamp
+  url: https://youareinmyseptember.bandcamp.com/
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/fef00874f9b942a58e66cfb1b6f3a5aa.jpg
+  width: 550
+  height: 367
+  page: https://www.last.fm/music/You+Are+in+My+September!
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://youareinmyseptember.bandcamp.com
+releases:
+- title: Self-Titled
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3553805102_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youareinmyseptember.bandcamp.com/album/self-titled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4022308413
+      track: 1464525311
+  source: https://youareinmyseptember.bandcamp.com/album/self-titled
+  with_links: []
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Scream into nowhere
+  cover:
+    url: https://i.discogs.com/XZJUyFsM1SUQYL-7e16uEDlY7zNs3Fg-0YjwZ4TE-Uc/rs:fit/g:sm/q:90/h:288/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTY0/MDAyLTE2NjM1OTUz/NzUtNDY4Ni5qcGVn.jpeg
+    width: 300
+    height: 288
+  listen:
+    url: https://www.youtube.com/watch?v=awWm4QlTGwk
+    platform: youtube
+    embed:
+      type: youtube
+      video: awWm4QlTGwk
+    tracks:
+    - title: Scream into nowhere - Intro
+      start: 0
+    - title: Scream into nowhere - Любовь
+      start: 83
+    - title: Scream into nowhere - Лишний
+      start: 227
+    - title: Scream into nowhere - Мысли в слух
+      start: 407
+    - title: You Are In My September! - Тебе
+      start: 640
+    - title: You Are In My September! - Cruel Reality
+      start: 833
+    - title: You Are In My September! - Where is Your...?
+      start: 885
+    - title: You Are In My September! - Не верю
+      start: 1008
+  source: https://www.discogs.com/release/24564002-Scream-Into-Nowhere-You-Are-In-My-September-Scream-Into-Nowhere-You-Are-In-My-September
+  with_links:
+  - name: Scream into nowhere
+    slug: scream-into-nowhere
+- title: To The Open Hearts
+  type: lp
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0475509056_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://youareinmyseptember.bandcamp.com/album/to-the-open-hearts
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3455799734
+      track: 813139083
+  source: https://youareinmyseptember.bandcamp.com/album/to-the-open-hearts
+  with_links: []
+live: []
+members:
+- name: Еvgeniy Kuznetsov
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Еvgeniy Belsky
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Evgeniy Shimanskiy
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Egor Kostiuchenko
+  id: null
+  status: current
+  roles:
+  - synthesizer
+  - vocals
+  years: null
+  also: []
+- name: Pavel Holod
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Vlad Listopadov
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Pavel Sergunin
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/You+Are+in+My+September!
+- label: Bandcamp
+  url: https://youareinmyseptember.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/4219327-You-Are-In-My-September!

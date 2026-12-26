@@ -1,0 +1,142 @@
+name: Leidan
+slug: leidan
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: Chile
+country_code: CL
+city: Santiago
+region: Región Metropolitana de Santiago
+geo:
+  lat: -33.4569
+  lon: -70.6483
+formed: 2003
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2003
+  - 2005
+description: Leidan formed in Santiago, Chile, in 2003. They drew on emo and post-hardcore, pairing screamed and melodic vocals with guitars that moved from clean passages to distortion.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Leidan/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/0344d1273eef0aa30c5ebe3c26fcda3a.jpg
+  width: 640
+  height: 480
+  page: https://www.last.fm/music/Leidan
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/5820420
+releases:
+- title: Leidan
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/f5306832-04b1-4f6c-9c82-9ad02ce4d2c3/24043456821-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=-ovuH9czPbI
+    platform: youtube
+    embed:
+      type: youtube
+      video: -ovuH9czPbI
+    tracks:
+    - title: La muerte se sostiene en cotidianos lamentos
+      start: 0
+    - title: Derramar
+      start: 126
+    - title: Solo y minúsculo
+      start: 303
+    - title: El vacío abraza colmado de paciencia
+      start: 378
+    - title: Sed de culpas
+      start: 528
+    - title: Derramar (acústico)
+      start: 946
+  source: https://musicbrainz.org/release-group/d8d39c87-1f97-4533-abc8-bb114665562c
+  with_links: []
+live: []
+members:
+- name: Jorge Ugarte
+  id: discogs:4252634
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: null
+  also:
+  - name: Zat
+    slug: null
+  - name: Costa Rica
+    slug: null
+- name: Pablo Gutierrez
+  id: discogs:6065006
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Familea Miranda
+    slug: null
+  - name: Illuminati
+    slug: null
+  - name: Penelope Glamour
+    slug: null
+  - name: Costa Rica
+    slug: null
+- name: Gonzalo Gutiérrez
+  id: discogs:7338916
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Lost Astronauta
+    slug: null
+  - name: diAblo
+    slug: null
+- name: Cindy Vidal
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Gabriel Rivas
+  id: null
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Nicolás Castro
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Gustavo Von Dem Bussche
+  id: null
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/82fe23c2-04de-4427-9117-3e7810994c74
+- label: Last.fm
+  url: https://www.last.fm/music/Leidan
+- label: Discogs
+  url: https://www.discogs.com/artist/5820420-Leidan

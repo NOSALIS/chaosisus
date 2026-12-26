@@ -1,0 +1,111 @@
+name: Fuckmorgue
+slug: fuckmorgue
+aka: []
+genres:
+- screamo
+tags:
+- blackened
+- crust
+country: Canada
+country_code: CA
+city: Winnipeg
+region: Manitoba
+geo: null
+formed: 2004
+formed_basis: source
+ended: 2005
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2005
+description: Fuckmorgue was a Winnipeg band that mixed crust, gothic rock, deathrock and black metal. Members also played in Under Pressure.
+description_source:
+  label: CVLT Nation
+  url: https://cvltnation.com/dark-punk-band-of-the-week-stranger-from-boston/
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/fuckmorgue-5dc02b1f083d4f0e.jpg
+  width: 205
+  height: 291
+  credit: Last.fm
+  license: null
+  page: https://www.last.fm/music/Fuckmorgue/+images/5c0ee37361c142ba8d309f9c298d2a4e
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3963006
+releases:
+- title: Down Forever
+  type: lp
+  year: 2004
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/1773a1e9-1648-4b51-a22c-a54ab7be9174/11791682617-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=eBP_iAyycDo
+    platform: youtube
+    embed:
+      type: youtube
+      video: eBP_iAyycDo
+    tracks:
+    - title: Like The City
+      start: 0
+    - title: Hooker With A Heart Of Gold
+      start: 186
+    - title: Dead I Will Not Be Forgotten
+      start: 326
+    - title: After Herbie Died
+      start: 451
+    - title: Chapters Coming Forth By Day
+      start: 592
+    - title: Where He Goes
+      start: 739
+    - title: Cacophany
+      start: 1007
+  source: https://musicbrainz.org/release-group/03593efa-2fbb-41e3-b77b-663b913d6bfe
+  with_links: []
+live: []
+members:
+- name: Nancy
+  id: discogs:14977136
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Talarico
+  id: discogs:1357265
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Morgan Paradis
+  id: discogs:1180022
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Devon
+  id: discogs:14977142
+  status: former
+  roles:
+  - violin
+  years: null
+  also: []
+- name: Morgan Peni
+  id: discogs:14977145
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/a8d57c11-b7ac-485b-ab21-6077f22572c6
+- label: Discogs
+  url: https://www.discogs.com/artist/3963006-Fuckmorgue

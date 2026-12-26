@@ -1,0 +1,135 @@
+name: Unripe
+slug: unripe
+aka:
+- unripe
+genres:
+- screamo
+tags:
+- post-rock
+country: Japan
+country_code: JP
+city: null
+region: Okinawa
+geo: null
+formed: 2000
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Hardcore band from Okinawa, Japan, whose sound developed out of post-rock.
+description_source:
+  label: Say Hello To Never Recordings
+  url: https://sayhelloto.thebase.in/items/96786797
+photo:
+  url: https://mag.digle.tokyo/wp-content/uploads/2025/08/unripe.jpg
+  width: 640
+  height: 426
+  page: https://mag.digle.tokyo/news/248352
+  credit: DIGLE Magazine
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2821918-Unripe
+releases:
+- title: demo
+  type: ep
+  year: 2006
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/Y1zmyzU0q8k/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=Y1zmyzU0q8k
+    platform: youtube
+    embed:
+      type: youtube
+      video: Y1zmyzU0q8k
+    tracks:
+    - title: A Faint Sound of Her Feelings
+      start: 0
+    - title: Resound Room
+      start: 440
+  source: https://www.youtube.com/watch?v=Y1zmyzU0q8k
+- title: absolute dual resistance
+  type: split
+  year: 2007
+  with:
+  - The Cops Are Inside Us
+  cover:
+    url: https://i.ytimg.com/vi/QJPS3ZOJQyA/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=QJPS3ZOJQyA
+    platform: youtube
+    embed:
+      type: youtube
+      video: QJPS3ZOJQyA
+    tracks:
+    - title: The Cops Are Inside Us - Parade Of Machine
+      start: 0
+    - title: The Cops Are Inside Us - Discribe a Arc
+      start: 319
+    - title: The Cops Are Inside Us - Collage
+      start: 524
+    - title: Unripe - Line-Scene “Sight”
+      start: 783
+    - title: Unripe - Line-Scene “Blind”
+      start: 1372
+  source: https://www.youtube.com/watch?v=QJPS3ZOJQyA
+  with_links:
+  - name: The Cops Are Inside Us
+    slug: the-cops-are-inside-us
+live: []
+members:
+- name: Satoshi Gaja
+  id: discogs:4316384
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Seijun Yoshihama
+  id: discogs:2821919
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Atsushi Furugen
+  id: discogs:2821920
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tatsushi Shimojo
+  id: discogs:2821917
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Hiroyuki Yamagisawa
+  id: discogs:2675773
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: The Cops Are Inside Us
+    slug: the-cops-are-inside-us
+connected:
+- name: The Cops Are Inside Us
+  slug: the-cops-are-inside-us
+  via:
+  - Hiroyuki Yamagisawa
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/unripe
+- label: Discogs
+  url: https://www.discogs.com/artist/2821918-Unripe

@@ -1,0 +1,110 @@
+name: Archeopteryx
+slug: archeopteryx
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Petaluma
+region: California
+geo: null
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 10 Years Of Friendship (2005)'
+periods: null
+description: Experimental hardcore duo from Petaluma, California, featuring Devon Rumrill and Sean Leary.
+description_source:
+  label: Metroactive
+  url: https://www.metroactive.com/papers/sonoma/02.08.06/archeopteryx-0606.html
+photo:
+  url: https://www.metroactive.com/papers/sonoma/02.08.06/gifs/archeopteryx-0606.jpg
+  width: 350
+  height: 263
+  page: https://www.metroactive.com/papers/sonoma/02.08.06/archeopteryx-0606.html
+  credit: Lars Knudsen / Metroactive
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2142262-Archeopteryx
+releases:
+- title: Split
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/bQoXqm9kNCY/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=bQoXqm9kNCY
+    platform: youtube
+    embed:
+      type: youtube
+      video: bQoXqm9kNCY
+    tracks:
+    - title: Archeopteryx - 5 Ct
+      start: 0
+    - title: Archeopteryx - NRC
+      start: 52
+    - title: Archeopteryx - Empty Set
+      start: 96
+    - title: Archeopteryx - Parallelogram
+      start: 169
+    - title: Archeopteryx - 2 Ct
+      start: 251
+  source: https://www.youtube.com/watch?v=bQoXqm9kNCY
+- title: 10 Years Of Friendship
+  type: lp
+  year: 2005
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/LxXPcWAm2gI/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=LxXPcWAm2gI
+    platform: youtube
+    embed:
+      type: youtube
+      video: LxXPcWAm2gI
+    tracks:
+    - title: 0 27
+      start: 0
+    - title: Penis Vagina
+      start: 64
+    - title: Cubic Zirconium
+      start: 113
+    - title: Gigantopithicus
+      start: 207
+    - title: N2n
+      start: 252
+    - title: Really Crazy
+      start: 455
+    - title: Older
+      start: 502
+    - title: Retard Beat
+      start: 623
+    - title: Arctic Tropix
+      start: 666
+    - title: 12x
+      start: 736
+    - title: 5 For Dime
+      start: 900
+    - title: Freq Monster Truck
+      start: 947
+    - title: Old Parallelogram
+      start: 1063
+  source: https://www.youtube.com/watch?v=LxXPcWAm2gI
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Archeopteryx
+- label: Discogs
+  url: https://www.discogs.com/artist/2142262-Archeopteryx

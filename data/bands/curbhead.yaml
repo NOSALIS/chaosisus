@@ -1,0 +1,96 @@
+name: curbhead
+slug: curbhead
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: State College
+region: Pennsylvania
+geo:
+  lat: 40.7934
+  lon: -77.86
+formed: 2025
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: state college screamo
+description_source:
+  label: Bandcamp
+  url: https://curbhead.bandcamp.com
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/curbhead-984eee0fea4744a8.jpg
+  width: 512
+  height: 640
+  page: https://www.instagram.com/simple.spoon.photos/
+  credit: '@simple.spoon.photos'
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://curbhead.bandcamp.com
+releases:
+- title: curbhead
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2326273107_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://curbhead.bandcamp.com/album/curbhead
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1372033833
+      track: 2175605107
+  source: https://curbhead.bandcamp.com/album/curbhead
+  with_links: []
+live: []
+members:
+- name: Daniel Allgood
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Kate Horn
+  roles:
+  - guitar
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Ben Lilly
+  roles:
+  - vocals
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Elijah Kibler
+  roles:
+  - bass
+  status: current
+  id: null
+  years: null
+  also: []
+- name: Killian Horigan
+  roles:
+  - drums
+  status: current
+  id: null
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/curbhead
+- label: Bandcamp
+  url: https://curbhead.bandcamp.com

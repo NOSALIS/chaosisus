@@ -1,0 +1,123 @@
+name: Le Pré Où Je Suis Mort
+slug: le-pre-ou-je-suis-mort
+aka:
+- Le Pre Ou Je Suis Mort
+- Le pré où je suis mort
+genres:
+- screamo
+tags:
+- post-rock
+- emo
+country: Switzerland
+country_code: CH
+city: Geneva
+region: null
+geo:
+  lat: 46.2022
+  lon: 6.1457
+formed: 2006
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Le Pré Où Je Suis Mort (2007)'
+periods: null
+description: Le pré où je suis mort (meaning “the field where I died”) is a screamo band formed in 2006 between Annemasse, France, and Geneva, Switzerland. It was created as a five-piece after a singer switch and the arrival of a second guitarist. The original bassist later left and was replaced.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Le+pr%C3%A9+o%C3%B9+je+suis+mort/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0040345246_10.jpg
+  width: 770
+  height: 513
+  page: https://lpojsm.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://lpojsm.bandcamp.com
+releases:
+- title: Le Pré Où Je Suis Mort
+  type: lp
+  year: 2007
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0817995000_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://lpojsm.bandcamp.com/album/le-pr-o-je-suis-mort-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 116190490
+      track: 2188234662
+  source: https://lpojsm.bandcamp.com/album/le-pr-o-je-suis-mort-ep
+  with_links: []
+- title: Split
+  type: split
+  year: 2010
+  with:
+  - Dolcim
+  - Men As Trees
+  - Dying In Motion
+  cover:
+    url: https://i.discogs.com/tygUZeq6zKUxAl1H2OruFR10bmUOqzMtU31du4lINf4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MzA0/MzAtMTI4MzYzMTkx/Ni5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://momentofcollapserecords.bandcamp.com/album/le-pr-o-je-suis-mort-dolcim-men-as-trees-dying-in-motion
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3036555155
+  source: https://momentofcollapserecords.bandcamp.com/album/le-pr-o-je-suis-mort-dolcim-men-as-trees-dying-in-motion
+  with_links:
+  - name: Dolcim
+    slug: dolcim
+  - name: Men As Trees
+    slug: null
+  - name: Dying In Motion
+    slug: dying-in-motion
+live: []
+members:
+- name: Arnaud
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Damien
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: François
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jules
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Rémi
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Le+pr%C3%A9+o%C3%B9+je+suis+mort
+- label: Bandcamp
+  url: https://lpojsm.bandcamp.com

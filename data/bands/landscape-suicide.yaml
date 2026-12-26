@@ -1,0 +1,73 @@
+name: Landscape Suicide
+slug: landscape-suicide
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Finland
+country_code: FI
+city: Hyvinkää
+region: Uusimaa
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: Demo (2026)'
+periods: null
+description: Screamo band from Hyvinkää and Riihimäki, Finland.
+description_source:
+  label: Bandcamp
+  url: https://landscapesuicidefin.bandcamp.com
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/landscape-suicide-a74d3d715c5755f5.jpg
+  width: 900
+  height: 720
+  page: https://www.youtube.com/watch?v=RXLVVHyUhn4&t=347s
+  credit: Ronzku
+  license: Not stated
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://landscapesuicidefin.bandcamp.com
+releases:
+- title: Demo
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0479229627_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://landscapesuicidefin.bandcamp.com/album/demo
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 4014887126
+  source: https://landscapesuicidefin.bandcamp.com/album/demo
+live: []
+members:
+- name: Roni
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sleep Has Her House
+    slug: sleep-has-her-house
+connected:
+- name: Sleep Has Her House
+  slug: sleep-has-her-house
+  via:
+  - Roni
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Landscape+Suicide
+- label: Bandcamp
+  url: https://landscapesuicidefin.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/18384192-Landscape-Suicide

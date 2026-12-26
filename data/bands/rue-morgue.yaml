@@ -1,0 +1,125 @@
+name: Rue Morgue
+slug: rue-morgue
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Des Moines
+region: Iowa
+geo: null
+formed: 2000
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: American emo-hardcore band from Des Moines, Iowa.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3326249-Rue-Morgue-5
+photo:
+  url: https://i.discogs.com/yPFXdlr-Z1Z34Xs1fZt5J-9lqERDipdlJI-foHGm55o/rs:fit/g:sm/q:90/h:600/w:403/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMzMjYy/NDktMTU4MDc1NjM0/NC0zNzY5LmpwZWc.jpeg
+  width: 403
+  height: 599
+  page: https://www.discogs.com/artist/3326249-Rue-Morgue-5
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3326249-Rue-Morgue-5
+releases:
+- title: Demo
+  type: ep
+  year: 2000
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3538972572_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://iowabasementtapes.bandcamp.com/album/demo-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 766499947
+  source: https://iowabasementtapes.bandcamp.com/album/demo-4
+live: []
+members:
+- name: Scott Fogelbach
+  id: discogs:849201
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Love Lost But Not Forgotten
+    slug: love-lost-but-not-forgotten
+  - name: The Lion's Daughter
+    slug: null
+  - name: Bastard
+    slug: null
+- name: Joe Ross
+  id: discogs:3386503
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Swing By Seven
+    slug: null
+  - name: The Tanks
+    slug: null
+  - name: These Needles
+    slug: null
+  - name: Eclipse of Eden
+    slug: eclipse-of-eden
+  - name: Supersonic Piss
+    slug: null
+- name: Chris Davis
+  id: discogs:4299279
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dameon Parker
+  id: discogs:4299280
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Spencer Williams
+  id: discogs:4299281
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: In Loving Memory
+    slug: in-loving-memory
+- name: Tasha Parker
+  id: discogs:4299282
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected:
+- name: Eclipse of Eden
+  slug: eclipse-of-eden
+  via:
+  - Joe Ross
+- name: In Loving Memory
+  slug: in-loving-memory
+  via:
+  - Spencer Williams
+- name: Love Lost But Not Forgotten
+  slug: love-lost-but-not-forgotten
+  via:
+  - Scott Fogelbach
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3326249-Rue-Morgue-5

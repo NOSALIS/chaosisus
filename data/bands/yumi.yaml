@@ -1,0 +1,158 @@
+name: Yumi
+slug: yumi
+aka: []
+genres:
+- screamo
+tags: []
+country: Singapore
+country_code: SG
+city: Singapore
+region: null
+geo:
+  lat: 1.2897
+  lon: 103.8501
+formed: 2010
+formed_basis: first_release
+ended: 2025
+status: inactive
+status_basis: source
+periods: null
+description: Yumi was a screamo band from Singapore.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Yumi/+wiki
+photo:
+  url: https://www.idioteq.com/wp-content/uploads/2014/10/YUMI-band.jpg
+  width: 636
+  height: 424
+  page: https://idioteq.com/singapore-screamo-punks-yumi-streaming-their-debut-lp/
+  credit: idioteq.com
+  license: Not stated
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://yumisg.bandcamp.com
+releases:
+- title: Yumi
+  type: ep
+  year: 2010
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4206914627_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yumisg.bandcamp.com/album/yumi
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3403414827
+      track: 2712602380
+  source: https://yumisg.bandcamp.com/album/yumi
+  with_links: []
+- title: Split
+  type: split
+  year: 2012
+  with:
+  - Heaven In Her Arms
+  cover:
+    url: https://f4.bcbits.com/img/a2638058866_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=0G--3IBet9g
+    platform: youtube
+    embed:
+      type: youtube
+      video: 0G--3IBet9g
+    tracks:
+    - title: heaven in her arms - 白夜の再結晶
+      start: 0
+    - title: Yumi - Empty Circle
+      start: 414
+  source: https://yumisg.bandcamp.com/album/split-7-with-heaven-in-her-arms-jp
+  with_links:
+  - name: Heaven In Her Arms
+    slug: heaven-in-her-arms
+- title: Epicureans
+  type: lp
+  year: 2014
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0646600697_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dogknightsproductions.bandcamp.com/album/dk067-yumi-epicureans-12-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1710592727
+      track: 3298264780
+  source: https://dogknightsproductions.bandcamp.com/album/dk067-yumi-epicureans-12-lp
+  with_links: []
+- title: Epoch
+  type: lp
+  year: 2017
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4019422308_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://litherecords.bandcamp.com/album/lithe005-yumi-epoch-lp
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3119414169
+      track: 395548059
+  source: https://litherecords.bandcamp.com/album/lithe005-yumi-epoch-lp
+  with_links: []
+- title: Inertia
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2677477688_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yumisg.bandcamp.com/album/inertia
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1622634847
+      track: 2338433909
+  source: https://yumisg.bandcamp.com/album/inertia
+  with_links: []
+live: []
+members:
+- name: Mimi
+  id: null
+  status: unknown
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Bethari
+    slug: bethari
+  - name: Sjanse
+    slug: sjanse
+connected:
+- name: Paris in the making
+  slug: paris-in-the-making
+  via:
+  - Izzad Radzali Shah
+- name: Sjanse
+  slug: sjanse
+  via:
+  - Mimi
+- name: Bethari
+  slug: bethari
+  via:
+  - Mimi
+sources:
+- label: Bandcamp
+  url: https://yumisg.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/287692-Yumi

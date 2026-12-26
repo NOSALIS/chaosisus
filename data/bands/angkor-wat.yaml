@@ -1,0 +1,213 @@
+name: Angkor Wat
+slug: angkor-wat
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Peru
+country_code: PE
+city: Lima
+region: null
+geo:
+  lat: -12.0432
+  lon: -77.0282
+formed: 2009
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+status_note: null
+periods:
+- - 2009
+  - null
+description: Angkor Wat is a Peruvian screamo band formed in 2009. Their sound mixes emoviolence, hardcore, punk and post-hardcore.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3012621-Angkor-Wat-3
+photo:
+  url: https://i.discogs.com/hvkf4yW-0bX539quzNYZtogsGTk2ZdsRCDwV7BIjxjo/rs:fit/g:sm/q:90/h:423/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMwMTI2/MjEtMTUxMjY0MjY0/NS02MTkxLmpwZWc.jpeg
+  width: 599
+  height: 423
+  page: https://www.discogs.com/artist/3012621-Angkor-Wat-3
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://tempdomain172.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/1b8e9b8d-9eb2-4778-8d6d-5a8717dd8a28/23898606207-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tempdomain172.bandcamp.com/album/s-t-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 484490739
+      track: 1370508958
+  source: https://musicbrainz.org/release-group/09d3d211-a759-4993-bfa3-196d98f9f3ff
+  with_links: []
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Procrastinación 1 Yo 0
+  - Juan Sáyago
+  - Sparx
+  cover:
+    url: https://coverartarchive.org/release/4fc7129a-2181-42a2-b83e-d1bad0d6d9e4/23710909824-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laflorrecords.bandcamp.com/album/4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 20178812
+  source: https://laflorrecords.bandcamp.com/album/4-way-split
+  with_links:
+  - name: Procrastinación 1 Yo 0
+    slug: null
+  - name: Juan Sáyago
+    slug: null
+  - name: Sparx
+    slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Día Gris
+  cover:
+    url: https://coverartarchive.org/release/e15e6707-ed2b-4155-9c28-8552f8953da2/23898707301-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=SMapEc1tkuA
+    platform: youtube
+    embed:
+      type: youtube
+      video: SMapEc1tkuA
+    tracks:
+    - title: Día Gris - Tragedia
+      start: 0
+    - title: Angkor Wat - Nueve
+      start: 140
+  source: https://musicbrainz.org/release-group/01552868-fdc1-4395-a1cb-3f45d862700d
+  with_links:
+  - name: Día Gris
+    slug: null
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Mahria
+  - ¡Silencio, Ahora, Silencio!
+  - Ostende
+  - Gumilinski
+  cover:
+    url: https://f4.bcbits.com/img/a3342300905_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://tempdomain172.bandcamp.com/album/5-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3933879990
+      track: 1010521685
+  source: https://tempdomain172.bandcamp.com/album/5-way-split
+  with_links:
+  - name: Mahria
+    slug: mahria
+  - name: ¡Silencio, Ahora, Silencio!
+    slug: silencio-ahora-silencio
+  - name: Ostende
+    slug: ostende
+  - name: Gumilinski
+    slug: gumilinski
+- title: No Tiene Sentido Buscar En Lo Que Ya Está Extinto
+  type: comp
+  year: 2018
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0515976725_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://laflorrecords.bandcamp.com/album/no-tiene-sentido-buscar-en-lo-que-ya-est-extinto
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1239801609
+  source: https://laflorrecords.bandcamp.com/album/no-tiene-sentido-buscar-en-lo-que-ya-est-extinto
+live: []
+members:
+- name: José Casalino
+  id: discogs:6397170
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Sajid Ñopo
+  id: discogs:6397171
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: LÖRI
+    slug: lori
+  - name: Procrastinación 1 Yo 0
+    slug: null
+  - name: Pacífico Expresso
+    slug: null
+- name: Jorge Murguía
+  id: discogs:6397172
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: LÖRI
+    slug: lori
+  - name: Eris I Disnomia
+    slug: eris-i-disnomia
+- name: Daniel Trancon
+  id: discogs:6397173
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Dumas
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected:
+- name: LÖRI
+  slug: lori
+  via:
+  - Sajid Ñopo
+  - Jorge Murguía
+- name: Eris I Disnomia
+  slug: eris-i-disnomia
+  via:
+  - Jorge Murguía
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/53547cc3-2c6f-4aff-a7dd-77231359deb2
+- label: Discogs
+  url: https://www.discogs.com/artist/3012621-Angkor-Wat-3
+- label: Bandcamp
+  url: https://tempdomain172.bandcamp.com

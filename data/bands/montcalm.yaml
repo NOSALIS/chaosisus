@@ -1,0 +1,159 @@
+name: Montcalm
+slug: montcalm
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: New England
+geo: null
+formed: 2002
+formed_basis: source
+ended: 2003
+status: inactive
+status_basis: source
+periods:
+- - 2002
+  - 2003
+description: Montcalm was a screamo/emo-hardcore band from New England, existing for only two years (2002-2003).
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2016446-Montcalm
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/montcalm-7c60ee46ee547b7c.jpg
+  width: 400
+  height: 213
+  page: https://www.last.fm/music/Montcalm/+images/4527ff1b4fca658db26cf7b292f38a01
+  credit: null
+  license: null
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2016446-Montcalm
+releases:
+- title: Split
+  type: split
+  year: 2002
+  with:
+  - Deadseraphim
+  cover:
+    url: https://i.discogs.com/cg-yLlF_DTMjrJsFeH7sRv0ZfZOI0Qs-ytDK6U8OffA/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzMy/ODU1LTE2NDY3NzY2/NzktNTQzOC5qcGVn.jpeg
+    width: 590
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=u6YT1JDLuk0
+    platform: youtube
+    embed:
+      type: youtube
+      video: u6YT1JDLuk0
+    tracks:
+    - title: Montcalm - Six
+      start: 0
+    - title: Montcalm - Four
+      start: 236
+    - title: Montcalm - One
+      start: 516
+    - title: Montcalm - Two
+      start: 687
+    - title: Deadseraphim - In loving memory
+      start: 870
+    - title: Deadseraphim - But dude, you're missing the point...Rollerblades!
+      start: 1097
+    - title: Deadseraphim - Instrumental
+      start: 1210
+    - title: Deadseraphim - Their Bathroom's No Good For Doing Coke
+      start: 1316
+    - title: Deadseraphim - Mcavity, Mcavity, There's Nothing Like Mcavity
+      start: 1489
+    - title: Deadseraphim - Sure Thing Coach... Hike!
+      start: 1563
+    - title: Deadseraphim - Sample/Outro
+      start: 1696
+  source: https://www.discogs.com/master/895216-Deadseraphim-Montcalm-Deadseraphim-Montcalm
+  with_links:
+  - name: Deadseraphim
+    slug: deadseraphim
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Kodan Armada
+  cover:
+    url: https://i.discogs.com/6CrMbTlQbLDttgGrA6YSb7czoelguFzIUD-z-lcmrio/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDkx/OTQtMTU0MTEzNDY3/My00MzI1LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=SxG0Szue-GU
+    platform: youtube
+    embed:
+      type: youtube
+      video: SxG0Szue-GU
+    tracks:
+    - title: Kodan Armada - No has never had three letters
+      start: 0
+    - title: Kodan Armada - Bullshit Buffet
+      start: 304
+    - title: Montcalm - I stopped believing in existence
+      start: 365
+  source: https://www.discogs.com/master/911573-Kodan-Armada-Montcalm-A-Split-7
+  with_links:
+  - name: Kodan Armada
+    slug: kodan-armada
+live: []
+members:
+- name: Nicholas M
+  id: discogs:108589
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: null
+  also: []
+- name: Stephen Pierce
+  id: discogs:1332029
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: The Last Forty Seconds
+    slug: the-last-forty-seconds
+  - name: Aerosols
+    slug: null
+  - name: Kindling
+    slug: null
+  - name: Gold Dust
+    slug: null
+- name: Robbie Rose
+  id: discogs:6839369
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: How to Beat A Dead Horse
+    slug: how-to-beat-a-dead-horse
+connected:
+- name: Ampere
+  slug: ampere
+  via:
+  - Stephen Pierce
+- name: How to Beat A Dead Horse
+  slug: how-to-beat-a-dead-horse
+  via:
+  - Robbie Rose
+- name: The Last Forty Seconds
+  slug: the-last-forty-seconds
+  via:
+  - Stephen Pierce
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Montcalm
+- label: Discogs
+  url: https://www.discogs.com/artist/2016446-Montcalm

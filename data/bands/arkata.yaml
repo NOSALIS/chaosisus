@@ -1,0 +1,141 @@
+name: Arkata
+slug: arkata
+aka: []
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Toronto
+region: Ontario
+geo: null
+formed: 2001
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Arkata (2003)'
+periods: null
+description: Arkata was a screamo/post-hardcore band from Toronto, Ontario.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2025/10/arkata-discography-2000-2003.html
+photo:
+  url: https://blogger.googleusercontent.com/img/a/AVvXsEiv4oKznkZNXK_c3Sv2PxAHGeG95m3Z6ZsP2eknHUeuyWJwJZjEy0y6l0wtMvRHI8yZpn6gB8JCv0KlhuEBPorU9-GHT2hb_HurLoGu1i3xHf0mZRfSW-aTxCeTQcarLyFRAfZIqM1n_cZwnoLqs1n4_duZ_4_lfQi0p-GOZtOPnYerscQFEwGVLQnjMHs
+  width: 770
+  height: 578
+  page: https://canadianwastelandarchives.blogspot.com/2025/10/arkata-discography-2000-2003.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
+releases:
+- title: Your Lack Of Attendance
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/njyzLgszxKk/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=njyzLgszxKk
+    platform: youtube
+    embed:
+      type: youtube
+      video: njyzLgszxKk
+    tracks:
+    - title: We Are The Faithful
+      start: 0
+    - title: Own Private Chaos
+      start: 231
+    - title: Box Within A Box
+      start: 505
+    - title: Going Down
+      start: 675
+    - title: In Excess Of Garbage
+      start: 830
+    - title: Money Calls It
+      start: 974
+    - title: The Absence Of Truth
+      start: 1182
+  source: https://www.youtube.com/watch?v=njyzLgszxKk
+- title: Arkata
+  type: ep
+  year: 2003
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/bXUSR2WWPCU/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=bXUSR2WWPCU
+    platform: youtube
+    embed:
+      type: youtube
+      video: bXUSR2WWPCU
+    tracks:
+    - title: Your Lack Of Attendance Is Impacting Your Chances Of Success
+      start: 0
+    - title: Retail Is Detail
+      start: 173
+    - title: According To My Watch Its Time To Mosh
+      start: 343
+    - title: Quality People, Quality Pork
+      start: 572
+    - title: Armin Tamzarian
+      start: 780
+    - title: The Backyard Is Positively Littered With Corpses
+      start: 924
+  source: https://www.youtube.com/watch?v=bXUSR2WWPCU
+live: []
+members:
+- name: Scott Bunn
+  id: discogs:10264486
+  status: current
+  roles:
+  - backing vocals
+  years: null
+  also:
+  - name: VENNS
+    slug: null
+- name: Jill M
+  id: discogs:10264489
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Joseph
+  id: discogs:10264594
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Tye Thomas
+  id: discogs:11783951
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: You Call Yourselves Soldiers
+    slug: null
+  - name: Attlee
+    slug: null
+- name: Rob Polifroni
+  id: discogs:11783984
+  status: former
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Setback
+    slug: null
+  - name: Freestyle
+    slug: null
+  - name: Losing Streak
+    slug: null
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/1620844-Arkata

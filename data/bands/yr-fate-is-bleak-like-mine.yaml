@@ -1,0 +1,63 @@
+name: Yr Fate is Bleak like Mine
+slug: yr-fate-is-bleak-like-mine
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Mesa
+region: Arizona
+geo:
+  lat: 33.4223
+  lon: -111.8226
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Yr Fate is Bleak like Mine is Ryan Peterson's emoviolence project.
+description_source:
+  label: Bandcamp
+  url: https://yrfateisbleaklikemine.bandcamp.com/music
+photo: null
+links:
+- label: bandcamp
+  url: https://yrfateisbleaklikemine.bandcamp.com
+releases:
+- title: '[untitled]'
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0794540014_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://yrfateisbleaklikemine.bandcamp.com/album/untitled
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1877392477
+      track: 2348723396
+  source: https://yrfateisbleaklikemine.bandcamp.com/album/untitled
+  with_links: []
+live: []
+members:
+- name: Ryan Peterson
+  id: null
+  status: current
+  roles:
+  - vocals
+  - guitar
+  - bass
+  - programming
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Yr+Fate+is+Bleak+like+Mine
+- label: Bandcamp
+  url: https://yrfateisbleaklikemine.bandcamp.com

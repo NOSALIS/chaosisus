@@ -1,0 +1,115 @@
+name: Saatleri Ayarlama Enstitüsü
+slug: saatleri-ayarlama-enstitusu
+aka: []
+genres:
+- screamo
+tags: []
+country: Turkey
+country_code: TR
+city: Istanbul
+region: null
+geo:
+  lat: 41.0138
+  lon: 28.9497
+formed: 2015
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: S/T (2015)'
+periods: null
+description: Saatleri Ayarlama Enstitüsü was a trio from Istanbul.
+description_source:
+  label: Bandcamp
+  url: https://saatleriayarlamaenst.bandcamp.com/album/s-t
+photo:
+  url: https://f4.bcbits.com/img/0006016844_10.jpg
+  width: 960
+  height: 736
+  page: https://saatleriayarlamaenst.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://saatleriayarlamaenst.bandcamp.com
+releases:
+- title: S/T
+  type: ep
+  year: 2015
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2571593001_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://saatleriayarlamaenst.bandcamp.com/album/s-t
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 950683695
+      track: 2835897328
+  source: https://saatleriayarlamaenst.bandcamp.com/album/s-t
+  with_links: []
+- title: Split
+  type: split
+  year: 2016
+  with:
+  - EF'IL
+  - Us Pàlm
+  cover:
+    url: https://f4.bcbits.com/img/a2333644038_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=VOAh7FHd39M
+    platform: youtube
+    embed:
+      type: youtube
+      video: VOAh7FHd39M
+    tracks:
+    - title: Us Pàlm - Chains & Whips
+      start: 0
+      side: A
+    - title: EF'IL - Everyone I Know Is A Broken Heart
+      start: 409
+      side: B
+    - title: Saatleri Ayarlama Enstitüsü - IV
+      start: 730
+      side: B
+  source: https://efilmy.bandcamp.com/album/3-way-split-us-p-lm-russia-efil-malaysia-saatleri-ayarlama-enstit-s-turkey
+  with_links:
+  - name: EF'IL
+    slug: ef-il
+  - name: Us Pàlm
+    slug: null
+live: []
+members:
+- name: Enes Tüfekçi
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Ergin Tarakçı
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+- name: Coşkun Yüce
+  id: null
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Ria
+    slug: ria
+connected:
+- name: Ria
+  slug: ria
+  via:
+  - Coşkun Yüce
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Saatleri+Ayarlama+Enstit%C3%BCs%C3%BC
+- label: Bandcamp
+  url: https://saatleriayarlamaenst.bandcamp.com

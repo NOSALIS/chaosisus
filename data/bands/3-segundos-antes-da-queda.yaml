@@ -1,0 +1,148 @@
+name: 3 Segundos Antes da Queda
+slug: 3-segundos-antes-da-queda
+aka:
+- 3 Segundos Antes Da Queda
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: Brazil
+country_code: BR
+city: Brasília
+region: null
+geo:
+  lat: -15.7797
+  lon: -47.9297
+formed: 2005
+formed_basis: source
+ended: null
+status: inactive
+status_basis: source
+periods:
+- - 2005
+  - 2008
+- - 2012
+  - 2012
+description: 3 Segundos Antes da Queda was a screamo band from Brasília.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/3+Segundos+Antes+da+Queda/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/21f87dfbb4f5448ab94f73c5cd1e9c0d.jpg
+  width: 1280
+  height: 960
+  page: https://www.last.fm/music/3+Segundos+Antes+da+Queda
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/12988044-3-Segundos-Antes-Da-Queda
+releases:
+- title: 3 Segundos Antes Da Queda
+  type: lp
+  year: 2009
+  with: []
+  cover:
+    url: https://i.discogs.com/7BHuuLmMxgfZzTJ3Kr1B4bSHNiRa3-KjOy1vw7mb3GU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDg5/MTMzLTE2ODQxODE0/MzEtNjAyMi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=5aOMXV2M5tY
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5aOMXV2M5tY
+    tracks:
+    - title: Eu, Takezo, Dostoiévski e Você
+      start: 0
+    - title: Saudades
+      start: 269
+    - title: A Carta
+      start: 472
+    - title: Don Quixote De La Mancha
+      start: 564
+    - title: Untitled
+      start: 805
+    - title: Untitled
+      start: 986
+    - title: Individualismo
+      start: 1228
+    - title: O Que Disse?
+      start: 1397
+    - title: Pensar e Sentir
+      start: 1479
+    - title: Tres Você = Zero Eu
+      start: 1651
+    - title: Untitled (Bonus Track)
+      start: 1934
+    - title: Untitled (Bonus Track)
+      start: 2115
+  source: https://www.discogs.com/release/27089133-3-SADQ-3-Segundos-Antes-Da-Queda
+  with_links: []
+live: []
+members:
+- name: Tico
+  id: discogs:12988098
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: 2007–2008
+  also: []
+- name: Guilherme Mazzaro
+  id: discogs:12988161
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: André Duarte
+  id: discogs:12991887
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Pedro Paulo
+  id: discogs:12991899
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: 2005–2008
+  also: []
+- name: Christian Bueno
+  id: discogs:12991890
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: 2006–2007
+  also: []
+- name: Laergele
+  id: discogs:12991893
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: '2006'
+  also: []
+- name: Mirzan Duarte
+  id: discogs:12991896
+  status: former
+  roles:
+  - drums
+  - vocals
+  years: '2005'
+  also: []
+connected: []
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/4c46b486-1856-4acb-bcc5-a1859dd21ae8
+- label: Last.fm
+  url: https://www.last.fm/music/3+Segundos+Antes+da+Queda
+- label: Discogs
+  url: https://www.discogs.com/artist/12988044-3-Segundos-Antes-Da-Queda
+status_note: null

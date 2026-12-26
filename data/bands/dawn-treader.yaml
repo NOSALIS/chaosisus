@@ -1,0 +1,245 @@
+name: Dawn Treader
+slug: dawn-treader
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- blackened
+country: United States
+country_code: US
+city: Baltimore
+region: Maryland
+geo:
+  lat: 39.2904
+  lon: -76.6122
+formed: 2002
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Deconstructing The Coffin (2006)'
+periods: null
+description: American emo-hardcore band from Baltimore, Maryland.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/2173716-Dawn-Treader
+photo:
+  url: https://i.discogs.com/hdPD8sUJYz9wPx-fip8xQw6L2eJzLksWtj8glPl8Hrs/rs:fit/g:sm/q:90/h:334/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIxNzM3/MTYtMTc0MTY1NDE0/MC0xMzk1LmpwZWc.jpeg
+  width: 500
+  height: 334
+  page: https://www.discogs.com/artist/2173716-Dawn-Treader
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/2173716-Dawn-Treader
+releases:
+- title: Dawn Treader
+  type: lp
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/-xR2EsXA3VFT4W1EFv31N90MSl8HTech5Yk0QFUg3tg/rs:fit/g:sm/q:90/h:503/w:567/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMDY1/MDItMTc1MjE4NjEw/NS05NTE3LmpwZWc.jpeg
+    width: 567
+    height: 503
+  listen:
+    url: https://dawntreader.bandcamp.com/album/dawn-treader
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3727356640
+  source: https://dawntreader.bandcamp.com/album/dawn-treader
+  with_links: []
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Fall On Deaf Years
+  cover:
+    url: https://i.discogs.com/LM3HWMomt7wVnPzOJRekGA_TEBpfQY7Nu1Mw_GC_ZpI/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODU1/MzctMTc0MDMzNzMz/MC0zODUxLmpwZWc.jpeg
+    width: 597
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=rVUZf7bT2C4
+    platform: youtube
+    embed:
+      type: youtube
+      video: rVUZf7bT2C4
+    tracks:
+    - title: Dawn Treader - You're Waiting For The Clock To Save You (And It's Laughing In Your Face)
+      start: 0
+    - title: Fall On Deaf Years - The Studded Belt That Saved The Day
+      start: 240
+    - title: Fall On Deaf Years - Plastic Faces
+      start: 424
+  source: https://www.discogs.com/release/2785537-Dawn-Treader-Fall-On-Deaf-Years-Dawn-Treader-Fall-On-Deaf-Years
+  with_links:
+  - name: Fall On Deaf Years
+    slug: fall-on-deaf-years
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - D'amore
+  cover:
+    url: https://f4.bcbits.com/img/a1075692374_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://dawntreader.bandcamp.com/album/split-w-damore
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3331251925
+      track: 1233762210
+  source: https://www.discogs.com/release/6714637-Dawn-Treader-Damore-Dawn-Treader-Damore
+  with_links:
+  - name: D'amore
+    slug: d-amore
+- title: Deconstructing The Coffin
+  type: lp
+  year: 2006
+  with: []
+  cover:
+    url: https://i.discogs.com/9mhrd9UUAw78IbyD9UTR8gJbVY7kiHGM9fLC2Uc0tlU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzAz/MzA3LTE3ODIyNTE2/MzEtNzM4Mi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://dawntreader.bandcamp.com/album/deconstructing-the-coffin
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1593732789
+  source: https://dawntreader.bandcamp.com/album/deconstructing-the-coffin
+  with_links: []
+live:
+- title: Dawn Treader - 08/08/2010 - Tournament of Warriors - Allston, MA (live, full set)
+  url: https://www.youtube.com/watch?v=n_Phf87r76Q
+  channel: Some Old Boston Gigs
+  kind: full_set
+  year: 2010
+  seconds: 1431
+  views: 69
+  embed:
+    type: youtube
+    video: n_Phf87r76Q
+- title: Dawn Treader live at the Wilde Times Cafe
+  url: https://www.youtube.com/watch?v=jqkSGvqd8HM
+  channel: aaalvinnn
+  kind: full_set
+  year: 2011
+  seconds: 1660
+  views: 551
+  embed:
+    type: youtube
+    video: jqkSGvqd8HM
+members:
+- name: Danny Costa
+  id: discogs:1474902
+  status: current
+  roles:
+  - guitar
+  - vocals
+  - noise
+  years: null
+  also:
+  - name: L'Acephale
+    slug: null
+  - name: Nux Vomica
+    slug: null
+  - name: Unexamine
+    slug: null
+  - name: Rohit
+    slug: null
+  - name: The Squints
+    slug: null
+  - name: Full Metal Confused
+    slug: null
+  - name: Amon Duul III
+    slug: null
+  - name: Bluebird
+    slug: bluebird
+  - name: Impact Stain
+    slug: null
+- name: Al Charity
+  id: discogs:2204354
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Bezout's Identity
+    slug: null
+  - name: Hobis
+    slug: null
+  - name: The Summer We Went West
+    slug: null
+  - name: Shat Shorts
+    slug: null
+- name: Brandon Korch
+  id: discogs:2204356
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Monument
+    slug: null
+  - name: Hobis
+    slug: null
+  - name: Shat Shorts
+    slug: null
+  - name: Polyon
+    slug: null
+  - name: Pilau
+    slug: null
+- name: Jeremy Flynn
+  id: discogs:2204357
+  status: current
+  roles:
+  - vocals
+  - keyboards
+  - guitar
+  years: null
+  also:
+  - name: Hobis
+    slug: null
+  - name: The Summer We Went West
+    slug: null
+- name: Justin Loys
+  id: discogs:2568407
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Mind As Prison
+    slug: null
+  - name: Scum Again
+    slug: null
+  - name: The Squints
+    slug: null
+- name: Lizzy Cowan
+  id: discogs:3268371
+  status: current
+  roles:
+  - cello
+  years: null
+  also: []
+- name: Ganesh Kumarachandran
+  id: discogs:3268372
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: The Squints
+    slug: null
+connected:
+- name: bluebird
+  slug: bluebird
+  via:
+  - Danny Costa
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/2173716-Dawn-Treader

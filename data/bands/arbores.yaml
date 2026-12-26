@@ -1,0 +1,78 @@
+name: Árbores
+slug: arbores
+aka: []
+genres:
+- screamo
+tags: []
+country: Spain
+country_code: ES
+city: Pontevedra
+region: null
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Árbores is a DIY band from Galicia, Spain.
+description_source:
+  label: Bandcamp
+  url: https://arbores.bandcamp.com
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/arbores-86d5572c0e291042.jpg
+  width: 480
+  height: 640
+  page: https://www.instagram.com/arborescrust/
+  credit: via @arborescrust
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://arbores.bandcamp.com
+releases:
+- title: Destruír
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2613873177_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://arbores.bandcamp.com/track/destru-r
+    platform: bandcamp
+  source: https://arbores.bandcamp.com/track/destru-r
+live: []
+members:
+- name: Javi
+  id: null
+  status: current
+  roles:
+  - drums
+  - synthesizer
+  years: null
+  also: []
+- name: Esteban
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Melo
+  id: null
+  status: current
+  roles:
+  - guitar
+  - bass
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/%C3%81rbores
+- label: Bandcamp
+  url: https://arbores.bandcamp.com

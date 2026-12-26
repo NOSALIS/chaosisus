@@ -1,0 +1,88 @@
+name: psycho$uicidepost
+slug: psycho-uicidepost
+aka: []
+genres:
+- emoviolence
+tags: []
+country: China
+country_code: CN
+city: Guangzhou
+region: null
+geo:
+  lat: 23.1167
+  lon: 113.25
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: psycho$uicidepost play skramz, emoviolence and alternative hardcore from Guangzhou, China.
+description_source:
+  label: Bandcamp
+  url: https://psychosuicidepost.bandcamp.com/album/suicidal-on-the-thursday
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/psycho-uicidepost-84ef6d2796f1e0d7.jpg?v=84ef6d2796f1e0d7
+  width: 480
+  height: 640
+  page: https://www.instagram.com/nadapsychosuicidepost/
+  credit: null
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://psychosuicidepost.bandcamp.com
+releases:
+- title: suicidal on the Thursday
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1574562058_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://psychosuicidepost.bandcamp.com/album/suicidal-on-the-thursday
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1224472163
+      track: 3633103151
+  source: https://psychosuicidepost.bandcamp.com/album/suicidal-on-the-thursday
+  with_links: []
+live: []
+members:
+- name: Nada
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Jimmy
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Uni
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Black
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/psycho%24uicidepost
+- label: Bandcamp
+  url: https://psychosuicidepost.bandcamp.com

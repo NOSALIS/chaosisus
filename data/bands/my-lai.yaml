@@ -1,0 +1,207 @@
+name: My Lai
+slug: my-lai
+aka: []
+genres:
+- screamo
+- emo
+tags: []
+country: United States
+country_code: US
+city: Chicago
+region: Illinois
+geo:
+  lat: 41.85
+  lon: -87.65
+formed: 1996
+formed_basis: source
+ended: 1999
+status: inactive
+status_basis: source
+periods:
+- - 1996
+  - 1999
+description: My Lai was a post-hardcore band formed in Chicago, Illinois, in 1996. They took their name from the My Lai massacre during the Vietnam War.
+description_source:
+  label: DuPage County Hardcore archive
+  url: https://dupagecountyhardcore.bandcamp.com/album/31668
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3bed42e266af4b162a54b44aabc03744.jpg
+  width: 600
+  height: 409
+  page: https://www.last.fm/music/My+Lai
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1562008-My-Lai-2
+releases:
+- title: demo
+  type: ep
+  year: 1996
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/mnv0sxkp-GU/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=mnv0sxkp-GU
+    platform: youtube
+    embed:
+      type: youtube
+      video: mnv0sxkp-GU
+    tracks:
+    - title: Oath
+      start: 0
+    - title: Question of Image
+      start: 133
+    - title: 3/16/68
+      start: 249
+  source: https://www.youtube.com/watch?v=mnv0sxkp-GU
+  with_links: []
+- title: Pony Soldier
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.discogs.com/MeHwW3FWzbM9ZBVjmvpg3OBgnlLKmWBMm4KiRAjN7YY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODY3/ODAtMTM1OTQzMDY3/MS03NTI5LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=ZO9QBwtU5RA
+    platform: youtube
+    embed:
+      type: youtube
+      video: ZO9QBwtU5RA
+    tracks:
+    - title: Pony Soldier
+      start: 0
+    - title: Husk
+      start: 122
+    - title: American Rollback Conspiracy
+      start: 210
+    - title: Image
+      start: 331
+  source: https://www.discogs.com/master/3256969-My-Lai-2-Pony-Soldier
+  with_links: []
+- title: Learn... Forget... Re-Learn
+  type: lp
+  year: 1998
+  with: []
+  cover:
+    url: https://i.discogs.com/EW8121wMWd2dY5wU0-cVVSRGr-gDZeu1S5wn8CElFK8/rs:fit/g:sm/q:90/h:245/w:245/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MDM2/NTYtMTM2NjczNTg1/NC05ODc1LmpwZWc.jpeg
+    width: 245
+    height: 245
+  listen:
+    url: https://www.youtube.com/watch?v=Un2QTQ_AG1U
+    platform: youtube
+    embed:
+      type: youtube
+      video: Un2QTQ_AG1U
+    tracks:
+    - title: Diving Bell
+      start: 0
+    - title: Heap
+      start: 57
+    - title: Saints / In Context
+      start: 168
+    - title: The Winner
+      start: 248
+    - title: Input Versus Output
+      start: 360
+    - title: Twenty / Twenty
+      start: 443
+    - title: Ceiling
+      start: 666
+    - title: Rock Paper Scissors
+      start: 775
+    - title: Braille
+      start: 808
+    - title: Special Opportunities Program
+      start: 917
+  source: https://www.discogs.com/master/548243-My-Lai-2-Learn-Forget-Re-Learn
+  with_links: []
+- title: My Lai
+  type: ep
+  year: 1999
+  with: []
+  cover:
+    url: https://i.discogs.com/2HkiCDy1CNZM-clyLUsy4cyeUxMlQCeMVEOJuyWwGbY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMjkw/MDEtMTY1NjUyNjM3/Mi0xNTcyLmpwZWc.jpeg
+    width: 594
+    height: 600
+  listen:
+    url: https://dupagecountyhardcore.bandcamp.com/album/my-lai
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2838831894
+      track: 3352413606
+  source: https://www.discogs.com/master/3255400-My-Lai-2-My-Lai
+  with_links: []
+live: []
+members:
+- name: Patrick Scott
+  id: discogs:448191
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: V.Reverse
+    slug: null
+  - name: Killsadie
+    slug: null
+  - name: 97-Shiki
+    slug: null
+  - name: Locks
+    slug: null
+  - name: Weather
+    slug: null
+- name: Pat Kenneally
+  id: discogs:517056
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Quatro
+    slug: null
+- name: Josh Elmore
+  id: discogs:590761
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: 7000 Dying Rats
+    slug: null
+  - name: Cattle Decapitation
+    slug: null
+- name: Zach Fiocca
+  id: discogs:1557909
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: 7000 Dying Rats
+    slug: null
+  - name: All Leather
+    slug: null
+- name: Brian Peterson
+  id: discogs:1557913
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: 7000 Dying Rats
+    slug: null
+  - name: Punjab
+    slug: null
+  - name: International Hoodwink
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/My+Lai
+- label: Discogs
+  url: https://www.discogs.com/artist/1562008-My-Lai-2

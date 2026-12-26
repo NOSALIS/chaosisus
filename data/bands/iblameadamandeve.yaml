@@ -1,0 +1,55 @@
+name: Iblameadamandeve
+slug: iblameadamandeve
+aka: []
+genres:
+- screamo
+tags: []
+country: United States
+country_code: US
+city: Fayetteville
+region: North Carolina
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: last_release
+status_note: 'latest record: natural disasters (2024)'
+periods: null
+description: Iblameadamandeve, a screamo band from Fayetteville, United States.
+description_source: null
+photo: null
+links: []
+releases:
+- title: natural disasters
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/s30GjqHTA8o/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=s30GjqHTA8o
+    platform: youtube
+    embed:
+      type: youtube
+      video: s30GjqHTA8o
+    tracks:
+    - title: Intro
+      start: 0
+    - title: Haha gotcha ear
+      start: 26
+    - title: Put liquor in your morning tea fuck coffee
+      start: 100
+    - title: No coming back
+      start: 205
+    - title: Justified violence
+      start: 305
+  source: https://www.youtube.com/watch?v=s30GjqHTA8o
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Iblameadamandeve

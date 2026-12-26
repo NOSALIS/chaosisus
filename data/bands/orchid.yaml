@@ -1,0 +1,599 @@
+name: Orchid
+slug: orchid
+aka:
+- orchid
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Amherst
+region: Massachusetts
+geo:
+  lat: 42.3672
+  lon: -72.5185
+formed: 1997
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 1997
+  - 2002
+- - 2024
+  - null
+description: Orchid is a screamo band from Amherst, Massachusetts. Their original run lasted from 1997 to 2002. They returned for a tour in 2024, their first shows in 22 years.
+description_source:
+  label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Orchid_%28screamo_band%29
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Orchid_-_Stierch.jpg
+  width: 895
+  height: 928
+  page: https://commons.wikimedia.org/wiki/File:Orchid_-_Stierch.jpg
+  credit: Sarah Stierch
+  license: CC BY 4.0
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/686010
+releases:
+- title: We Hate You
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/8eb66027-c937-49b0-99f3-039eb32945cb/42471982493-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=WmyIXUgdrfE
+    platform: youtube
+    embed:
+      type: youtube
+      video: WmyIXUgdrfE
+    tracks:
+    - title: Consumed
+      start: 0
+    - title: 36 Day Syndrome
+      start: 143
+    - title: Angel
+      start: 245
+    - title: Stagnant
+      start: 360
+    - title: A Written Apology
+      start: 522
+    - title: Pledge
+      start: 645
+    - title: Whole Lotta Love (Led Zeppelin cover)
+      start: 740
+  source: https://musicbrainz.org/release-group/73397024-9600-49db-bc1e-f2e2e69f62b0
+  with_links: []
+- title: Orchid
+  type: ep
+  year: 1998
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/2fc123de-f5b1-403d-8be9-6ac50ebbf656/33120032611-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=5lzw-kb_GHs
+    platform: youtube
+    embed:
+      type: youtube
+      video: 5lzw-kb_GHs
+    tracks:
+    - title: Mean S.O.B
+      start: 0
+      side: A
+    - title: Day Syndrome
+      start: 58
+      side: A
+    - title: O.S.K
+      start: 160
+      side: A
+    - title: Stagnant
+      start: 300
+      side: B
+    - title: Hit The Ground
+      start: 462
+      side: B
+  source: https://musicbrainz.org/release-group/eb4fc36a-9809-30a1-9911-37c263079dfd
+  with_links: []
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Encyclopedia of American Traitors
+  cover:
+    url: https://coverartarchive.org/release/73082309-ab02-4a5f-8260-b0b9d50b32d1/13263108415-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=JLN_mx-Gy5A
+    platform: youtube
+    embed:
+      type: youtube
+      video: JLN_mx-Gy5A
+    tracks:
+    - title: Orchid - The easy one
+      start: 0
+    - title: Orchid - Angel
+      start: 73
+    - title: Orchid - Notes from a smoothtalker
+      start: 178
+    - title: Encyclopedia of American Traitors - Sangre por pan
+      start: 270
+    - title: Encyclopedia of American Traitors - Pildoras amargas
+      start: 390
+  source: https://musicbrainz.org/release-group/3f0123b3-4745-340a-a2de-170eb9591290
+  with_links:
+  - name: Encyclopedia of American Traitors
+    slug: encyclopedia-of-american-traitors
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Pig Destroyer
+  cover:
+    url: https://coverartarchive.org/release/7174bf7b-5c55-48b3-b081-480378446e31/4540811537-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=QndMVqxJ6OQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: QndMVqxJ6OQ
+    tracks:
+    - title: ORCHID - Consumed
+      start: 0
+    - title: ORCHID - A Written Apology
+      start: 131
+    - title: ORCHID - Pledge
+      start: 245
+    - title: PIG DESTROYER - Delusional Supremacy
+      start: 331
+    - title: PIG DESTROYER - Alcatraz Metaphors
+      start: 356
+    - title: PIG DESTROYER - Treblinka
+      start: 386
+    - title: PIG DESTROYER - Seven and Thirteen
+      start: 409
+    - title: PIG DESTROYER - Scouring the Wreckage
+      start: 431
+    - title: PIG DESTROYER - Suicide Through Decay
+      start: 476
+    - title: PIG DESTROYER - Torquemada
+      start: 537
+    - title: PIG DESTROYER - Frailty in Numbers
+      start: 571
+  source: https://musicbrainz.org/release-group/9cf9dc1d-907e-3064-9a56-b715bf49f445
+  with_links:
+  - name: Pig Destroyer
+    slug: null
+- title: Chaos Is Me
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/6c8278ba-5629-44d8-a4d0-cedd9cd73572/3504212117-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/playlist?list=OLAK5uy_nN-CQbEGQowwepEB6Vr12Br-hXFOAxbfk
+    platform: youtube
+    embed:
+      type: youtube
+      playlist: OLAK5uy_nN-CQbEGQowwepEB6Vr12Br-hXFOAxbfk
+    tracks:
+    - title: Le Désordre, C'est Moi
+      seconds: 126
+    - title: Aesthetic Dialectic
+      seconds: 103
+    - title: In G and E
+      seconds: 58
+    - title: New Jersey Vs. Valhalla
+      seconds: 133
+    - title: Weekend at the Fire Academy
+      seconds: 57
+    - title: Framecode
+      seconds: 96
+    - title: The Action Index
+      seconds: 113
+    - title: Death of a Modernist
+      seconds: 54
+    - title: Boy With No Arms
+      seconds: 113
+    - title: Invasion U.S.A.
+      seconds: 61
+    - title: Epilogue of a Car Crash
+      seconds: 235
+  source: https://musicbrainz.org/release-group/206828c3-0026-31db-8412-655a831f4af2
+  with_links: []
+- title: Split
+  type: split
+  year: 1999
+  with:
+  - Combatwoundedveteran
+  cover:
+    url: https://coverartarchive.org/release/c0310ebf-7ee3-4317-b3ce-03a67cde6f81/13183196625-500.jpg
+    width: 500
+    height: 500
+  listen:
+    url: https://www.youtube.com/watch?v=p9vugSbbFkU
+    platform: youtube
+    embed:
+      type: youtube
+      video: p9vugSbbFkU
+    tracks:
+    - title: Combatwoundedveteran - Economic Downturn With The Kung-Fu Grip
+      start: 0
+    - title: Combatwoundedveteran - Hank Cut His Bowels Again
+      start: 58
+    - title: Combatwoundedveteran - I Talk, You Listen
+      start: 79
+    - title: Combatwoundedveteran - Rocks in a Blender
+      start: 121
+    - title: Combatwoundedveteran - Kill The Translator
+      start: 134
+    - title: Orchid - Eye Gouger
+      start: 176
+    - title: Orchid - Panopticism
+      start: 225
+  source: https://musicbrainz.org/release-group/3a6854fe-8c62-49e2-bb6a-4435ffce5a6a
+  with_links:
+  - name: Combatwoundedveteran
+    slug: combatwoundedveteran
+- title: Dance Tonight! Revolution Tomorrow!
+  type: lp
+  year: 2000
+  with: []
+  cover:
+    url: https://coverartarchive.org/release/a8710c62-7ce1-4118-a89a-6880c59e2265/27986694428-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://chaosisorchid.bandcamp.com/album/dance-tonight-revolution-tomorrow
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2581285985
+  source: https://chaosisorchid.bandcamp.com/album/dance-tonight-revolution-tomorrow
+  with_links: []
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - Jeromes Dream
+  cover:
+    url: https://coverartarchive.org/release/ef4484e3-0038-4bf8-967b-647f32126f9e/23603905863-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=-ISBNTCecR4
+    platform: youtube
+    embed:
+      type: youtube
+      video: -ISBNTCecR4
+    tracks:
+    - title: Jeromes Dream - It's Right Where You Said It Would Be
+      start: 0
+    - title: Jeromes Dream - I'm Reminded Of A Kid Who Used To Stomp Bugs
+      start: 51
+    - title: Jeromes Dream -  A Well Documented Case Of Severe Autism
+      start: 120
+    - title: Jeromes Dream - My Most Recent Left Right Brain Argument
+      start: 209
+    - title: Orchid - New Ideas In Mathematics
+      start: 353
+    - title: Orchid - Beautification Committee
+      start: 487
+    - title: Orchid - Ding Dong Dead
+      start: 543
+    - title: Orchid -  Mono Vs. Stereo
+      start: 613
+  source: https://musicbrainz.org/release-group/405e6fca-03fd-39e6-8379-7696d03e22f3
+  with_links:
+  - name: Jeromes Dream
+    slug: jeromes-dream
+- title: Split
+  type: split
+  year: 2000
+  with:
+  - The Red Scare
+  cover:
+    url: https://coverartarchive.org/release/588dd814-65fa-41b6-9d19-468182220c9a/38607778573-1200.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://www.youtube.com/watch?v=cHQHAW5by4Q
+    platform: youtube
+    embed:
+      type: youtube
+      video: cHQHAW5by4Q
+    tracks:
+    - title: Orchid - Lucky 13
+      start: 0
+    - title: Orchid - Intelligable audio
+      start: 37
+    - title: Orchid - She has a cold cold heart
+      start: 92
+    - title: Red Scare - Sequenced for explosion
+      start: 206
+  source: https://musicbrainz.org/release-group/de7cd125-c15a-3c53-924e-9242f91ba296
+  with_links:
+  - name: The Red Scare
+    slug: null
+- title: Orchid
+  type: lp
+  year: 2001
+  with: []
+  cover:
+    url: https://i.discogs.com/C7lwWqkOjijQyTTFWwGVT4al28-N6VhrdzmK080oKk4/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTQw/NTUtMTQ5NjExMTIy/MS0zNTc5LmpwZWc.jpeg
+    width: 600
+    height: 592
+  listen:
+    url: https://www.youtube.com/watch?v=w9nMr9HmXHM
+    platform: youtube
+    embed:
+      type: youtube
+      video: w9nMr9HmXHM
+    tracks:
+    - title: Amherst Pandemonium (Part 1)
+      start: 0
+    - title: Amherst Pandemonium (Part 2)
+      start: 57
+    - title: Chaos Ain't Me
+      start: 105
+    - title: Loft Party
+      start: 135
+    - title: I Wanna Fight
+      start: 304
+    - title: A Visit From Dr. Goodsex
+      start: 352
+    - title: We Love Prison
+      start: 431
+    - title: Fashion Meets Passion
+      start: 545
+    - title: Trail Of The Unkown Body (Instrumental)
+      start: 594
+    - title: Class Pictures
+      start: 750
+    - title: No, We Don't Have Any More T-shirts
+      start: 788
+    - title: Dissadents In Love
+      start: 834
+    - title: Flip The Tape
+      start: 901
+    - title: Anals Nin By Numbers
+      start: 928
+    - title: Tigers
+      start: 983
+    - title: Let's Commodify Sexuality
+      start: 985
+    - title: Discourse Of Desire
+      start: 1184
+    - title: None More Black
+      start: 1245
+    - title: Impersonating Martin Rev
+      start: 1411
+  source: https://www.discogs.com/master/92961-Orchid-3-Orchid
+  with_links: []
+- title: This Is Not An Erect, All-Red Neon Body
+  type: split
+  year: 2005
+  with:
+  - Combatwoundedveteran
+  - SCROTUM GRINDER
+  cover:
+    url: https://f4.bcbits.com/img/a2543909597_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://combatwoundedveteran.bandcamp.com/album/this-is-not-an-erect-all-red-neon-body
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1856007305
+      track: 3749341602
+  source: https://combatwoundedveteran.bandcamp.com/album/this-is-not-an-erect-all-red-neon-body
+  with_links:
+  - name: Combatwoundedveteran
+    slug: combatwoundedveteran
+  - name: SCROTUM GRINDER
+    slug: null
+live:
+- title: Orchid - Live at The Drake, Amherst [2024-05-05]
+  url: https://www.youtube.com/watch?v=OZOZzzxOxGo
+  channel: Red Dot Recordings
+  kind: full_set
+  year: 2024
+  seconds: 3686
+  views: 61082
+  embed:
+    type: youtube
+    video: OZOZzzxOxGo
+- title: Orchid - live - 1/16/00 Killtime - Philadelphia, PA
+  url: https://www.youtube.com/watch?v=slt02W4J6bg
+  channel: Badorties
+  kind: full_set
+  year: 2000
+  seconds: 1193
+  views: 82273
+  embed:
+    type: youtube
+    video: slt02W4J6bg
+- title: 'Orchid - Last Show Ever (Full Set) 7/9/02: Cambridge, MA'
+  url: https://www.youtube.com/watch?v=OTdt-PbcYZY
+  channel: lanvids
+  kind: full_set
+  year: 2002
+  seconds: 2172
+  views: 155354
+  embed:
+    type: youtube
+    video: OTdt-PbcYZY
+- title: Orchid Live at Louis st house in New Brunswick NJ 8/3/1998
+  url: https://www.youtube.com/watch?v=aW_BGdaD1PU
+  channel: timmorrisvideos
+  kind: full_set
+  year: 1998
+  seconds: 896
+  views: 82378
+  embed:
+    type: youtube
+    video: aW_BGdaD1PU
+- title: orchid live at ungdomshuset, copenhagen, DK (2001) full set
+  url: https://www.youtube.com/watch?v=fzpDxFojVbo
+  channel: Holy Molar
+  kind: full_set
+  year: 2001
+  seconds: 2128
+  views: 47320
+  embed:
+    type: youtube
+    video: fzpDxFojVbo
+- title: Orchid (Full Set) Part 1
+  url: https://www.youtube.com/watch?v=uHDPxLHtZuw
+  channel: markwicks
+  kind: full_set
+  year: 2006
+  seconds: 600
+  views: 21492
+  embed:
+    type: youtube
+    video: uHDPxLHtZuw
+members:
+- name: Jayson Green
+  id: discogs:751217
+  status: current
+  roles:
+  - vocals
+  - keyboards
+  - percussion
+  years: 1997–2002, 2024–present
+  also:
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Violent Bullshit
+    slug: violent-bullshit
+  - name: Panthers
+    slug: null
+  - name: Cheeseburger
+    slug: null
+  - name: All I Ask
+    slug: all-i-ask
+- name: Will Killingsworth
+  id: discogs:495765
+  status: current
+  roles:
+  - guitar
+  - keyboards
+  years: 1997–2002, 2024–present
+  also:
+  - name: Ampere
+    slug: ampere
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Laceration
+    slug: null
+  - name: Vaccine
+    slug: null
+  - name: Bucket Full Of Teeth
+    slug: null
+  - name: Failures
+    slug: null
+  - name: The Toll
+    slug: null
+  - name: Complaints
+    slug: null
+  - name: No Faith
+    slug: null
+  - name: Won't Belong
+    slug: null
+  - name: Longings
+    slug: null
+  - name: Demonbrother
+    slug: null
+- name: Jeffrey Salane
+  id: discogs:751215
+  status: current
+  roles:
+  - drums
+  - percussion
+  years: 1997–2002, 2024–present
+  also:
+  - name: Panthers
+    slug: null
+- name: Brad Wallace
+  id: discogs:1444925
+  status: current
+  roles:
+  - bass
+  - guitar
+  years: 1997–1999, 2024–present
+  also:
+  - name: Transistor Transistor
+    slug: transistor-transistor
+  - name: Wolves
+    slug: wolves
+  - name: Versoma
+    slug: null
+  - name: Bucket Full Of Teeth
+    slug: null
+  - name: Hells
+    slug: null
+- name: Geoff Garlock
+  id: discogs:751214
+  status: current
+  roles:
+  - bass
+  years: 1999–2002, 2024–present
+  also:
+  - name: Ritual Mess
+    slug: ritual-mess
+  - name: Panthers
+    slug: null
+  - name: All I Ask
+    slug: all-i-ask
+  - name: Low Estate
+    slug: null
+connected:
+- name: Ritual Mess
+  slug: ritual-mess
+  via:
+  - Jayson Green
+  - Will Killingsworth
+  - Geoff Garlock
+- name: Ampere
+  slug: ampere
+  via:
+  - Will Killingsworth
+- name: Transistor Transistor
+  slug: transistor-transistor
+  via:
+  - Brad Wallace
+- name: Violent Bullshit
+  slug: violent-bullshit
+  via:
+  - Jayson Green
+- name: Wolves
+  slug: wolves
+  via:
+  - Brad Wallace
+- name: All I Ask
+  slug: all-i-ask
+  via:
+  - Geoff Garlock
+  - Jayson Green
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/6cba59a1-6fa4-4d6c-acaf-451c46281d15
+- label: Wikipedia
+  url: https://en.wikipedia.org/wiki/Orchid_%28screamo_band%29
+- label: Discogs
+  url: https://www.discogs.com/artist/686010-Orchid-3

@@ -1,0 +1,84 @@
+name: Imla
+slug: imla
+aka: []
+genres:
+- screamo
+tags: []
+country: Germany
+country_code: DE
+city: Bremen
+region: null
+geo: null
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Post-screamo from Odesa, Ukraine, based in Bremen, Germany.
+description_source:
+  label: Bandcamp
+  url: https://imlascreamo.bandcamp.com
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/imla-013ada63f96d2e76.jpg
+  width: 1080
+  height: 810
+  credit: KRACH
+  license: null
+  page: https://krach.app/en/events/nullgefuege-imla-2026-12-11-haifischbecken
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://imlascreamo.bandcamp.com
+releases:
+- title: Паперовий човник зазнає краху
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4073351178_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://imlascreamo.bandcamp.com/album/-
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 275061655
+  source: https://imlascreamo.bandcamp.com/album/-
+live: []
+members:
+- name: Danylo
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Anastasiia
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Anatolii
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Dmytro
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/imla
+- label: Bandcamp
+  url: https://imlascreamo.bandcamp.com

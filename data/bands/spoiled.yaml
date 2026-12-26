@@ -1,0 +1,100 @@
+name: Spoiled
+slug: spoiled
+aka:
+- SPOILED
+genres:
+- screamo
+tags:
+- post-hardcore
+country: Cyprus
+country_code: CY
+city: Berlin
+region: null
+geo: null
+formed: 2015
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: AV_Syndrome_0.1 (2019)'
+periods: null
+description: Spoiled played emo-hardcore and screamo. They formed in Limassol, Cyprus, and later moved to Berlin.
+description_source:
+  label: Band interview in IDIOTEQ
+  url: https://idioteq.com/mathy-chaotic-hardcore-screamo-act-spoiled-premiere-striking-debut-ep-listen/
+photo:
+  url: https://i.discogs.com/iWfrBHUhz8XepuAPL4kq_vw3TyVZWy7ZKidWcAi7ORo/rs:fit/g:sm/q:90/h:403/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTczMDA1/NjItMTc2OTU0NzI4/My04NTU5LnBuZw.jpeg
+  width: 599
+  height: 403
+  page: https://www.discogs.com/artist/7300562-Spoiled-7
+  credit: Discogs
+links:
+- label: bandcamp
+  url: https://avsyndrome.bandcamp.com
+releases:
+- title: AV_Syndrome_0.1
+  type: ep
+  year: 2019
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1530370520_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://larry187.bandcamp.com/album/av-syndrome-0-1
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2019012399
+      track: 96687187
+  source: https://larry187.bandcamp.com/album/av-syndrome-0-1
+  with_links: []
+live: []
+members:
+- name: Alex M
+  id: null
+  status: unknown
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Soastasphrenas
+    slug: soastasphrenas
+  - name: MπΤΜΚ (ΜPTMK)
+    slug: m-ptmk
+- name: Markos
+  id: null
+  status: unknown
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Soastasphrenas
+    slug: soastasphrenas
+- name: Chris
+  id: null
+  status: unknown
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Soastasphrenas
+    slug: soastasphrenas
+connected:
+- name: Soastasphrenas
+  slug: soastasphrenas
+  via:
+  - Alex M
+  - Markos
+  - Chris
+- name: MπΤΜΚ (ΜPTMK)
+  slug: m-ptmk
+  via:
+  - Alex M
+sources:
+- label: MusicBrainz
+  url: https://musicbrainz.org/artist/7fe69fcc-feeb-4f58-9af7-e607187e0d73
+- label: Discogs
+  url: https://www.discogs.com/artist/7300562-Spoiled-7
+- label: Bandcamp
+  url: https://avsyndrome.bandcamp.com

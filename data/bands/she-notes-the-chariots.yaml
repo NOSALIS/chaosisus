@@ -1,0 +1,119 @@
+name: She Notes The Chariots
+slug: she-notes-the-chariots
+aka:
+- SHE NOTES THE CHARIOTS
+- Shenotesthechariots
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: St. Louis
+region: Missouri
+geo:
+  lat: 38.6273
+  lon: -90.1979
+formed: 2002
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Winter Demo (2002)'
+periods: null
+description: She Notes The Chariots was a fairly short-lived emoviolence/screamo band from St. Louis, Missouri. Derek Button and Matt Tenney started playing together in fall 2001, took a break, then decided to regroup after meeting again at a show.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/7580343-She-Notes-The-Chariots
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/01dd2bd1e28148d1b5f5a9f2f827933a.jpg
+  width: 612
+  height: 405
+  page: https://www.last.fm/music/She+Notes+The+Chariots
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/7580343-She-Notes-The-Chariots
+releases:
+- title: Winter Demo
+  type: ep
+  year: 2002
+  with: []
+  cover:
+    url: https://i.discogs.com/CRnmbqxy9PlX7tWHv1V4Cz21QBuqyLy3T01JJSjCXJI/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjU0/NzU5LTE2NzI3NzU0/MjAtMTk4Ny5qcGVn.jpeg
+    width: 600
+    height: 590
+  listen:
+    url: https://www.youtube.com/watch?v=3nAZ3eYVbFs
+    platform: youtube
+    embed:
+      type: youtube
+      video: 3nAZ3eYVbFs
+    tracks:
+    - title: Intro
+      start: 0
+    - title: I'm So Fucking Ecstatic I Wanna Dance
+      start: 116
+    - title: Gun Slingin' In The Masquerade Ballroom
+      start: 305
+    - title: Jamie Lee Curtis Dead In A Field
+      start: 462
+    - title: The President Has Been Kidnapped By Ninjas... Are You A Bad Enough Dude To Rescue The President?
+      start: 670
+  source: https://www.discogs.com/release/25654759-She-Notes-The-Chariots-Winter-Demo
+  with_links: []
+live: []
+members:
+- name: Drew Button
+  id: discogs:1302139
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Lye By Mistake
+    slug: null
+- name: Derek Button
+  id: discogs:1302143
+  status: current
+  roles:
+  - vocals
+  years: null
+  also:
+  - name: Lye By Mistake
+    slug: null
+- name: Bryan
+  id: discogs:16416838
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Chris Sommer
+  id: discogs:16416841
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matt Tenney
+  id: discogs:16416844
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Shagy
+  id: discogs:16416847
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/She+Notes+The+Chariots
+- label: Discogs
+  url: https://www.discogs.com/artist/7580343-She-Notes-The-Chariots

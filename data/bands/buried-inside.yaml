@@ -1,0 +1,112 @@
+name: Buried Inside
+slug: buried-inside
+aka: []
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Ottawa
+region: Ontario
+geo:
+  lat: 45.4112
+  lon: -75.6981
+formed: 1999
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+periods: null
+description: Buried Inside was a metalcore band from Ottawa, Ontario.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2026/01/buried-inside-early-work-1997-2001.html
+photo:
+  url: https://blogger.googleusercontent.com/img/a/AVvXsEgvyayOIxZ4TDV_3vl8WTmwVzo9XTQxWS-nXqK_jCC035LHkdSBLF0YHpBgXSI6oquSUgfJz--76HRlMFGD72bvNB7HRo7iSMidXj-OUJeHkS3CYGeyv0L07ADzZJBGZxVCmPw1RnTQujmeh5riserUb0eKpV-fn4mDOWI6Z7j790P75kMpqUA5yeJj6cs
+  width: 512
+  height: 352
+  page: https://canadianwastelandarchives.blogspot.com/2026/01/buried-inside-early-work-1997-2001.html
+  credit: CanadianWasteland Archives
+  reviewed: true
+links: []
+releases:
+- title: In And Of The Self
+  type: lp
+  year: 1999
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/Vf1B2m9SqPU/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=Vf1B2m9SqPU
+    platform: youtube
+    embed:
+      type: youtube
+      video: Vf1B2m9SqPU
+    tracks:
+    - title: Social Skingraft
+      start: 0
+    - title: The Seductive Nature Of Female Sexuality
+      start: 233
+    - title: In And Of The Self
+      start: 464
+    - title: Unendowed Come Join The Party
+      start: 657
+    - title: Eve Of Forever
+      start: 864
+    - title: Along The Edge Of A Straight Razor
+      start: 1126
+    - title: The Transit Gloria Mundi
+      start: 1206
+  source: https://www.youtube.com/watch?v=Vf1B2m9SqPU
+live: []
+members:
+- name: Steve Martin
+  id: discogs:413884
+  status: former
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Mike Godbout
+  id: discogs:418541
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Andrew Tweedy
+  id: discogs:418542
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Nick Shaw
+  id: discogs:418545
+  status: former
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Matias Palacios-Hardy
+  id: discogs:418547
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Emmanuel Sayer
+  id: discogs:1385380
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/277066-Buried-Inside

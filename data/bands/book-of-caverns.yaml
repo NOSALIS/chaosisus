@@ -1,0 +1,87 @@
+name: Book of Caverns
+slug: book-of-caverns
+aka:
+- Book Of Caverns
+genres:
+- screamo
+- emoviolence
+tags:
+- post-rock
+country: Canada
+country_code: CA
+city: Edmonton
+region: Alberta
+geo:
+  lat: 53.5501
+  lon: -113.4687
+formed: 2009
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (2013)'
+periods: null
+description: Book of Caverns formed in 2009, gathering in basements during an Edmonton, Alberta winter. Two of the original six members left, and the rest of the band regrouped with a new guitarist.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Book+of+Caverns/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/1db429341ee54c6fbdc471ca05fabf1b.jpg
+  width: 600
+  height: 398
+  page: https://www.last.fm/music/Book+of+Caverns
+  credit: Last.fm
+links: []
+releases:
+- title: Split
+  type: split
+  year: 2011
+  with:
+  - Todos Caerán
+  - Lizards Have Personalities
+  - Silencio Ahora Silencio
+  cover:
+    url: https://f4.bcbits.com/img/a0215463169_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://todoscaeran.bandcamp.com/album/lizards-have-personalities-silencio-ahora-silencio-todos-caer-n-book-of-caverns-4-way-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 948679664
+      track: 2502603933
+  source: https://todoscaeran.bandcamp.com/album/lizards-have-personalities-silencio-ahora-silencio-todos-caer-n-book-of-caverns-4-way-split
+  with_links:
+  - name: Todos Caerán
+    slug: todos-caeran
+  - name: Lizards Have Personalities
+    slug: lizards-have-personalities
+  - name: Silencio Ahora Silencio
+    slug: silencio-ahora-silencio
+- title: Split
+  type: split
+  year: 2013
+  with:
+  - Coma Regalia
+  cover:
+    url: https://f4.bcbits.com/img/a2438106600_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://itsatraprecords.bandcamp.com/album/split-4
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3168088641
+      track: 591059790
+  source: https://itsatraprecords.bandcamp.com/album/split-4
+  with_links:
+  - name: Coma Regalia
+    slug: coma-regalia
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Book+of+Caverns

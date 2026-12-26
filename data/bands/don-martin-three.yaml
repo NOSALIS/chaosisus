@@ -1,0 +1,87 @@
+name: Don Martin Three
+slug: don-martin-three
+aka: []
+genres:
+- screamo
+tags:
+- emo
+- post-hardcore
+country: United States
+country_code: US
+city: St. Augustine
+region: Florida
+geo: null
+formed: 1995
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+periods: null
+description: Don Martin Three was a hardcore band from St. Augustine, Florida.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2023/03/don-martin-three-discography-1995-1996.html
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/d437242059efa10e872049218ef35a76.jpg
+  width: 1056
+  height: 830
+  page: https://www.last.fm/music/Don+Martin+Three
+  credit: Last.fm
+links: []
+releases:
+- title: Don Martin Three
+  type: lp
+  year: 1996
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/EmMLPI4Ave8/hqdefault.jpg
+    width: 480
+    height: 360
+  listen:
+    url: https://www.youtube.com/watch?v=EmMLPI4Ave8
+    platform: youtube
+    embed:
+      type: youtube
+      video: EmMLPI4Ave8
+    tracks:
+    - start: 0
+      title: Untitled (1)
+    - start: 290
+      title: Untitled (2)
+    - start: 491
+      title: Untitled (3)
+    - start: 671
+      title: Untitled (4)
+    - start: 894
+      title: Untitled (5)
+  source: https://www.youtube.com/watch?v=EmMLPI4Ave8
+live: []
+members:
+- name: Brian Gossman
+  id: discogs:4868627
+  status: former
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Colin McCann
+  id: discogs:4868628
+  status: former
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Dave Middleton
+  id: discogs:9515710
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Don+Martin+Three
+- label: Discogs
+  url: https://www.discogs.com/artist/1278845

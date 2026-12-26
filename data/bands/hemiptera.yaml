@@ -1,0 +1,103 @@
+name: Hemiptera
+slug: hemiptera
+aka:
+- HEMIPTERA
+genres:
+- screamo
+tags:
+- crust
+country: United Kingdom
+country_code: GB
+city: Brighton
+region: null
+geo: null
+formed: 2022
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: Hemiptera is a melodic anarchist crust band from Brighton, England, that uses cello.
+description_source:
+  label: Bandcamp
+  url: https://hemiptera.bandcamp.com/music
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/hemiptera-eb9ea2d71b7ebead.jpg
+  width: 640
+  height: 480
+  page: https://www.youtube.com/watch?v=6Y18TkzWHq0&t=925s
+  credit: tadpole records
+  license: Not stated
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://hemiptera.bandcamp.com
+releases:
+- title: Demo MMXXIV
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0652912235_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://hemiptera.bandcamp.com/album/demo-mmxxiv
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1852004047
+  source: https://hemiptera.bandcamp.com/album/demo-mmxxiv
+- title: until every flag is burned
+  type: lp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0469590831_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shoverec.bandcamp.com/album/until-every-flag-is-burned
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1102724628
+  source: https://shoverec.bandcamp.com/album/until-every-flag-is-burned
+live: []
+members:
+- name: Chris
+  id: discogs:1912297
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Phil
+  id: discogs:6385925
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Maxim
+  id: discogs:11981804
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Francesca
+  id: discogs:17480329
+  status: current
+  roles:
+  - vocals
+  - cello
+  years: null
+  also: []
+connected: []
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/15134990-Hemiptera-2
+- label: Bandcamp
+  url: https://hemiptera.bandcamp.com

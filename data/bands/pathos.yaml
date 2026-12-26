@@ -1,0 +1,132 @@
+name: Pathos
+slug: pathos
+aka: []
+genres:
+- screamo
+tags: []
+country: Singapore
+country_code: SG
+city: Singapore
+region: null
+geo:
+  lat: 1.2897
+  lon: 103.8501
+formed: 2011
+formed_basis: source
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Pathos (2011)'
+periods: null
+description: Pathos is a five piece screamo band from Singapore and they sure have stories to tell.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Pathos/+wiki
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/de530a33fd28495f86007484162a9d0b.jpg
+  width: 960
+  height: 638
+  page: https://www.last.fm/music/Pathos/+images/de530a33fd28495f86007484162a9d0b
+  credit: Last.fm
+links:
+- label: bandcamp
+  url: https://peythos.bandcamp.com
+releases:
+- title: Pathos
+  type: ep
+  year: 2011
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0762020676_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://peythos.bandcamp.com/album/pathos-e-p
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3165817477
+      track: 3839331456
+  source: https://peythos.bandcamp.com/album/pathos-e-p
+  with_links: []
+- title: Consonance
+  type: split
+  year: 2013
+  with:
+  - Sjanse
+  - Blue Friend
+  - Virginia On Duty
+  cover:
+    url: https://i.discogs.com/iQHyDbOCum95Kx2LrS15BkCr83Nn_YI39Fo7NzsCTTM/rs:fit/g:sm/q:90/h:541/w:336/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NDM2/NzUtMTQ2MTcwODU4/Ni04NDkzLmpwZWc.jpeg
+    width: 336
+    height: 541
+  listen:
+    url: https://www.youtube.com/watch_videos?video_ids=-IEBJT496O4,-Y4wTmCoKBI
+    platform: youtube
+    embed:
+      type: youtube
+      video: -IEBJT496O4
+      videos:
+      - -IEBJT496O4
+      - -Y4wTmCoKBI
+    tracks:
+    - title: blue friend - dasai
+      seconds: 218
+    - title: Pathos - Sick Cycle
+      seconds: 245
+  source: https://www.discogs.com/release/8443675-Blue-Friend-Pathos-7-Sjanse-Virginia-On-Duty-Consonance
+  with_links:
+  - name: Sjanse
+    slug: sjanse
+  - name: Blue Friend
+    slug: blue-friend
+  - name: Virginia On Duty
+    slug: virginia-on-duty
+live: []
+members:
+- name: Wall Probo
+  id: discogs:6169820
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: Sjanse
+    slug: sjanse
+  - name: Zainichi!
+    slug: zainichi
+- name: Syed Hafiz
+  id: discogs:6169892
+  status: former
+  roles: []
+  years: null
+  also: []
+- name: Amatos
+  id: discogs:6169930
+  status: former
+  roles: []
+  years: null
+  also:
+  - name: istilah
+    slug: istilah
+  - name: Sjanse
+    slug: sjanse
+connected:
+- name: Sjanse
+  slug: sjanse
+  via:
+  - Wall Probo
+  - Amatos
+- name: istilah
+  slug: istilah
+  via:
+  - Amatos
+  - Wei Xiang
+- name: Zainichi!
+  slug: zainichi
+  via:
+  - Wall Probo
+sources:
+- label: Bandcamp
+  url: https://peythos.bandcamp.com
+- label: Discogs
+  url: https://www.discogs.com/artist/5018371-Pathos-7

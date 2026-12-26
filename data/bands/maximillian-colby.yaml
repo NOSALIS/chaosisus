@@ -1,0 +1,189 @@
+name: Maximillian Colby
+slug: maximillian-colby
+aka: []
+genres:
+- emo
+- screamo
+tags:
+- emo-hardcore
+- post-hardcore
+country: United States
+country_code: US
+city: Harrisonburg
+region: Virginia
+geo:
+  lat: 38.4496
+  lon: -78.8689
+formed: 1994
+formed_basis: first_release
+ended: 1995
+status: inactive
+status_basis: source
+periods: null
+description: Maximillian Colby were a post-punk and proto-screamo band from Virginia in the early 1990s. They mixed noise with melodic passages.
+description_source:
+  label: Bandcamp
+  url: https://maximilliancolby.bandcamp.com
+photo:
+  url: https://f4.bcbits.com/img/0008597451_10.jpg
+  width: 800
+  height: 563
+  page: https://maximilliancolby.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://maximilliancolby.bandcamp.com
+releases:
+- title: Maximillian Colby
+  type: ep
+  year: 1994
+  with: []
+  cover:
+    url: https://i.discogs.com/qBR8wpN7ELtF3tylz6BqRs79wtEYpXtnHuFFhbhoa5I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Nzky/MTEtMTM2ODQ2NTUy/Ny03MTU5LmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=h0pml8Lnq8k
+    platform: youtube
+    embed:
+      type: youtube
+      video: h0pml8Lnq8k
+    tracks:
+    - title: Sparcely
+      start: 0
+    - title: I.T.T.
+      start: 345
+    - title: Sifelaver
+      start: 399
+  source: https://www.discogs.com/master/682338-Maximillian-Colby-Maximillian-Colby
+  with_links: []
+- title: Stereo
+  type: split
+  year: 1994
+  with:
+  - Rye Coalition
+  cover:
+    url: https://i.discogs.com/Vn5FtCDspWYjakouOoJMfoxDo6oysdBi28hTq6c6tdE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjA4/NDgtMTY4NTk5MDEw/OC0zNzMyLmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=raK33ole_Ds
+    platform: youtube
+    embed:
+      type: youtube
+      video: raK33ole_Ds
+    tracks:
+    - title: Maximillian Colby - One Gallon Alda
+      start: 0
+    - title: Rye Coalition - Dover
+      start: 366
+  source: https://www.discogs.com/release/2560848-Maximillian-Colby-Rye-Coalition-Stereo
+  with_links:
+  - name: Rye Coalition
+    slug: null
+- title: Split
+  type: split
+  year: 1995
+  with:
+  - Shotmaker
+  cover:
+    url: https://i.discogs.com/gWsXLJeUq_EHrqJc_-DuAQKaGik-1kUni5NdGZQWn6c/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjUw/MTUtMTY2MjUxOTM5/MC0xNzA3LmpwZWc.jpeg
+    width: 591
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=QRbvWlHc-oU
+    platform: youtube
+    embed:
+      type: youtube
+      video: QRbvWlHc-oU
+    tracks:
+    - title: Shotmaker - The Game
+      start: 0
+    - title: Shotmaker - Archeologist
+      start: 190
+    - title: Shotmaker - Blocks And Channels
+      start: 408
+    - title: Shotmaker - Untitled
+      start: 646
+    - title: Shotmaker - Spark Lights The Friction
+      start: 884
+    - title: Shotmaker - Newest Sound System
+      start: 1058
+  source: https://www.discogs.com/master/3160914-Shotmaker-Maximillan-Colby-Shotmaker-Maximillan-Colby
+  with_links:
+  - name: Shotmaker
+    slug: null
+- title: Discography (Remastered)
+  type: comp
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a1757648609_0.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://maximilliancolby.bandcamp.com/album/discography-remastered
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1377794716
+  source: https://maximilliancolby.bandcamp.com/album/discography-remastered
+  with_links: []
+live: []
+members:
+- name: Drew Ringo
+  id: discogs:1265909
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sleepytime Trio
+    slug: sleepytime-trio
+  - name: Regents
+    slug: null
+  - name: Supine To Sit
+    slug: null
+- name: David NeSmith
+  id: discogs:1265910
+  status: current
+  roles:
+  - guitar
+  years: null
+  also:
+  - name: Sleepytime Trio
+    slug: sleepytime-trio
+  - name: Rah Bras
+    slug: null
+  - name: Regents
+    slug: null
+  - name: Bats & Mice
+    slug: null
+- name: Bob Baynor
+  id: discogs:2213541
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also: []
+- name: Tom Richards
+  id: discogs:2213542
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: Sleepytime Trio
+  slug: sleepytime-trio
+  via:
+  - David NeSmith
+  - Drew Ringo
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Maximillian+Colby
+- label: Discogs
+  url: https://www.discogs.com/artist/925854-Maximillian-Colby
+- label: Bandcamp
+  url: https://maximilliancolby.bandcamp.com

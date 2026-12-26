@@ -1,0 +1,105 @@
+name: Teoria De Un Sueño Muerto
+slug: teoria-de-un-sueno-muerto
+aka:
+- Teoría De Un Sueño Muerto
+- Teoría de un sueño muerto
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Chile
+country_code: CL
+city: Temuco
+region: null
+geo:
+  lat: -38.7363
+  lon: -72.5974
+formed: 2004
+formed_basis: source
+ended: 2007
+status: inactive
+status_basis: source
+periods:
+- - 2004
+  - 2007
+description: Emoviolence band from Temuco, Chile, active from September 2004 until 2007. They played fewer than ten shows across Temuco, Concepción and Santiago.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/4698754-Teoría-De-Un-Sueño-Muerto
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/ab714be9976e4942a4400b7754f9b624.jpg
+  width: 404
+  height: 480
+  page: https://www.last.fm/music/Teor%C3%ADa+de+un+sue%C3%B1o+muerto
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/4698754-Teoría-De-Un-Sueño-Muerto
+releases:
+- title: Split
+  type: split
+  year: 2005
+  with:
+  - Niño Symbol Ohhh!
+  cover:
+    url: https://i.discogs.com/elwU50EgsI9q6GE0JBegFja7JzkpqKoNXKP1-N1R__U/rs:fit/g:sm/q:90/h:600/w:582/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2ODI4/NzEtMTYyNjM4MDE2/OC0xNjI3LmpwZWc.jpeg
+    width: 582
+    height: 600
+  listen:
+    url: https://ninosymbolohhh.bandcamp.com/album/split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3614804508
+  source: https://ninosymbolohhh.bandcamp.com/album/split
+  with_links:
+  - name: Niño Symbol Ohhh!
+    slug: nino-symbol-ohhh
+- title: Split
+  type: split
+  year: 2006
+  with:
+  - Subir En Busca Del Aire
+  cover:
+    url: https://i.discogs.com/SDkJA1SAzYN3NwDX3pmSCrzXUm8Q9_lP02PGeALrcv4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTIw/MjEwLTE1MTc3ODI0/ODUtNTI5Mi5qcGVn.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://www.youtube.com/watch?v=iKU-qojExGo
+    platform: youtube
+    embed:
+      type: youtube
+      video: iKU-qojExGo
+    tracks:
+    - title: Teoria De Un Sueño Muerto - El invento espectacular de cristian lopez
+      start: 0
+    - title: Teoria De Un Sueño Muerto - El manso tronco de bruce lee
+      start: 95
+    - title: Teoria De Un Sueño Muerto - Me perdi la maraton de charles bronson en la tv por venir a grabar este disco
+      start: 152
+    - title: Teoria De Un Sueño Muerto - Pascueriando con peter north
+      start: 252
+    - title: Teoria De Un Sueño Muerto - El señor me ha enviado un celular!
+      start: 298
+    - title: Teoria De Un Sueño Muerto - Camotazo pascuero
+      start: 387
+    - title: Teoria De Un Sueño Muerto - Las posibilidades de que un chape suba por tu silla y te pique son de un 100%
+      start: 411
+    - title: Subir En Busca Del Aire - Los pasos que quedaron marcados en el cemento
+      start: 505
+    - title: Subir En Busca Del Aire - Sujeto en serie n 0514459101
+      start: 735
+    - title: Subir En Busca Del Aire - La belleza del caos
+      start: 972
+  source: https://www.discogs.com/release/11520210-Teoría-De-Un-Sueño-Muerto-Subir-En-Busca-Del-Aire-Teoría-De-Un-Sueño-Muerto-Subir-En-Busca-Del-A
+  with_links:
+  - name: Subir En Busca Del Aire
+    slug: subir-en-busca-del-aire
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Teor%C3%ADa+de+un+sue%C3%B1o+muerto
+- label: Discogs
+  url: https://www.discogs.com/artist/4698754-Teoría-De-Un-Sueño-Muerto

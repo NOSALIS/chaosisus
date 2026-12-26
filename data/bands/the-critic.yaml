@@ -1,0 +1,170 @@
+name: The Critic
+slug: the-critic
+aka: []
+genres:
+- screamo
+- emoviolence
+tags:
+- emo
+country: United States
+country_code: US
+city: Manchester
+region: New Hampshire
+geo:
+  lat: 42.9956
+  lon: -71.4548
+formed: 2003
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split Tour (2006)'
+periods: null
+description: The Critic were a screamo and emo-hardcore band from Manchester, New Hampshire, active in the early 2000s.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/1949294-The-Critic
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/a63c7b50180ba6e79389bf82daa057f1.jpg
+  width: 375
+  height: 375
+  page: https://www.last.fm/music/The+Critic
+  credit: Last.fm
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/1949294-The-Critic
+releases:
+- title: Split
+  type: split
+  year: 2003
+  with:
+  - Devices
+  cover:
+    url: https://i.discogs.com/yyThpNU4z8tLIovBEM4BD8C61QykmclTxjaBDG7EGLk/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzUz/NzktMTY3Nzk2ODMz/Ny00MDgwLmpwZWc.jpeg
+    width: 600
+    height: 598
+  listen:
+    url: https://www.youtube.com/watch?v=qEFRSRb5PAQ
+    platform: youtube
+    embed:
+      type: youtube
+      video: qEFRSRb5PAQ
+    tracks:
+    - title: The Critic - You have lived a life that speaks volumes of the human race
+      start: 0
+    - title: Devices - Due to a lack of interest
+      start: 402
+    - title: Devices - His swan song
+      start: 538
+  source: https://www.discogs.com/release/3535379-The-Critic-Devices-The-Critic-Devices
+  with_links:
+  - name: Devices
+    slug: null
+- title: Excursion D'Été
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.discogs.com/TIIsAJR3hc-eRfE9PKe5ZTW0iEuIo_hcbGoVI3ITOl4/rs:fit/g:sm/q:90/h:563/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTUy/NzgtMTcxODQ3MTc5/My05MzczLmpwZWc.jpeg
+    width: 600
+    height: 563
+  listen:
+    url: https://www.youtube.com/watch?v=ASeYaz2HQt0
+    platform: youtube
+    embed:
+      type: youtube
+      video: ASeYaz2HQt0
+    tracks:
+    - title: Jersey Eyes
+      start: 0
+    - title: You've Lived A Life That Speaks Volumes For The Human Race
+      start: 150
+    - title: Elevators
+      start: 197
+    - title: Mia Wolf
+      start: 606
+  source: https://www.discogs.com/release/3495278-Le-Critique-Excursion-DÉté
+  with_links: []
+- title: The Critic
+  type: ep
+  year: 2005
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/S6uRJSMXM14/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=S6uRJSMXM14
+    platform: youtube
+    embed:
+      type: youtube
+      video: S6uRJSMXM14
+    tracks:
+    - title: I Was A Metronome
+      start: 0
+    - title: This Is Apathetic. This Is The Test
+      start: 202
+    - title: Orange, MA
+      start: 513
+    - title: Retreat! Retreat!
+      start: 657
+    - title: The Truth About Dreaming
+      start: 930
+  source: https://www.discogs.com/release/14604343-The-Critic-The-Critic
+  with_links: []
+- title: Split Tour
+  type: split
+  year: 2006
+  with:
+  - Ten And Two
+  cover:
+    url: https://i.discogs.com/PQRw5fDx7DFwA1iWkcMwuGzqoHDAdhlWy158heKls9U/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDM1/NDQtMTc0NDA1ODEx/MC04NzI5LmpwZWc.jpeg
+    width: 600
+    height: 597
+  listen:
+    url: https://www.youtube.com/watch?v=yPnKHvT6rP0
+    platform: youtube
+    embed:
+      type: youtube
+      video: yPnKHvT6rP0
+    tracks:
+    - title: The Critic - Comprehension
+      start: 0
+    - title: Ten And Two - Hope Is A Dangerous Thing
+      start: 217
+  source: https://www.discogs.com/release/3643544-The-Critic-Ten-And-Two-Split-Tour-7
+  with_links:
+  - name: Ten And Two
+    slug: ten-and-two
+live: []
+members:
+- name: Derrick Flanigan
+  id: discogs:4140709
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Furnace
+    slug: null
+- name: Darryl Pohas
+  id: discogs:4140710
+  status: current
+  roles: []
+  years: null
+  also:
+  - name: Furnace
+    slug: null
+  - name: Raw Blow
+    slug: null
+- name: Matt McDougall
+  id: discogs:11056157
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Critic
+- label: Discogs
+  url: https://www.discogs.com/artist/1949294-The-Critic

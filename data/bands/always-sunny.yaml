@@ -1,0 +1,174 @@
+name: always sunny
+slug: always-sunny
+aka:
+- Always Sunny
+genres:
+- screamo
+tags:
+- emo
+country: United States
+country_code: US
+city: null
+region: Texas
+geo: null
+formed: 2024
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: always sunny is a Texas screamo and emo project with Midwest emo influences.
+description_source:
+  label: Bandcamp
+  url: https://alwayssunnyband.bandcamp.com/album/the-light-in-your-eyes-faded-away
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/always-sunny-f9513b7ac57410c0.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=NY3M4NHYaRU&t=127s
+  credit: always sunny
+  license: Not stated
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://alwayssunnyband.bandcamp.com
+releases:
+- title: indifferent to our melancholic nature
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4132356336_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alwayssunnyband.bandcamp.com/album/indifferent-to-our-melancholic-nature
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1622964152
+      track: 2593910920
+  source: https://alwayssunnyband.bandcamp.com/album/indifferent-to-our-melancholic-nature
+  with_links: []
+- title: plastic waste, i have no long lasting taste
+  type: ep
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0974604251_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alwayssunnyband.bandcamp.com/album/plastic-waste-i-have-no-long-lasting-taste
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3949877342
+      track: 1517688746
+  source: https://alwayssunnyband.bandcamp.com/album/plastic-waste-i-have-no-long-lasting-taste
+  with_links: []
+- title: shaping america's youth
+  type: lp
+  year: 2024
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2417053223_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bsdj.bandcamp.com/album/always-sunny-shaping-americas-youth
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3509381937
+      track: 2571460067
+  source: https://bsdj.bandcamp.com/album/always-sunny-shaping-americas-youth
+  with_links: []
+- title: the light in your eyes faded away
+  type: split
+  year: 2024
+  with:
+  - My Dad Died
+  cover:
+    url: https://f4.bcbits.com/img/a0427162698_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alwayssunnyband.bandcamp.com/album/the-light-in-your-eyes-faded-away
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3757395851
+      track: 1206807089
+  source: https://alwayssunnyband.bandcamp.com/album/the-light-in-your-eyes-faded-away
+  with_links:
+  - name: My Dad Died
+    slug: null
+- title: ME HERE - YOU THERE.
+  type: split
+  year: 2025
+  with:
+  - Rose Ceremony
+  cover:
+    url: https://f4.bcbits.com/img/a2627957351_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alwayssunnyband.bandcamp.com/album/me-here-you-there
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 461925216
+      track: 2921247910
+  source: https://alwayssunnyband.bandcamp.com/album/me-here-you-there
+  with_links:
+  - name: Rose Ceremony
+    slug: rose-ceremony
+- title: what you seek, is seeking you!
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a4099401474_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://alwayssunnyband.bandcamp.com/album/what-you-seek-is-seeking-you-2
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3987817200
+      track: 4085868241
+  source: https://alwayssunnyband.bandcamp.com/album/what-you-seek-is-seeking-you-2
+  with_links: []
+live: []
+members:
+- name: Daniel C
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Angel
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Michael
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Always+Sunny
+- label: Discogs
+  url: https://www.discogs.com/artist/16909621-Always-Sunny
+- label: Bandcamp
+  url: https://alwayssunnyband.bandcamp.com

@@ -1,0 +1,100 @@
+name: bluebird
+slug: bluebird
+aka: []
+genres:
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Halifax
+region: Nova Scotia
+geo:
+  lat: 44.6427
+  lon: -63.5769
+formed: 2013
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: bluebird (2013)'
+periods: null
+description: bluebird played screamo in Halifax, Canada.
+description_source: null
+photo: null
+links:
+- label: bandcamp
+  url: https://bluebirdhfx.bandcamp.com
+releases:
+- title: bluebird
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a2977679034_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://bluebirdhfx.bandcamp.com/album/bluebird
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2083518969
+      track: 3139218755
+  source: https://bluebirdhfx.bandcamp.com/album/bluebird
+  with_links: []
+live: []
+members:
+- name: Michael McGrath
+  id: null
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+- name: Keegan Goodspeed
+  id: null
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Dylan Chew
+  id: discogs:4744441
+  status: current
+  roles:
+  - bass
+  years: null
+  also:
+  - name: FRAIL HANDS
+    slug: frail-hands
+  - name: King's Girls
+    slug: king-s-girls
+  - name: Pilot Episode
+    slug: pilot-episode
+- name: Zach Taheri
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+connected:
+- name: FRAIL HANDS
+  slug: frail-hands
+  via:
+  - Dylan Chew
+- name: King's Girls
+  slug: king-s-girls
+  via:
+  - Dylan Chew
+- name: Pilot Episode
+  slug: pilot-episode
+  via:
+  - Dylan Chew
+- name: Dawn Treader
+  slug: dawn-treader
+  via:
+  - Danny Costa
+sources:
+- label: Bandcamp
+  url: https://bluebirdhfx.bandcamp.com

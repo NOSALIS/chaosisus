@@ -1,0 +1,91 @@
+name: limbs may fall
+slug: limbs-may-fall
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Australia
+country_code: AU
+city: Melbourne
+region: null
+geo:
+  lat: -37.814
+  lon: 144.9633
+formed: 2025
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods:
+- - 2025
+  - null
+description: limbs may fall formed in Naarm/Melbourne, Australia, in 2025. The screamo band includes members and collaborators of Ceres and draws on post-hardcore.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/16992658-limbs-may-fall
+photo:
+  url: https://f4.bcbits.com/img/0041763931_10.jpg
+  width: 1200
+  height: 536
+  page: https://limbsmayfallband.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://limbsmayfallband.bandcamp.com
+releases:
+- title: limbs may fall
+  type: lp
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0544417276_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://limbsmayfallband.bandcamp.com/album/limbs-may-fall
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3655936133
+      track: 484282766
+  source: https://limbsmayfallband.bandcamp.com/album/limbs-may-fall
+  with_links: []
+live: []
+members:
+- name: Grant Young
+  id: discogs:5584967
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Joel Taylor
+  id: discogs:2337501
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Rhys Vleugel
+  id: discogs:4854612
+  status: current
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Tom Lanyon
+  id: discogs:4854611
+  status: current
+  roles:
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Limbs+May+Fall
+- label: Discogs
+  url: https://www.discogs.com/artist/16992658-limbs-may-fall
+- label: Bandcamp
+  url: https://limbsmayfallband.bandcamp.com

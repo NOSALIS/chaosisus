@@ -1,0 +1,78 @@
+name: Finger Guns
+slug: finger-guns
+aka: []
+genres:
+- screamo
+tags:
+- emo
+country: Canada
+country_code: CA
+city: St. John's
+region: Newfoundland and Labrador
+geo: null
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: An emo band based in Newfoundland, Canada.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/Finger+Guns/+wiki
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/finger-guns-f2aec9c975b22449.jpg
+  width: 1280
+  height: 720
+  page: https://www.youtube.com/watch?v=36PUkJoW5q4&t=697s
+  credit: fogtownshumidhaze
+  license: Not stated
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://fingergunspewpew.bandcamp.com
+releases:
+- title: we can't go on like this!
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0218939025_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://fingergunspewpew.bandcamp.com/album/we-cant-go-on-like-this
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2811169798
+  source: https://fingergunspewpew.bandcamp.com/album/we-cant-go-on-like-this
+live: []
+members:
+- name: Spencer
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Paddy
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Kendrick
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+connected: []
+sources:
+- label: Bandcamp
+  url: https://fingergunspewpew.bandcamp.com

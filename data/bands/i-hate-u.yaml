@@ -1,0 +1,105 @@
+name: I.HATE.U
+slug: i-hate-u
+aka: []
+genres:
+- emoviolence
+tags: []
+country: United States
+country_code: US
+city: Nipomo
+region: California
+geo:
+  lat: 35.0427
+  lon: -120.476
+formed: 2026
+formed_basis: first_release
+ended: null
+status: active
+status_basis: source
+periods: null
+description: I.HATE.U are from Nipomo, California.
+description_source:
+  label: Bandcamp
+  url: https://ihateu.bandcamp.com/album/split-with-whereveryouare-fear-so-frail-bonus-tracks
+photo:
+  url: https://f4.bcbits.com/img/0043266436_10.jpg
+  width: 1200
+  height: 1200
+  page: https://ihateu.bandcamp.com
+  credit: Bandcamp
+links:
+- label: bandcamp
+  url: https://ihateu.bandcamp.com
+releases:
+- title: Split
+  type: split
+  year: 2026
+  with:
+  - Whereveryouare
+  - Fear So Frail
+  cover:
+    url: https://f4.bcbits.com/img/a0195619107_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://ihateu.bandcamp.com/album/split-with-whereveryouare-fear-so-frail-bonus-tracks
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 2363095897
+      track: 916447396
+  source: https://ihateu.bandcamp.com/album/split-with-whereveryouare-fear-so-frail-bonus-tracks
+  with_links:
+  - name: Whereveryouare
+    slug: null
+  - name: Fear So Frail
+    slug: null
+- title: little towns, big hearts (Split with The Let Downs)
+  year: 2026
+  type: split
+  source: https://ihateu.bandcamp.com/album/little-towns-big-hearts-split-with-the-let-downs
+  cover:
+    url: https://f4.bcbits.com/img/a4042747451_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    platform: youtube
+    url: https://www.youtube.com/playlist?list=OLAK5uy_kp40TozA-FyEpPLRyymKKY3EM7zqh1O3c
+    embed:
+      type: youtube
+      playlist: OLAK5uy_kp40TozA-FyEpPLRyymKKY3EM7zqh1O3c
+  with_links:
+  - name: The Let Downs
+    slug: the-let-downs
+  with:
+  - The Let Downs
+live: []
+members:
+- name: Thad
+  id: null
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Victor
+  id: null
+  status: current
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Fred
+  id: null
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/I.HATE.U
+- label: Bandcamp
+  url: https://ihateu.bandcamp.com

@@ -1,0 +1,85 @@
+name: The Kate Dollenmayer Collective
+slug: the-kate-dollenmayer-collective
+aka: []
+genres:
+- screamo
+- emoviolence
+tags: []
+country: Philippines
+country_code: PH
+city: null
+region: null
+geo: null
+formed: 2008
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: 3 EP (2008)'
+periods: null
+description: The Kate Dollenmayer Collective was a loose group of friends who called their sound extremo.
+description_source:
+  label: Bandcamp
+  url: https://cultshitmediablackout.bandcamp.com/album/csr033-3-ep
+photo: null
+links: []
+releases:
+- title: 3 EP
+  type: ep
+  year: 2008
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0807232461_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://cultshitmediablackout.bandcamp.com/album/csr033-3-ep
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1742593126
+      track: 3679051587
+  source: https://cultshitmediablackout.bandcamp.com/album/csr033-3-ep
+  with_links: []
+live: []
+members:
+- name: Tomi Uysingco
+  id: null
+  status: former
+  roles:
+  - vocals
+  - guitar
+  years: null
+  also: []
+- name: Francis Cabal
+  id: null
+  status: former
+  roles:
+  - drums
+  years: null
+  also: []
+- name: Francis Maria
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Shinji Manlangit
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+- name: Jayme Ancla
+  id: null
+  status: former
+  roles:
+  - guitar
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/The+Kate+Dollenmayer+Collective

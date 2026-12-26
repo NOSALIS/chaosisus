@@ -1,0 +1,151 @@
+name: Render Useless
+slug: render-useless
+aka: []
+genres:
+- emo
+- screamo
+tags: []
+country: Canada
+country_code: CA
+city: Victoria
+region: British Columbia
+geo: null
+formed: 1996
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: last_release
+status_note: 'latest record: Split (1998)'
+periods: null
+description: Render Useless was a hardcore band from Victoria B.C.
+description_source:
+  label: CanadianWasteland Archives
+  url: https://canadianwastelandarchives.blogspot.com/2024/01/render-useless-discography-1994-1998.html
+photo:
+  url: https://lastfm-img.freetls.fastly.net/i/u/ar0/3208ed139a68499cd827100dc820e477.png
+  width: 640
+  height: 578
+  page: https://www.last.fm/music/Render+Useless
+  credit: Last.fm
+links: []
+releases:
+- title: If That Was An Election Then I'm A Vietcong
+  type: split
+  year: 1996
+  with:
+  - Republic of Freedom Fighters
+  cover:
+    url: https://i.ytimg.com/vi/gQ7n8KmeG20/sddefault.jpg
+    width: 640
+    height: 480
+  listen:
+    url: https://www.youtube.com/watch?v=gQ7n8KmeG20
+    platform: youtube
+    embed:
+      type: youtube
+      video: gQ7n8KmeG20
+    tracks:
+    - title: The Republic Of Freedom Fighters - Year Of The Rat
+      start: 0
+    - title: Render Useless - The Second Flight Of Icarus
+      start: 262
+  source: https://www.youtube.com/watch?v=OoTE39q7OF4
+  with_links:
+  - name: Republic of Freedom Fighters
+    slug: the-republic-of-freedom-fighters
+- title: The Relationship Between A 1/4 Note And A 1/8 Note
+  type: ep
+  year: 1997
+  with: []
+  cover:
+    url: https://i.ytimg.com/vi/JmI1t_dG53A/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=JmI1t_dG53A
+    platform: youtube
+    embed:
+      type: youtube
+      video: JmI1t_dG53A
+    tracks:
+    - title: Bravery In A Sea Of Cowards
+      start: 0
+      side: A
+    - title: Iotosoahpw
+      start: 189
+      side: A
+    - title: Fork In The Road
+      start: 346
+      side: B
+    - title: Attention All Shoppers
+      start: 530
+      side: B
+  source: https://www.youtube.com/watch?v=JmI1t_dG53A
+- title: Split
+  type: split
+  year: 1998
+  with:
+  - Miracle Of 86
+  cover:
+    url: https://i.ytimg.com/vi/BD2fxYY42Mw/maxresdefault.jpg
+    width: 1280
+    height: 720
+  listen:
+    url: https://www.youtube.com/watch?v=BD2fxYY42Mw
+    platform: youtube
+    embed:
+      type: youtube
+      video: BD2fxYY42Mw
+    tracks:
+    - title: Render Useless - Generation Gap
+      start: 0
+    - title: Render Useless - True Colours
+      start: 141
+    - title: Miracle Of 86 - Guard Rail
+      start: 339
+    - title: Miracle Of 86 - Left of Center
+      start: 513
+  source: https://www.youtube.com/watch?v=BD2fxYY42Mw
+  with_links:
+  - name: Miracle Of 86
+    slug: null
+live: []
+members:
+- name: Paul Block
+  id: discogs:2426443
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also: []
+- name: Benjamin Cherry
+  id: discogs:3122625
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Jason Beddows
+  id: discogs:3122626
+  status: current
+  roles:
+  - bass
+  years: null
+  also: []
+- name: Jeremy Riishede
+  id: discogs:3122627
+  status: former
+  roles:
+  - bass
+  years: null
+  also:
+  - name: Thin Milks
+    slug: null
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Render+Useless
+- label: Discogs
+  url: https://www.discogs.com/artist/909097-Render-Useless

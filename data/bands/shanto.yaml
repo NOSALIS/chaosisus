@@ -1,0 +1,69 @@
+name: shanto
+slug: shanto
+aka: []
+genres:
+- emoviolence
+- screamo
+tags: []
+country: Spain
+country_code: ES
+city: Barcelona
+region: null
+geo: null
+formed: 2026
+formed_basis: source
+ended: null
+status: active
+status_basis: source
+periods: null
+description: shanto is an emoviolence and screamo project from Barcelona, Spain.
+description_source: null
+photo:
+  url: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/shanto-2bf1923dfffa555b.jpg?v=2bf1923dfffa555b
+  width: 800
+  height: 800
+  page: https://archive.org/download/chaos-is-us-static-band-photos-2026-11-17/shanto-2bf1923dfffa555b.jpg?v=2bf1923dfffa555b
+  credit: null
+  license: null
+  reviewed: true
+links:
+- label: bandcamp
+  url: https://shantoshanto.bandcamp.com
+releases:
+- title: Canciones tiernas para personas tiernas
+  type: ep
+  year: 2026
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a0027456016_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://shantoshanto.bandcamp.com/album/canciones-tiernas-para-personas-tiernas
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1210060246
+  source: https://shantoshanto.bandcamp.com/album/canciones-tiernas-para-personas-tiernas
+live: []
+members:
+- name: Jonny
+  id: null
+  status: current
+  roles:
+  - drums
+  - vocals
+  years: null
+  also: []
+- name: Cri
+  id: null
+  status: current
+  roles: []
+  years: null
+  also: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/Shanto
+- label: Bandcamp
+  url: https://shantoshanto.bandcamp.com

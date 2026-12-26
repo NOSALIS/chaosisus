@@ -1,0 +1,222 @@
+name: Father Figure
+slug: father-figure
+aka:
+- Father figure
+- father figure
+genres:
+- screamo
+tags:
+- emo
+- mathy
+country: United States
+country_code: US
+city: Denton
+region: Texas
+geo:
+  lat: 33.2148
+  lon: -97.1331
+formed: 2012
+formed_basis: source
+ended: 2014
+status: inactive
+status_basis: source
+periods:
+- - 2012
+  - 2014
+description: Father Figure were a three-piece screamo band from Denton, Texas, active from around 2012 to 2014.
+description_source:
+  label: Discogs
+  url: https://www.discogs.com/artist/3736587-Father-Figure
+photo:
+  url: https://i.discogs.com/vyPZ6zBTj-QoxzWk2wa8jDXJh7gECt_TtwZYFQlMT5w/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM3MzY1/ODctMTQ3MjA1NDAx/OS0yMzY4LmpwZWc.jpeg
+  width: 600
+  height: 450
+  page: https://www.discogs.com/artist/3736587-Father-Figure
+  credit: Discogs
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/3736587-Father-Figure
+releases:
+- title: 死の手
+  type: lp
+  year: 2012
+  with: []
+  cover:
+    url: https://i.discogs.com/Bugr-yPmD7Eq5JZp-3VHqqLMknhF3AKcpBqK93H0dsA/rs:fit/g:sm/q:90/h:401/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjEz/NDAyLTE2NjI1MTg4/NTktMzczMS5qcGVn.jpeg
+    width: 599
+    height: 401
+  listen:
+    url: https://www.youtube.com/watch?v=v4TJo3Zbtxc
+    platform: youtube
+    embed:
+      type: youtube
+      video: v4TJo3Zbtxc
+    tracks:
+    - title: Black
+      start: 0
+    - title: (Ears of a Beagle) The Rockland Mann Love Story, Pt. 2
+      start: 39
+    - title: Dreams
+      start: 107
+    - title: Ted, Dancing
+      start: 147
+    - title: Slideshow
+      start: 248
+    - title: (B.Y.O.K.) The Rockland Mann Love Story, Pt. 3
+      start: 313
+    - title: Mark of Shane
+      start: 374
+    - title: Dad Libs
+      start: 402
+    - title: Together We're Alone
+      start: 508
+    - title: Flowers
+      start: 558
+  source: https://www.discogs.com/master/1337011-Father-Figure-死の手
+  with_links: []
+- title: Jumping Off A Building
+  type: ep
+  year: 2013
+  with: []
+  cover:
+    url: https://i.discogs.com/wVkeSahiqTzJB-FIHy0QoMdKkM8crtrIyXj71ceT814/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTE2/NDMxLTE2NTgwOTEw/NjItNzM3OS5qcGVn.jpeg
+    width: 600
+    height: 450
+  listen:
+    url: https://www.youtube.com/watch?v=c_i-Iwe2AGc
+    platform: youtube
+    embed:
+      type: youtube
+      video: c_i-Iwe2AGc
+    tracks:
+    - title: what the hell is on johnny's head?
+      start: 0
+    - title: death is my way out (d.i.m.w.o)
+      start: 79
+    - title: mean girls ripoff
+      start: 161
+    - title: maybe i'm upset, no, wait, definitely
+      start: 279
+    - title: this is my attempt at an apology
+      start: 403
+  source: https://www.discogs.com/release/23916431-Father-Figure-Jumping-Off-A-Building
+  with_links: []
+- title: Split
+  type: split
+  year: 2014
+  with:
+  - Marcy
+  cover:
+    url: https://i.discogs.com/AITtfDwd_eOJ9B3vX9j6GHBbZelZnsnzBnfwDx95XjE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNzU1/MzUtMTQ3Nzc4NDE1/My04NTUxLmpwZWc.jpeg
+    width: 600
+    height: 600
+  listen:
+    url: https://toofargonerecords.bandcamp.com/album/father-figure-marcy-split
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 1328821627
+  source: https://www.discogs.com/master/1084221-Father-Figure-Marcy-3-Father-Figure-Marcy
+  with_links:
+  - name: Marcy
+    slug: marcy
+live: []
+members:
+- name: Miles DeBruin
+  id: discogs:2712802
+  status: current
+  roles:
+  - bass
+  - vocals
+  years: null
+  also:
+  - name: Flesh Born
+    slug: flesh-born
+  - name: Two Knights
+    slug: null
+  - name: New Science Projects
+    slug: null
+  - name: Plunge
+    slug: null
+  - name: Mimisiku
+    slug: null
+  - name: Swine Flu
+    slug: null
+  - name: BIGHAND//BIGKNIFE
+    slug: null
+  - name: Echo Spring
+    slug: null
+  - name: Infernal Legions Of Mordor
+    slug: null
+  - name: Cat People
+    slug: null
+  - name: Whimper
+    slug: null
+  - name: Skimp
+    slug: null
+- name: Parker Lawson
+  id: discogs:2712804
+  status: current
+  roles:
+  - guitar
+  - vocals
+  years: null
+  also:
+  - name: Flesh Born
+    slug: flesh-born
+  - name: Two Knights
+    slug: null
+  - name: Square Business
+    slug: null
+  - name: Joy Sores
+    slug: null
+  - name: Record Setter
+    slug: null
+  - name: Mimisiku
+    slug: null
+  - name: Chokey
+    slug: null
+  - name: Swine Flu
+    slug: null
+  - name: Infernal Legions Of Mordor
+    slug: null
+  - name: ARBYS
+    slug: null
+  - name: Nosk
+    slug: null
+  - name: Whimper
+    slug: null
+- name: Tommy Rabon
+  id: discogs:4810672
+  status: current
+  roles:
+  - drums
+  years: null
+  also:
+  - name: Innards
+    slug: innards
+  - name: Children's Letters to God
+    slug: children-s-letters-to-god
+  - name: Joy Sores
+    slug: null
+  - name: Body Pressure
+    slug: null
+  - name: Exhalants
+    slug: null
+connected:
+- name: Flesh Born
+  slug: flesh-born
+  via:
+  - Miles DeBruin
+  - Parker Lawson
+- name: Children's Letters to God
+  slug: children-s-letters-to-god
+  via:
+  - Tommy Rabon
+- name: Innards
+  slug: innards
+  via:
+  - Tommy Rabon
+sources:
+- label: Discogs
+  url: https://www.discogs.com/artist/3736587-Father-Figure

@@ -1,0 +1,60 @@
+name: iusedtodreamincolours
+slug: iusedtodreamincolours
+aka:
+- Iusedtodreamincolours
+genres:
+- emoviolence
+tags: []
+country: Germany
+country_code: DE
+city: Leipzig
+region: null
+geo:
+  lat: 51.3396
+  lon: 12.3713
+formed: 2025
+formed_basis: first_release
+ended: null
+status: inactive
+status_basis: source
+periods: null
+description: iusedtodreamincolours was an emoviolence band from Leipzig, Germany.
+description_source:
+  label: Last.fm
+  url: https://www.last.fm/music/iusedtodreamincolours/+wiki
+photo:
+  url: https://f4.bcbits.com/img/0045278591_20.jpg
+  width: 854
+  height: 1024
+  page: https://f4.bcbits.com/img/0045278591_20.jpg
+  credit: Band submission
+  reviewed: true
+links:
+- label: discogs
+  url: https://www.discogs.com/artist/17038204-Iusedtodreamincolours
+releases:
+- title: andnowitsallgrey
+  type: ep
+  year: 2025
+  with: []
+  cover:
+    url: https://f4.bcbits.com/img/a3079072900_10.jpg
+    width: 1200
+    height: 1200
+  listen:
+    url: https://spleencorerecords.bandcamp.com/album/sc22-andnowitsallgrey
+    platform: bandcamp
+    embed:
+      type: bandcamp
+      album: 3854878841
+      track: 208919132
+  source: https://spleencorerecords.bandcamp.com/album/sc22-andnowitsallgrey
+  with_links: []
+live: []
+members: []
+connected: []
+sources:
+- label: Last.fm
+  url: https://www.last.fm/music/iusedtodreamincolours
+- label: Discogs
+  url: https://www.discogs.com/artist/17038204-Iusedtodreamincolours
