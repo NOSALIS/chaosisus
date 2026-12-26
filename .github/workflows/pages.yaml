@@ -90,7 +90,7 @@ jobs:
 
       - uses: ./.github/actions/build-site
         with:
-          base-url: ${{ vars.SITE_BASE_URL }}
+          base-url: ${{ vars.SITE_BASE_URL || (github.repository == 'NOSALIS/chaosisus' && 'https://nosalis.github.io/chaosisus/' || '') }}
 
       - name: Save calendar for commit
         if: needs.plan.outputs.refresh == 'true' && needs.plan.outputs.publish == 'true'
